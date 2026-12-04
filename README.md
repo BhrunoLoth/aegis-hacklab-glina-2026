@@ -14,6 +14,25 @@ Nenhuma dimensão compensa a outra.
 >
 > **Licença.** Código próprio com todos os direitos reservados (UNLICENSED). O repositório é público para avaliação, e os componentes de terceiros mantêm suas licenças permissivas. Ver [`LICENSE.md`](LICENSE.md).
 
+## Identidade institucional
+
+**AEGIS** remete à égide, o escudo de proteção. A sigla expressa os **cinco princípios institucionais** da marca:
+
+| Letra | Princípio |
+|---|---|
+| **A** | Authenticity (Autenticidade) |
+| **E** | Evidence (Evidência) |
+| **G** | Governance (Governança) |
+| **I** | Integrity (Integridade) |
+| **S** | Security (Segurança) |
+
+- **Posicionamento:** Human-Centered Financial Cybersecurity.
+- **Manifesto:** A confiança não se presume. Se comprova.
+- **Slogan:** Confira antes de agir.
+- **Conceito:** Cinco princípios. Quatro dimensões. Um propósito: proteger o investidor.
+
+Os cinco princípios são valores da marca. **Não** são dimensões operacionais do núcleo. A análise continua usando as quatro dimensões independentes: procedência, validade e atualidade, sinais de engenharia social e autorização financeira.
+
 ## O que há aqui
 
 | Caminho | Conteúdo |

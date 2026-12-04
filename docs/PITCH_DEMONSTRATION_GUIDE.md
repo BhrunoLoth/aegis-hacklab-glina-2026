@@ -16,6 +16,10 @@
 
 > "Golpe financeiro não depende só de tecnologia: depende de convencer você a agir com pressa. O AEGIS confere, antes de você clicar, pagar ou assinar, quatro coisas diferentes: se veio mesmo da instituição, se o registro é válido e atual, se há sinais de manipulação e o que a assinatura autorizaria de verdade. Nenhuma delas compensa a outra."
 
+**Fechamento institucional (opcional, 5 segundos):** "AEGIS: Autenticidade, Evidência, Governança, Integridade e Segurança. Cinco princípios. Quatro dimensões. Um propósito: proteger o investidor."
+
+Cuidado ao apresentar: os cinco princípios são valores da marca, não as dimensões da análise. As dimensões continuam sendo quatro.
+
 ## 2. Roteiro do vídeo (até 3 minutos)
 
 | Tempo | Tela (produto real) | O que mostrar | Fala sugerida |
@@ -27,7 +31,7 @@
 | 1:30–1:50 | Biblioteca na coluna esquerda: "Mensagem adulterada com código verdadeiro" | Comparação palavra por palavra com o texto oficial | "Código verdadeiro, texto alterado: não reconhecido, com a diferença destacada" |
 | 1:50–2:20 | Anatomia de uma fraude (etapas 4, 8 e 9) | Barra de progresso, legenda "calculado nesta sessão × evidência registrada", revogação assinada, A/B/C | "Você executa a criptografia: a revogação atinge só a carteira comprometida; a imitadora continua não reconhecida" |
 | 2:20–2:45 | Trust Explorer: Execução EVM, Sepolia, Limitações | 16/16 casos EVM iguais ao modelo; transações e atestação na Sepolia; limitações declaradas | "Cada número vem de evidência versionada. E dizemos o que ainda não foi medido" |
-| 2:45–3:00 | Volta ao início | Tagline | "Quatro dimensões de segurança. Nenhuma compensa a outra." |
+| 2:45–3:00 | Volta ao início | Tagline e conceito institucional | "Confira antes de agir. Cinco princípios, quatro dimensões, um propósito: proteger o investidor." |
 
 **Dicas de gravação:**
 - 1280×720 ou 1920×1080;

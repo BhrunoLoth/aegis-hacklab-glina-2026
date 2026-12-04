@@ -3620,3 +3620,154 @@ th {
   letter-spacing: inherit;
   font-weight: inherit;
 }
+
+/* ======================================================================
+   Hotfix responsivo pós-deploy (04/12)
+   BUG-UI-002: rotas Anatomia e Trust Explorer limitadas a 1120 px (--content-max) e Investor Shield a
+   1320 px: desperdício horizontal em 1440–1920 px. Agora a largura útil é fluida até 1560 px, com
+   texto corrido limitado por medida de leitura (ch), não pelo contêiner.
+   BUG-UI-001: barra de abas com white-space: nowrap + overflow-x: auto e barra de rolagem oculta
+   (scrollbar-width: none): a última aba ficava cortada e a rolagem era invisível. Agora as abas
+   quebram em linhas (todas visíveis em qualquer largura), sem rolagem escondida.
+   ====================================================================== */
+:root {
+  --content-max: 1560px;
+  --wide-max: 1560px;
+  --gutter: clamp(16px, 2.6vw, 48px);
+}
+main,
+main:has(.shield),
+.top-in,
+.foot {
+  max-width: var(--wide-max);
+  padding-left: var(--gutter);
+  padding-right: var(--gutter);
+}
+.top-in {
+  width: 100%;
+}
+/* Medida de leitura: títulos e parágrafos longos não acompanham a largura total. */
+.page-head .lead,
+.page-head h1,
+.shield .lead,
+.hero,
+.tab-panel > p,
+.step-panel > p {
+  max-width: 78ch;
+}
+.page-head h1 {
+  max-width: 24ch;
+}
+
+/* Abas do Trust Explorer: todas visíveis, quebrando linha quando faltar espaço */
+.tabs {
+  flex-wrap: wrap;
+  overflow: visible;
+  border-radius: var(--r-xl);
+  scrollbar-width: auto;
+}
+.tab {
+  flex: 0 0 auto;
+}
+@media (max-width: 719px) {
+  .tabs {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    border-radius: var(--r-lg);
+  }
+  .tab {
+    justify-content: flex-start;
+    white-space: normal;
+    text-align: left;
+    min-height: 44px;
+  }
+}
+
+/* Desktop largo: grades que usam a largura disponível */
+@media (min-width: 1100px) {
+  .shield {
+    grid-template-columns: minmax(400px, 5fr) minmax(0, 7fr);
+    column-gap: clamp(24px, 2.5vw, 48px);
+  }
+}
+@media (min-width: 1500px) {
+  .shield {
+    grid-template-columns: minmax(440px, 4fr) minmax(0, 7fr);
+  }
+  .metric-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .scenario-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (min-width: 960px) and (max-width: 1279px) {
+  .anatomy-grid {
+    grid-template-columns: 240px minmax(0, 1fr);
+  }
+  .anatomy-grid > .trust-panel {
+    grid-column: 2;
+    position: static;
+  }
+}
+@media (min-width: 1280px) {
+  .anatomy-grid {
+    grid-template-columns: minmax(240px, 280px) minmax(0, 1fr) minmax(240px, 300px);
+  }
+}
+/* 320–374 px: os três links da navegação principal cabiam em 305 px num espaço de 288 px (achado do teste por elemento). */
+@media (max-width: 374px) {
+  .nav {
+    gap: 0;
+    overflow: visible;
+  }
+  .nav a {
+    flex: 1 1 auto;
+    padding: var(--s2) 4px;
+    font-size: 0.9375rem;
+    white-space: nowrap;
+  }
+}
+/* Anatomia no celular: faixa de etapas rolável com barra visível e borda de continuidade. */
+@media (max-width: 959px) {
+  .stepper ol {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in srgb, var(--brand) 60%, transparent) transparent;
+    scroll-padding-inline: var(--s2);
+    mask-image: linear-gradient(90deg, #000 85%, transparent);
+  }
+  .stepper li:last-child {
+    margin-right: var(--s6);
+  }
+}
+/* 560–1099 px: cabeçalho em duas linhas (marca e controles; navegação inteira abaixo). Antes a navegação
+   ficava espremida em 142 px a 768 px, com links recortados e sobrepostos. */
+@media (min-width: 560px) and (max-width: 1099px) {
+  .top-in {
+    flex-wrap: wrap;
+    row-gap: var(--s1);
+  }
+  .top-in > .nav {
+    order: 3;
+    width: 100%;
+    margin-left: 0;
+  }
+  .top-in > .proc-status {
+    margin-left: auto;
+  }
+}
+@media (min-width: 560px) and (max-width: 899px) {
+  .top-in > .proc-status span {
+    display: none;
+  }
+  .top-in > .proc-status {
+    padding: 6px;
+  }
+}
+@media (min-width: 560px) and (max-width: 1099px) {
+  .top-in > .proc-status,
+  .top-in > .help,
+  .top-in > .icon-btn {
+    order: 1;
+  }
+}

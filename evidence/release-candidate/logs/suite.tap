@@ -2,3077 +2,3077 @@ TAP version 13
 # Subtest: L1a (corrigido): Aprovação assinada por chave não autorizada é rejeitado e o fluxo legítimo funciona
 ok 1 - L1a (corrigido): Aprovação assinada por chave não autorizada é rejeitado e o fluxo legítimo funciona
   ---
-  duration_ms: 732.0926
+  duration_ms: 673.3795
   type: 'test'
   ...
 # Subtest: L1b (corrigido): Parâmetros divergentes: aprovação de um conteúdo aplicada a outro é rejeitado e o fluxo legítimo funciona
 ok 2 - L1b (corrigido): Parâmetros divergentes: aprovação de um conteúdo aplicada a outro é rejeitado e o fluxo legítimo funciona
   ---
-  duration_ms: 358.3395
+  duration_ms: 392.0135
   type: 'test'
   ...
 # Subtest: L1c (corrigido): Reutilização de autorização já consumida é rejeitado e o fluxo legítimo funciona
 ok 3 - L1c (corrigido): Reutilização de autorização já consumida é rejeitado e o fluxo legítimo funciona
   ---
-  duration_ms: 280.7477
+  duration_ms: 319.6483
   type: 'test'
   ...
 # Subtest: L2 (corrigido): Leitura de documento de outro cliente (IDOR) é rejeitado e o fluxo legítimo funciona
 ok 4 - L2 (corrigido): Leitura de documento de outro cliente (IDOR) é rejeitado e o fluxo legítimo funciona
   ---
-  duration_ms: 297.2327
+  duration_ms: 280.785
   type: 'test'
   ...
 # Subtest: L3 (corrigido): Injeção SQL na busca de documentos é rejeitado e o fluxo legítimo funciona
 ok 5 - L3 (corrigido): Injeção SQL na busca de documentos é rejeitado e o fluxo legítimo funciona
   ---
-  duration_ms: 246.3258
+  duration_ms: 306.5739
   type: 'test'
   ...
 # Subtest: L4 (corrigido): Upload com path traversal, tamanho e tipo sem controle é rejeitado e o fluxo legítimo funciona
 ok 6 - L4 (corrigido): Upload com path traversal, tamanho e tipo sem controle é rejeitado e o fluxo legítimo funciona
   ---
-  duration_ms: 300.3327
+  duration_ms: 283.5044
   type: 'test'
   ...
 # Subtest: L5 (corrigido): Sessão sem expiração, sem rotação e sem invalidação no logout é rejeitado e o fluxo legítimo funciona
 ok 7 - L5 (corrigido): Sessão sem expiração, sem rotação e sem invalidação no logout é rejeitado e o fluxo legítimo funciona
   ---
-  duration_ms: 319.7603
+  duration_ms: 289.8695
   type: 'test'
   ...
 # Subtest: L6 (corrigido): Sessão forjada com segredo incorporado ao código é rejeitado e o fluxo legítimo funciona
 ok 8 - L6 (corrigido): Sessão forjada com segredo incorporado ao código é rejeitado e o fluxo legítimo funciona
   ---
-  duration_ms: 265.852
+  duration_ms: 248.7883
   type: 'test'
   ...
 # Subtest: L6 / segredos: configuração obrigatória
     # Subtest: laboratório corrigido não inicia sem segredo válido (undefined)
     ok 1 - laboratório corrigido não inicia sem segredo válido (undefined)
       ---
-      duration_ms: 8.9542
+      duration_ms: 5.9083
       type: 'test'
       ...
     # Subtest: laboratório corrigido não inicia sem segredo válido ("")
     ok 2 - laboratório corrigido não inicia sem segredo válido ("")
       ---
-      duration_ms: 1.8515
+      duration_ms: 5.9098
       type: 'test'
       ...
     # Subtest: laboratório corrigido não inicia sem segredo válido ("curto-demais")
     ok 3 - laboratório corrigido não inicia sem segredo válido ("curto-demais")
       ---
-      duration_ms: 2.0524
+      duration_ms: 1.4677
       type: 'test'
       ...
     1..3
 ok 9 - L6 / segredos: configuração obrigatória
   ---
-  duration_ms: 16.593
+  duration_ms: 18.0216
   type: 'suite'
   ...
 # Subtest: D06: senhas, sessões, limites, cabeçalhos, auditoria
     # Subtest: scrypt usa N=2^17, r=8, p=1, sal de 16 bytes e chave de 32 bytes por padrão
     ok 1 - scrypt usa N=2^17, r=8, p=1, sal de 16 bytes e chave de 32 bytes por padrão
       ---
-      duration_ms: 2645.2406
+      duration_ms: 2541.0591
       type: 'test'
       ...
     # Subtest: limite de tentativas de login responde 429 com Retry-After e gera alerta de força bruta
     ok 2 - limite de tentativas de login responde 429 com Retry-After e gera alerta de força bruta
       ---
-      duration_ms: 732.7598
+      duration_ms: 708.3997
       type: 'test'
       ...
     # Subtest: auditoria não contém senhas, tokens de sessão nem assinaturas completas
     ok 3 - auditoria não contém senhas, tokens de sessão nem assinaturas completas
       ---
-      duration_ms: 360.5363
+      duration_ms: 346.6698
       type: 'test'
       ...
     # Subtest: cookie de sessão HttpOnly + SameSite=Strict; requisição de outra origem é recusada
     ok 4 - cookie de sessão HttpOnly + SameSite=Strict; requisição de outra origem é recusada
       ---
-      duration_ms: 200.9198
+      duration_ms: 200.212
       type: 'test'
       ...
     # Subtest: autorização por função: cliente não cria rascunho, editor não aprova, não-admin não lê auditoria
     ok 5 - autorização por função: cliente não cria rascunho, editor não aprova, não-admin não lê auditoria
       ---
-      duration_ms: 336.6375
+      duration_ms: 341.2238
       type: 'test'
       ...
     # Subtest: validação estrita: campos extras, corpo grande e entrada malformada são recusados com erro genérico
     ok 6 - validação estrita: campos extras, corpo grande e entrada malformada são recusados com erro genérico
       ---
-      duration_ms: 207.5641
+      duration_ms: 657.6433
       type: 'test'
       ...
     # Subtest: usuário inexistente e senha errada têm a mesma resposta (sem enumeração)
     ok 7 - usuário inexistente e senha errada têm a mesma resposta (sem enumeração)
       ---
-      duration_ms: 209.1122
+      duration_ms: 431.3329
       type: 'test'
       ...
     1..7
 ok 10 - D06: senhas, sessões, limites, cabeçalhos, auditoria
   ---
-  duration_ms: 4695.9087
+  duration_ms: 5228.9019
   type: 'suite'
   ...
 # Subtest: L1: WriteAuthorization — concorrência, validade, revogação e separação de autoridades
     # Subtest: 10 aprovações concorrentes com a mesma autorização → exatamente 1 efeito
     ok 1 - 10 aprovações concorrentes com a mesma autorização → exatamente 1 efeito
       ---
-      duration_ms: 439.1269
+      duration_ms: 943.6924
       type: 'test'
       ...
     # Subtest: autorizações diferentes e concorrentes para o mesmo rascunho → só uma aprova
     ok 2 - autorizações diferentes e concorrentes para o mesmo rascunho → só uma aprova
       ---
-      duration_ms: 363.5898
+      duration_ms: 958.6229
       type: 'test'
       ...
     # Subtest: autorização expirada, futura, de outra finalidade, de outro rascunho ou assinada pela autoridade do registro → recusada
     ok 3 - autorização expirada, futura, de outra finalidade, de outro rascunho ou assinada pela autoridade do registro → recusada
       ---
-      duration_ms: 353.4516
+      duration_ms: 593.4668
       type: 'test'
       ...
     # Subtest: authId revogado pelo administrador é recusado; falha não consome nem grava parcialmente
     ok 4 - authId revogado pelo administrador é recusado; falha não consome nem grava parcialmente
       ---
-      duration_ms: 269.2627
+      duration_ms: 696.14
       type: 'test'
       ...
     # Subtest: tela de revisão mostra conteúdo, finalidade, canal, alteração e consequência; digest = o assinado
     ok 5 - tela de revisão mostra conteúdo, finalidade, canal, alteração e consequência; digest = o assinado
       ---
-      duration_ms: 231.6302
+      duration_ms: 394.2931
       type: 'test'
       ...
     1..5
 ok 11 - L1: WriteAuthorization — concorrência, validade, revogação e separação de autoridades
   ---
-  duration_ms: 1658.5597
+  duration_ms: 3587.5374
   type: 'suite'
   ...
 # Subtest: painel é servido como estático com CSP restritiva e sem injeção de HTML no script
 ok 12 - painel é servido como estático com CSP restritiva e sem injeção de HTML no script
   ---
-  duration_ms: 413.5302
+  duration_ms: 469.5754
   type: 'test'
   ...
 # Subtest: conteúdo armazenado com carga HTML volta como JSON (nosniff) e nunca como HTML do servidor
 ok 13 - conteúdo armazenado com carga HTML volta como JSON (nosniff) e nunca como HTML do servidor
   ---
-  duration_ms: 383.002
+  duration_ms: 376.6631
   type: 'test'
   ...
 # Subtest: autorização consumida continua recusada após reiniciar o laboratório com o mesmo banco
 ok 14 - autorização consumida continua recusada após reiniciar o laboratório com o mesmo banco
   ---
-  duration_ms: 1079.0334
+  duration_ms: 1185.9244
   type: 'test'
   ...
 # Subtest: fluxo completo: editor → aprovador (fora do lab) → emissor independente → verificador reconhece
 ok 15 - fluxo completo: editor → aprovador (fora do lab) → emissor independente → verificador reconhece
   ---
-  duration_ms: 843.9167
+  duration_ms: 785.6083
   type: 'test'
   ...
 # Subtest: emissor recusa evidência adulterada no banco do lab depois da aprovação (digest recalculado)
 ok 16 - emissor recusa evidência adulterada no banco do lab depois da aprovação (digest recalculado)
   ---
-  duration_ms: 363.8318
+  duration_ms: 391.2961
   type: 'test'
   ...
 # Subtest: emissor recusa reemissão da mesma autorização (ledger próprio) e autorização expirada
 ok 17 - emissor recusa reemissão da mesma autorização (ledger próprio) e autorização expirada
   ---
-  duration_ms: 367.8701
+  duration_ms: 361.6847
   type: 'test'
   ...
 # Subtest: aprovador recusa quando o digest exibido pelo laboratório não corresponde ao conteúdo
 ok 18 - aprovador recusa quando o digest exibido pelo laboratório não corresponde ao conteúdo
   ---
-  duration_ms: 1.3102
+  duration_ms: 1.6459
   type: 'test'
   ...
 # Subtest: ledger persistente do emissor recusa reemissão após reinício do processo
 ok 19 - ledger persistente do emissor recusa reemissão após reinício do processo
   ---
-  duration_ms: 425.0302
+  duration_ms: 426.3706
   type: 'test'
   ...
 # Subtest: I10: bind fora de loopback é recusado antes de qualquer inicialização
 ok 20 - I10: bind fora de loopback é recusado antes de qualquer inicialização
   ---
-  duration_ms: 4.365
+  duration_ms: 2.91
   type: 'test'
   ...
 # Subtest: lab corrigido sobe em 127.0.0.1, responde /health com cabeçalhos de segurança e encerra
 ok 21 - lab corrigido sobe em 127.0.0.1, responde /health com cabeçalhos de segurança e encerra
   ---
-  duration_ms: 428.4722
+  duration_ms: 521.7424
   type: 'test'
   ...
 # Subtest: node:sqlite: versão, transação e UNIQUE com rollback atômico
 ok 22 - node:sqlite: versão, transação e UNIQUE com rollback atômico
   ---
-  duration_ms: 6.7665
+  duration_ms: 4.2345
   type: 'test'
   ...
 # Subtest: node:crypto scrypt com sal aleatório e comparação em tempo constante
 ok 23 - node:crypto scrypt com sal aleatório e comparação em tempo constante
   ---
-  duration_ms: 282.4609
+  duration_ms: 244.4621
   type: 'test'
   ...
 # Subtest: JSON canônico independe da ordem das chaves; digest muda com qualquer alteração
 ok 24 - JSON canônico independe da ordem das chaves; digest muda com qualquer alteração
   ---
-  duration_ms: 3.6384
+  duration_ms: 2.8852
   type: 'test'
   ...
 # Subtest: applyDraft gera versão +1 com adição e revogação; recusa base desatualizada e duplicatas
 ok 25 - applyDraft gera versão +1 com adição e revogação; recusa base desatualizada e duplicatas
   ---
-  duration_ms: 2.0488
+  duration_ms: 1.2062
   type: 'test'
   ...
 # Subtest: resumo de aprovação descreve revogação com o conteúdo atual e a consequência
 ok 26 - resumo de aprovação descreve revogação com o conteúdo atual e a consequência
   ---
-  duration_ms: 1.7473
+  duration_ms: 0.9491
   type: 'test'
   ...
 # Subtest: papel da carteira no texto (instrução × autorização × aviso × menção)
     # Subtest: instrução de pagamento
     ok 1 - instrução de pagamento
       ---
-      duration_ms: 4.4918
+      duration_ms: 4.7725
       type: 'test'
       ...
     # Subtest: solicitação de autorização financeira
     ok 2 - solicitação de autorização financeira
       ---
-      duration_ms: 1.6251
+      duration_ms: 1.6276
       type: 'test'
       ...
     # Subtest: aviso educativo e orientação de revogação prevalecem sobre verbos de pagamento
     ok 3 - aviso educativo e orientação de revogação prevalecem sobre verbos de pagamento
       ---
-      duration_ms: 0.6868
+      duration_ms: 0.7572
       type: 'test'
       ...
     # Subtest: menção sem contexto e endereço ausente
     ok 4 - menção sem contexto e endereço ausente
       ---
-      duration_ms: 0.5581
+      duration_ms: 0.5685
       type: 'test'
       ...
     # Subtest: frase com outra carteira não contamina a classificação (fronteira por frase)
     ok 5 - frase com outra carteira não contamina a classificação (fronteira por frase)
       ---
-      duration_ms: 2.5916
+      duration_ms: 0.6089
       type: 'test'
       ...
     1..5
 ok 27 - papel da carteira no texto (instrução × autorização × aviso × menção)
   ---
-  duration_ms: 13.3903
+  duration_ms: 13.6484
   type: 'suite'
   ...
 # Subtest: R31 — revogação autenticada prevalece sobre comunicado autêntico
     # Subtest: ANTES da revogação: comunicado reconhecido com carteira válida → OK
     ok 1 - ANTES da revogação: comunicado reconhecido com carteira válida → OK
       ---
-      duration_ms: 272.7963
+      duration_ms: 201.6536
       type: 'test'
       ...
     # Subtest: DEPOIS da revogação: o mesmo comunicado continua AUTÊNTICO, mas a instrução deixa de ser adequada → PERIGO
     ok 2 - DEPOIS da revogação: o mesmo comunicado continua AUTÊNTICO, mas a instrução deixa de ser adequada → PERIGO
       ---
-      duration_ms: 76.252
+      duration_ms: 90.6974
       type: 'test'
       ...
     # Subtest: o mesmo texto colado como mensagem (sem código) também não tranquiliza
     ok 3 - o mesmo texto colado como mensagem (sem código) também não tranquiliza
       ---
-      duration_ms: 87.1335
+      duration_ms: 68.3652
       type: 'test'
       ...
     # Subtest: tentativa de rollback para o registro anterior é recusada
     ok 4 - tentativa de rollback para o registro anterior é recusada
       ---
-      duration_ms: 76.8337
+      duration_ms: 88.0275
       type: 'test'
       ...
     1..4
 ok 28 - R31 — revogação autenticada prevalece sobre comunicado autêntico
   ---
-  duration_ms: 514.3476
+  duration_ms: 450.6676
   type: 'suite'
   ...
 # Subtest: mensagens não autenticadas que citam carteira cancelada
     # Subtest: aviso educativo não vira solicitação financeira (sem sinal forte, sem PERIGO)
     ok 1 - aviso educativo não vira solicitação financeira (sem sinal forte, sem PERIGO)
       ---
-      duration_ms: 53.7192
+      duration_ms: 58.439
       type: 'test'
       ...
     # Subtest: instrução de pagamento para carteira cancelada → PERIGO
     ok 2 - instrução de pagamento para carteira cancelada → PERIGO
       ---
-      duration_ms: 54.3957
+      duration_ms: 56.003
       type: 'test'
       ...
     # Subtest: contexto insuficiente (só o endereço) → ALERTA, preservando a incerteza
     ok 3 - contexto insuficiente (só o endereço) → ALERTA, preservando a incerteza
       ---
-      duration_ms: 69.6806
+      duration_ms: 50.1363
       type: 'test'
       ...
     1..3
 ok 29 - mensagens não autenticadas que citam carteira cancelada
   ---
-  duration_ms: 178.4635
+  duration_ms: 165.2475
   type: 'suite'
   ...
 # Subtest: conflitos entre dimensões (sem compensação)
     # Subtest: carteira reconhecida não neutraliza pedido de senha no contexto → PERIGO
     ok 1 - carteira reconhecida não neutraliza pedido de senha no contexto → PERIGO
       ---
-      duration_ms: 40.0344
+      duration_ms: 73.39
       type: 'test'
       ...
     # Subtest: carteira reconhecida sem mensagem → OK neutro, com atualidade não confirmada declarada
     ok 2 - carteira reconhecida sem mensagem → OK neutro, com atualidade não confirmada declarada
       ---
-      duration_ms: 35.822
+      duration_ms: 31.7395
       type: 'test'
       ...
     # Subtest: revogação legítima de permissão (approve 0 ao contrato registrado) continua OK
     ok 3 - revogação legítima de permissão (approve 0 ao contrato registrado) continua OK
       ---
-      duration_ms: 20.5782
+      duration_ms: 22.6703
       type: 'test'
       ...
     # Subtest: operação indeterminada nunca vira OK, mesmo com contexto tranquilizador
     ok 4 - operação indeterminada nunca vira OK, mesmo com contexto tranquilizador
       ---
-      duration_ms: 20.0723
+      duration_ms: 19.2908
       type: 'test'
       ...
     # Subtest: transferência para carteira revogada → PERIGO (revogação prevalece no Transaction Guard)
     ok 5 - transferência para carteira revogada → PERIGO (revogação prevalece no Transaction Guard)
       ---
-      duration_ms: 35.2444
+      duration_ms: 49.2966
       type: 'test'
       ...
     1..5
 ok 30 - conflitos entre dimensões (sem compensação)
   ---
-  duration_ms: 152.5046
+  duration_ms: 197.2011
   type: 'suite'
   ...
 # Subtest: P1 — papel por cláusula e por entidade
     # Subtest: R32-1: aviso e instrução em cláusulas da mesma frase → instrução (a advertência não neutraliza)
     ok 1 - R32-1: aviso e instrução em cláusulas da mesma frase → instrução (a advertência não neutraliza)
       ---
-      duration_ms: 5.3614
+      duration_ms: 4.7329
       type: 'test'
       ...
     # Subtest: R32-2: aviso e instrução em frases diferentes → instrução
     ok 2 - R32-2: aviso e instrução em frases diferentes → instrução
       ---
-      duration_ms: 1.9163
+      duration_ms: 1.3081
       type: 'test'
       ...
     # Subtest: R32-3: negação sobre OUTRA carteira não neutraliza a instrução para esta
     ok 3 - R32-3: negação sobre OUTRA carteira não neutraliza a instrução para esta
       ---
-      duration_ms: 0.6871
+      duration_ms: 1.1987
       type: 'test'
       ...
     # Subtest: R32-4 e controles: aviso educativo inequívoco → aviso; verbo negado não vira instrução
     ok 4 - R32-4 e controles: aviso educativo inequívoco → aviso; verbo negado não vira instrução
       ---
-      duration_ms: 0.8769
+      duration_ms: 1.4234
       type: 'test'
       ...
     # Subtest: aviso e instrução na MESMA cláusula → contraditório
     ok 5 - aviso e instrução na MESMA cláusula → contraditório
       ---
-      duration_ms: 0.4225
+      duration_ms: 0.5451
       type: 'test'
       ...
     # Subtest: menção sem contexto e várias carteiras na mesma mensagem
     ok 6 - menção sem contexto e várias carteiras na mesma mensagem
       ---
-      duration_ms: 0.519
+      duration_ms: 1.2443
       type: 'test'
       ...
     1..6
 ok 31 - P1 — papel por cláusula e por entidade
   ---
-  duration_ms: 13.4391
+  duration_ms: 13.3032
   type: 'suite'
   ...
 # Subtest: P1 — recomendação com carteira revogada
     # Subtest: instrução inequívoca (R32-1 e R32-3) → PERIGO
     ok 1 - instrução inequívoca (R32-1 e R32-3) → PERIGO
       ---
-      duration_ms: 340.9235
+      duration_ms: 323.2866
       type: 'test'
       ...
     # Subtest: contradição na mesma cláusula → ALERTA (não acusação definitiva)
     ok 2 - contradição na mesma cláusula → ALERTA (não acusação definitiva)
       ---
-      duration_ms: 68.6358
+      duration_ms: 66.267
       type: 'test'
       ...
     # Subtest: aviso educativo legítimo → sem sinal alto, não PERIGO
     ok 3 - aviso educativo legítimo → sem sinal alto, não PERIGO
       ---
-      duration_ms: 65.802
+      duration_ms: 70.3562
       type: 'test'
       ...
     # Subtest: regressão v1.2: comunicado autêntico que instrui pagamento para carteira revogada → PERIGO
     ok 4 - regressão v1.2: comunicado autêntico que instrui pagamento para carteira revogada → PERIGO
       ---
-      duration_ms: 56.2169
+      duration_ms: 64.9616
       type: 'test'
       ...
     1..4
 ok 32 - P1 — recomendação com carteira revogada
   ---
-  duration_ms: 532.6593
+  duration_ms: 526.2094
   type: 'suite'
   ...
 # Subtest: P2 — tipo do pedido de credencial
     # Subtest: compartilhar × autenticar em canal oficial × ambíguo × ausente
     ok 1 - compartilhar × autenticar em canal oficial × ambíguo × ausente
       ---
-      duration_ms: 4.9976
+      duration_ms: 12.9798
       type: 'test'
       ...
     1..1
 ok 33 - P2 — tipo do pedido de credencial
   ---
-  duration_ms: 5.3357
+  duration_ms: 13.3214
   type: 'suite'
   ...
 # Subtest: P2 — comunicado AUTÊNTICO com ação perigosa (publicado pelo fluxo real do sandbox)
     # Subtest: AF-1: pede para revelar a senha → PERIGO, com autenticidade preservada e explicação
     ok 1 - AF-1: pede para revelar a senha → PERIGO, com autenticidade preservada e explicação
       ---
-      duration_ms: 71.3836
+      duration_ms: 56.8135
       type: 'test'
       ...
     # Subtest: AF-2: pressão para assinar → ALERTA (mínimo)
     ok 2 - AF-2: pressão para assinar → ALERTA (mínimo)
       ---
-      duration_ms: 53.0029
+      duration_ms: 50.2594
       type: 'test'
       ...
     # Subtest: pedido de credencial ambíguo em comunicado autêntico → ALERTA
     ok 3 - pedido de credencial ambíguo em comunicado autêntico → ALERTA
       ---
-      duration_ms: 63.3648
+      duration_ms: 55.8752
       type: 'test'
       ...
     # Subtest: autenticação normal em canal oficial não é tratada como compartilhamento → OK
     ok 4 - autenticação normal em canal oficial não é tratada como compartilhamento → OK
       ---
-      duration_ms: 50.3438
+      duration_ms: 57.1836
       type: 'test'
       ...
     # Subtest: AF-3: comunicado autêntico educativo continua OK
     ok 5 - AF-3: comunicado autêntico educativo continua OK
       ---
-      duration_ms: 53.6748
+      duration_ms: 50.3609
       type: 'test'
       ...
     # Subtest: conflito: comunicado autêntico que pede senha E instrui pagamento para carteira revogada → PERIGO (mais grave)
     ok 6 - conflito: comunicado autêntico que pede senha E instrui pagamento para carteira revogada → PERIGO (mais grave)
       ---
-      duration_ms: 76.8201
+      duration_ms: 69.1514
       type: 'test'
       ...
     1..6
 ok 34 - P2 — comunicado AUTÊNTICO com ação perigosa (publicado pelo fluxo real do sandbox)
   ---
-  duration_ms: 369.6337
+  duration_ms: 340.9173
   type: 'suite'
   ...
 # Subtest: estados de verificação correspondem exatamente à §6 da spec v3.2
 ok 35 - estados de verificação correspondem exatamente à §6 da spec v3.2
   ---
-  duration_ms: 4.1485
+  duration_ms: 5.1587
   type: 'test'
   ...
 # Subtest: estado declarado dos módulos corresponde ao implementado (EP-01)
 ok 36 - estado declarado dos módulos corresponde ao implementado (EP-01)
   ---
-  duration_ms: 0.5677
+  duration_ms: 0.648
   type: 'test'
   ...
 # Subtest: NotImplementedError identifica a funcionalidade
 ok 37 - NotImplementedError identifica a funcionalidade
   ---
-  duration_ms: 1.4682
+  duration_ms: 1.1328
   type: 'test'
   ...
 # Subtest: dependências aprovadas carregam no núcleo (viem e zod)
 ok 38 - dependências aprovadas carregam no núcleo (viem e zod)
   ---
-  duration_ms: 6.8909
+  duration_ms: 12.837
   type: 'test'
   ...
 # Subtest: modelo semântico do ERC-20
     # Subtest: rótulo obrigatório e pressupostos explícitos
     ok 1 - rótulo obrigatório e pressupostos explícitos
       ---
-      duration_ms: 7.3749
+      duration_ms: 4.4801
       type: 'test'
       ...
     # Subtest: transfer: move o valor; estado de entrada intacto (imutável)
     ok 2 - transfer: move o valor; estado de entrada intacto (imutável)
       ---
-      duration_ms: 2.8721
+      duration_ms: 2.2679
       type: 'test'
       ...
     # Subtest: transfer com saldo insuficiente → REJEITADO e estado preservado
     ok 3 - transfer com saldo insuficiente → REJEITADO e estado preservado
       ---
-      duration_ms: 0.8976
+      duration_ms: 0.6924
       type: 'test'
       ...
     # Subtest: fronteiras: transferir exatamente o saldo; valor zero; valor acima de 2^256-1 inválido
     ok 4 - fronteiras: transferir exatamente o saldo; valor zero; valor acima de 2^256-1 inválido
       ---
-      duration_ms: 0.8776
+      duration_ms: 0.5801
       type: 'test'
       ...
     # Subtest: endereços e parâmetros inválidos → INVALIDO, sem efeito
     ok 5 - endereços e parâmetros inválidos → INVALIDO, sem efeito
       ---
-      duration_ms: 0.8873
+      duration_ms: 0.529
       type: 'test'
       ...
     # Subtest: approve limitado substitui (não soma); approve(0) zera; nada se move agora
     ok 6 - approve limitado substitui (não soma); approve(0) zera; nada se move agora
       ---
-      duration_ms: 1.7621
+      duration_ms: 0.8998
       type: 'test'
       ...
     # Subtest: approve ilimitado: permissão máxima, consequência futura explícita, sem percentuais inventados
     ok 7 - approve ilimitado: permissão máxima, consequência futura explícita, sem percentuais inventados
       ---
-      duration_ms: 1.0145
+      duration_ms: 0.6533
       type: 'test'
       ...
     # Subtest: transferFrom: consome permissão limitada; ilimitada não diminui; insuficiências rejeitam sem alterar
     ok 8 - transferFrom: consome permissão limitada; ilimitada não diminui; insuficiências rejeitam sem alterar
       ---
-      duration_ms: 1.3594
+      duration_ms: 1.3059
       type: 'test'
       ...
     # Subtest: operação desconhecida ou contrato fora do registro → NAO_MODELADO (nada inventado)
     ok 9 - operação desconhecida ou contrato fora do registro → NAO_MODELADO (nada inventado)
       ---
-      duration_ms: 1.7306
+      duration_ms: 1.2359
       type: 'test'
       ...
     1..9
 ok 39 - modelo semântico do ERC-20
   ---
-  duration_ms: 34.1378
+  duration_ms: 17.4684
   type: 'suite'
   ...
 # Subtest: S1 — envenenamento de endereço em destinatários e spenders
     # Subtest: fronteira do critério: 6 primeiros + 4 últimos iguais; endereço idêntico, curto ou com 1 dígito a menos não é semelhante
     ok 1 - fronteira do critério: 6 primeiros + 4 últimos iguais; endereço idêntico, curto ou com 1 dígito a menos não é semelhante
       ---
-      duration_ms: 2.293
+      duration_ms: 2.6676
       type: 'test'
       ...
     # Subtest: transfer para imitação da carteira oficial → PERIGO; desconhecido sem semelhança continua ATENÇÃO; oficial continua BAIXO
     ok 2 - transfer para imitação da carteira oficial → PERIGO; desconhecido sem semelhança continua ATENÇÃO; oficial continua BAIXO
       ---
-      duration_ms: 6.5236
+      duration_ms: 6.7375
       type: 'test'
       ...
     # Subtest: approve finito para imitação do spender oficial → PERIGO; approve(0) para imitação só informa (revogação não amplia risco)
     ok 3 - approve finito para imitação do spender oficial → PERIGO; approve(0) para imitação só informa (revogação não amplia risco)
       ---
-      duration_ms: 2.2132
+      duration_ms: 2.11
       type: 'test'
       ...
     # Subtest: transferFrom com destino imitando a carteira oficial → PERIGO, mesmo com fundos do próprio remetente
     ok 4 - transferFrom com destino imitando a carteira oficial → PERIGO, mesmo com fundos do próprio remetente
       ---
-      duration_ms: 1.2966
+      duration_ms: 1.2279
       type: 'test'
       ...
     1..4
 ok 40 - S1 — envenenamento de endereço em destinatários e spenders
   ---
-  duration_ms: 15.2691
+  duration_ms: 16.4636
   type: 'suite'
   ...
 # Subtest: S2 — transferFrom: origem, destino e remetente
     # Subtest: terceiro → próprio remetente: ATENÇÃO (não PERIGO, e nunca BAIXO), com explicação do risco de 'reembolso'
     ok 1 - terceiro → próprio remetente: ATENÇÃO (não PERIGO, e nunca BAIXO), com explicação do risco de 'reembolso'
       ---
-      duration_ms: 1.4904
+      duration_ms: 1.3685
       type: 'test'
       ...
     # Subtest: terceiro → destino desconhecido continua PERIGO; carteira revogada continua PERIGO; próprio remetente → oficial continua ATENÇÃO
     ok 2 - terceiro → destino desconhecido continua PERIGO; carteira revogada continua PERIGO; próprio remetente → oficial continua ATENÇÃO
       ---
-      duration_ms: 1.678
+      duration_ms: 1.6468
       type: 'test'
       ...
     # Subtest: terceiro → próprio remetente com valor nativo ou ilimitado não vira BAIXO
     ok 3 - terceiro → próprio remetente com valor nativo ou ilimitado não vira BAIXO
       ---
-      duration_ms: 0.9147
+      duration_ms: 0.5925
       type: 'test'
       ...
     1..3
 ok 41 - S2 — transferFrom: origem, destino e remetente
   ---
-  duration_ms: 5.0415
+  duration_ms: 4.3976
   type: 'suite'
   ...
 # Subtest: S3 — carteiras citadas em mensagens
     # Subtest: extração e rede: só a rede explícita é considerada; ambígua ou ausente → null
     ok 1 - extração e rede: só a rede explícita é considerada; ambígua ou ausente → null
       ---
-      duration_ms: 3.1962
+      duration_ms: 2.8088
       type: 'test'
       ...
     # Subtest: carteira não registrada em mensagem neutra → ALERTA (não PERIGO), com orientação preventiva
     ok 2 - carteira não registrada em mensagem neutra → ALERTA (não PERIGO), com orientação preventiva
       ---
-      duration_ms: 89.4556
+      duration_ms: 86.0925
       type: 'test'
       ...
     # Subtest: carteira oficial citada numa mensagem neutra NÃO vira OK (texto não autenticado) e não gera alerta de carteira
     ok 3 - carteira oficial citada numa mensagem neutra NÃO vira OK (texto não autenticado) e não gera alerta de carteira
       ---
-      duration_ms: 31.3445
+      duration_ms: 30.9742
       type: 'test'
       ...
     # Subtest: carteira cancelada ou imitação em mensagem → indício alto (PERIGO); rede divergente → indício médio
     ok 4 - carteira cancelada ou imitação em mensagem → indício alto (PERIGO); rede divergente → indício médio
       ---
-      duration_ms: 57.5465
+      duration_ms: 63.4585
       type: 'test'
       ...
     # Subtest: sem rede no texto: carteira oficial não é dada como confirmada na rede — fica informativa pedindo confirmar a rede
     ok 5 - sem rede no texto: carteira oficial não é dada como confirmada na rede — fica informativa pedindo confirmar a rede
       ---
-      duration_ms: 0.7438
+      duration_ms: 0.4246
       type: 'test'
       ...
     1..5
 ok 42 - S3 — carteiras citadas em mensagens
   ---
-  duration_ms: 185.507
+  duration_ms: 185.0037
   type: 'suite'
   ...
 # Subtest: S4 — pedidos de credenciais (OTP, código por SMS, frase de recuperação)
     # Subtest: pedidos efetivos em linguagem natural são reconhecidos
     ok 1 - pedidos efetivos em linguagem natural são reconhecidos
       ---
-      duration_ms: 6.3725
+      duration_ms: 2.4716
       type: 'test'
       ...
     # Subtest: comunicados educativos que orientam a NÃO compartilhar não são pedidos
     ok 2 - comunicados educativos que orientam a NÃO compartilhar não são pedidos
       ---
-      duration_ms: 0.5188
+      duration_ms: 1.2454
       type: 'test'
       ...
     1..2
 ok 43 - S4 — pedidos de credenciais (OTP, código por SMS, frase de recuperação)
   ---
-  duration_ms: 7.4618
+  duration_ms: 4.1058
   type: 'suite'
   ...
 # Subtest: S5 — autorização indeterminada com pedido de assinatura
     # Subtest: INDETERMINADO + pedido efetivo de aprovação → ALERTA (não PERIGO); estado técnico continua INDETERMINADO
     ok 1 - INDETERMINADO + pedido efetivo de aprovação → ALERTA (não PERIGO); estado técnico continua INDETERMINADO
       ---
-      duration_ms: 16.5229
+      duration_ms: 16.5379
       type: 'test'
       ...
     # Subtest: INDETERMINADO sem pedido de assinatura continua ABSTÉM; nunca OK; aviso negado não conta como pedido
     ok 2 - INDETERMINADO sem pedido de assinatura continua ABSTÉM; nunca OK; aviso negado não conta como pedido
       ---
-      duration_ms: 31.9171
+      duration_ms: 28.6974
       type: 'test'
       ...
     1..2
 ok 44 - S5 — autorização indeterminada com pedido de assinatura
   ---
-  duration_ms: 49.6405
+  duration_ms: 45.7203
   type: 'suite'
   ...
 # Subtest: C1 — normalização delimitada do texto de comunicados
     # Subtest: equivalência de apresentação: só espaços, tabulações e quebras de linha
     ok 1 - equivalência de apresentação: só espaços, tabulações e quebras de linha
       ---
-      duration_ms: 1.2132
+      duration_ms: 0.8017
       type: 'test'
       ...
     # Subtest: comunicado com quebras de linha/espaços diferentes → RECOGNIZED com NORMALIZED_EQUAL; com link trocado → DIFFERENT
     ok 2 - comunicado com quebras de linha/espaços diferentes → RECOGNIZED com NORMALIZED_EQUAL; com link trocado → DIFFERENT
       ---
-      duration_ms: 59.2928
+      duration_ms: 77.1909
       type: 'test'
       ...
     1..2
 ok 45 - C1 — normalização delimitada do texto de comunicados
   ---
-  duration_ms: 60.9077
+  duration_ms: 78.3876
   type: 'suite'
   ...
 # Subtest: C3 — descrição de golpe de terceiros em avisos legítimos
     # Subtest: aviso que descreve golpe não vira pedido de assinatura nem de credencial
     ok 1 - aviso que descreve golpe não vira pedido de assinatura nem de credencial
       ---
-      duration_ms: 0.5146
+      duration_ms: 0.5693
       type: 'test'
       ...
     # Subtest: pedido direto continua detectado, mesmo citando fraudes na mesma mensagem
     ok 2 - pedido direto continua detectado, mesmo citando fraudes na mesma mensagem
       ---
-      duration_ms: 0.3993
+      duration_ms: 0.3853
       type: 'test'
       ...
     1..2
 ok 46 - C3 — descrição de golpe de terceiros em avisos legítimos
   ---
-  duration_ms: 1.3172
+  duration_ms: 1.3509
   type: 'suite'
   ...
 # Subtest: isolamento: autoridade do sandbox é descartável, distinta da raiz do produto, e nenhuma chave privada é exposta
 ok 47 - isolamento: autoridade do sandbox é descartável, distinta da raiz do produto, e nenhuma chave privada é exposta
   ---
-  duration_ms: 197.9582
+  duration_ms: 193.4334
   type: 'test'
   ...
 # Subtest: isolamento: o verificador do PRODUTO recusa o registro do sandbox e vice-versa
 ok 48 - isolamento: o verificador do PRODUTO recusa o registro do sandbox e vice-versa
   ---
-  duration_ms: 55.3614
+  duration_ms: 55.4215
   type: 'test'
   ...
 # Subtest: verificação real: registro do sandbox é válido; 1 byte adulterado → INVALID
 ok 49 - verificação real: registro do sandbox é válido; 1 byte adulterado → INVALID
   ---
-  duration_ms: 81.3157
+  duration_ms: 55.4284
   type: 'test'
   ...
 # Subtest: isca: comunicado adulterado com carteira IMITADORA → PERIGO; imitadora ≠ oficial comprometida
 ok 50 - isca: comunicado adulterado com carteira IMITADORA → PERIGO; imitadora ≠ oficial comprometida
   ---
-  duration_ms: 65.5214
+  duration_ms: 66.1348
   type: 'test'
   ...
 # Subtest: defesa: chave do registro não aprova; rascunho alterado após aprovação é recusado; aprovação legítima passa
 ok 51 - defesa: chave do registro não aprova; rascunho alterado após aprovação é recusado; aprovação legítima passa
   ---
-  duration_ms: 63.5953
+  duration_ms: 61.8653
   type: 'test'
   ...
 # Subtest: revogação autenticada: mesma carteira RECOGNIZED (v1) → REVOKED (v2); v1 reapresentado depois é rollback
 ok 52 - revogação autenticada: mesma carteira RECOGNIZED (v1) → REVOKED (v2); v1 reapresentado depois é rollback
   ---
-  duration_ms: 78.7097
+  duration_ms: 74.0969
   type: 'test'
   ...
 # Subtest: armadilha (etapa 4): approve ilimitado para a carteira imitadora → PERIGO com envenenamento explicado
 ok 53 - armadilha (etapa 4): approve ilimitado para a carteira imitadora → PERIGO com envenenamento explicado
   ---
-  duration_ms: 27.1884
+  duration_ms: 30.9478
   type: 'test'
   ...
 # Subtest: depois da revogação, o próprio comunicado oficial (que cita a carteira comprometida) passa a alertar
 ok 54 - depois da revogação, o próprio comunicado oficial (que cita a carteira comprometida) passa a alertar
   ---
-  duration_ms: 55.0454
+  duration_ms: 90.5011
   type: 'test'
   ...
 # Subtest: experimento A/B/C: só A (oficial revogada) muda; B (imitadora) e C (outra oficial, resgates) permanecem
 ok 55 - experimento A/B/C: só A (oficial revogada) muda; B (imitadora) e C (outra oficial, resgates) permanecem
   ---
-  duration_ms: 138.9861
+  duration_ms: 91.6424
   type: 'test'
   ...
 # Subtest: indícios textuais (determinísticos e explicáveis)
     # Subtest: cada indício traz id da regra, evidência, explicação, limitação e orientação
     ok 1 - cada indício traz id da regra, evidência, explicação, limitação e orientação
       ---
-      duration_ms: 6.7993
+      duration_ms: 8.544
       type: 'test'
       ...
     # Subtest: avisos de segurança e negações não disparam credenciais nem pressão para assinar
     ok 2 - avisos de segurança e negações não disparam credenciais nem pressão para assinar
       ---
-      duration_ms: 4.0014
+      duration_ms: 4.1074
       type: 'test'
       ...
     # Subtest: categorias prioritárias
     ok 3 - categorias prioritárias
       ---
-      duration_ms: 3.4952
+      duration_ms: 3.3232
       type: 'test'
       ...
     # Subtest: termo de credencial sem pedido (ex.: nome de token) não é solicitação de credenciais
     ok 4 - termo de credencial sem pedido (ex.: nome de token) não é solicitação de credenciais
       ---
-      duration_ms: 1.0187
+      duration_ms: 0.9936
       type: 'test'
       ...
     # Subtest: referência de data (“a partir de hoje”) não é tratada como pressão de tempo
     ok 5 - referência de data (“a partir de hoje”) não é tratada como pressão de tempo
       ---
-      duration_ms: 0.5434
+      duration_ms: 0.5724
       type: 'test'
       ...
     # Subtest: texto vazio ou neutro não gera indícios (ausência não prova segurança)
     ok 6 - texto vazio ou neutro não gera indícios (ausência não prova segurança)
       ---
-      duration_ms: 0.4944
+      duration_ms: 0.5028
       type: 'test'
       ...
     1..6
 ok 56 - indícios textuais (determinísticos e explicáveis)
   ---
-  duration_ms: 20.3214
+  duration_ms: 21.9981
   type: 'suite'
   ...
 # Subtest: sinais técnicos de links e carteiras (sem visitar nada)
     # Subtest: domínio semelhante, oficial como subdomínio, marca em domínio não registrado e link oficial
     ok 1 - domínio semelhante, oficial como subdomínio, marca em domínio não registrado e link oficial
       ---
-      duration_ms: 3.4529
+      duration_ms: 4.072
       type: 'test'
       ...
     # Subtest: envenenamento de endereço e rede divergente
     ok 2 - envenenamento de endereço e rede divergente
       ---
-      duration_ms: 0.9291
+      duration_ms: 1.0467
       type: 'test'
       ...
     1..2
 ok 57 - sinais técnicos de links e carteiras (sem visitar nada)
   ---
-  duration_ms: 5.2724
+  duration_ms: 6.012
   type: 'suite'
   ...
 # Subtest: síntese: quatro dimensões, sem selo único
     # Subtest: comunicado legítimo urgente e registrado → OK, mas o indício de urgência continua visível
     ok 1 - comunicado legítimo urgente e registrado → OK, mas o indício de urgência continua visível
       ---
-      duration_ms: 74.0456
+      duration_ms: 73.6206
       type: 'test'
       ...
     # Subtest: código verdadeiro com texto adulterado e pedido de senha → PERIGO
     ok 2 - código verdadeiro com texto adulterado e pedido de senha → PERIGO
       ---
-      duration_ms: 34.9786
+      duration_ms: 30.1617
       type: 'test'
       ...
     # Subtest: mensagem ambígua (autoridade alegada, sem link nem código) → ABSTEM
     ok 3 - mensagem ambígua (autoridade alegada, sem link nem código) → ABSTEM
       ---
-      duration_ms: 30.1078
+      duration_ms: 26.4569
       type: 'test'
       ...
     # Subtest: mensagem neutra com link oficial não vira OK (texto não autenticado) e com link parecido vira PERIGO
     ok 4 - mensagem neutra com link oficial não vira OK (texto não autenticado) e com link parecido vira PERIGO
       ---
-      duration_ms: 115.0385
+      duration_ms: 80.4896
       type: 'test'
       ...
     # Subtest: separação de autenticidade e risco: carteira reconhecida não rebaixa um approve ilimitado
     ok 5 - separação de autenticidade e risco: carteira reconhecida não rebaixa um approve ilimitado
       ---
-      duration_ms: 51.8962
+      duration_ms: 42.9886
       type: 'test'
       ...
     # Subtest: contexto com pressão para assinar eleva uma transação de risco baixo
     ok 6 - contexto com pressão para assinar eleva uma transação de risco baixo
       ---
-      duration_ms: 23.2691
+      duration_ms: 28.9464
       type: 'test'
       ...
     1..6
 ok 58 - síntese: quatro dimensões, sem selo único
   ---
-  duration_ms: 330.7474
+  duration_ms: 283.9053
   type: 'suite'
   ...
 # Subtest: detecção determinística do tipo de entrada
 ok 59 - detecção determinística do tipo de entrada
   ---
-  duration_ms: 4.1843
+  duration_ms: 4.1616
   type: 'test'
   ...
 # Subtest: mensagem com link embutido expõe o link para verificação separada
 ok 60 - mensagem com link embutido expõe o link para verificação separada
   ---
-  duration_ms: 0.604
+  duration_ms: 0.5631
   type: 'test'
   ...
 # Subtest: parser JSON estrito
     # Subtest: equivale a JSON.parse em documentos válidos
     ok 1 - equivale a JSON.parse em documentos válidos
       ---
-      duration_ms: 5.6963
+      duration_ms: 5.6977
       type: 'test'
       ...
     # Subtest: rejeita chave duplicada, inclusive escrita com escape equivalente
     ok 2 - rejeita chave duplicada, inclusive escrita com escape equivalente
       ---
-      duration_ms: 1.6665
+      duration_ms: 1.6434
       type: 'test'
       ...
     # Subtest: rejeita chaves de poluição de protótipo
     ok 3 - rejeita chaves de poluição de protótipo
       ---
-      duration_ms: 0.6093
+      duration_ms: 0.6578
       type: 'test'
       ...
     # Subtest: rejeita sintaxe inválida, conteúdo extra, BOM e controles
     ok 4 - rejeita sintaxe inválida, conteúdo extra, BOM e controles
       ---
-      duration_ms: 1.0504
+      duration_ms: 1.1898
       type: 'test'
       ...
     # Subtest: limites de profundidade e de tamanho de string
     ok 5 - limites de profundidade e de tamanho de string
       ---
-      duration_ms: 1.073
+      duration_ms: 1.2245
       type: 'test'
       ...
     1..5
 ok 61 - parser JSON estrito
   ---
-  duration_ms: 13.6608
+  duration_ms: 14.2779
   type: 'suite'
   ...
 # Subtest: normalização de URL
     # Subtest: forma canônica preserva caminho, query e fragmento e remove a porta padrão
     ok 1 - forma canônica preserva caminho, query e fragmento e remove a porta padrão
       ---
-      duration_ms: 1.453
+      duration_ms: 1.46
       type: 'test'
       ...
     # Subtest: caminho vazio vira /
     ok 2 - caminho vazio vira /
       ---
-      duration_ms: 0.8253
+      duration_ms: 0.8994
       type: 'test'
       ...
     # Subtest: IDN é convertido em punycode (homógrafos ficam visíveis como xn--)
     ok 3 - IDN é convertido em punycode (homógrafos ficam visíveis como xn--)
       ---
-      duration_ms: 0.7659
+      duration_ms: 0.8356
       type: 'test'
       ...
     # Subtest: rejeições conservadoras
     ok 4 - rejeições conservadoras
       ---
-      duration_ms: 1.0013
+      duration_ms: 1.0099
       type: 'test'
       ...
     1..4
 ok 62 - normalização de URL
   ---
-  duration_ms: 5.0959
+  duration_ms: 5.2714
   type: 'suite'
   ...
 # Subtest: carteira (endereço + rede)
     # Subtest: carteira registrada na rede correta → RECOGNIZED
     ok 1 - carteira registrada na rede correta → RECOGNIZED
       ---
-      duration_ms: 95.3439
+      duration_ms: 89.6584
       type: 'test'
       ...
     # Subtest: mesma carteira em minúsculas → RECOGNIZED (checksum não exigido sem caixa mista)
     ok 2 - mesma carteira em minúsculas → RECOGNIZED (checksum não exigido sem caixa mista)
       ---
-      duration_ms: 28.6171
+      duration_ms: 30.6047
       type: 'test'
       ...
     # Subtest: mesmo endereço em outra rede → UNRECOGNIZED
     ok 3 - mesmo endereço em outra rede → UNRECOGNIZED
       ---
-      duration_ms: 77.9781
+      duration_ms: 64.7493
       type: 'test'
       ...
     # Subtest: um caractere diferente → UNRECOGNIZED (ou checksum inválido)
     ok 4 - um caractere diferente → UNRECOGNIZED (ou checksum inválido)
       ---
-      duration_ms: 24.7377
+      duration_ms: 21.7557
       type: 'test'
       ...
     # Subtest: caixa mista com checksum EIP-55 inválido → INCONCLUSIVE, sem consultar o registro
     ok 5 - caixa mista com checksum EIP-55 inválido → INCONCLUSIVE, sem consultar o registro
       ---
-      duration_ms: 9.3363
+      duration_ms: 8.334
       type: 'test'
       ...
     # Subtest: mesma carteira e rede, mas finalidade não registrada → UNRECOGNIZED
     ok 6 - mesma carteira e rede, mas finalidade não registrada → UNRECOGNIZED
       ---
-      duration_ms: 39.765
+      duration_ms: 40.0495
       type: 'test'
       ...
     # Subtest: finalidade não informada → INCONCLUSIVE (endereço, rede e contexto juntos)
     ok 7 - finalidade não informada → INCONCLUSIVE (endereço, rede e contexto juntos)
       ---
-      duration_ms: 6.9721
+      duration_ms: 6.9215
       type: 'test'
       ...
     # Subtest: reconhecimento da carteira avisa que não garante transferência segura
     ok 8 - reconhecimento da carteira avisa que não garante transferência segura
       ---
-      duration_ms: 21.4436
+      duration_ms: 17.1925
       type: 'test'
       ...
     # Subtest: sem rede selecionada, formato inválido → INCONCLUSIVE
     ok 9 - sem rede selecionada, formato inválido → INCONCLUSIVE
       ---
-      duration_ms: 9.5057
+      duration_ms: 6.2646
       type: 'test'
       ...
     # Subtest: normalizeWallet exige rede e devolve CAIP-10
     ok 10 - normalizeWallet exige rede e devolve CAIP-10
       ---
-      duration_ms: 2.5707
+      duration_ms: 1.7603
       type: 'test'
       ...
     # Subtest: carteira registrada com endereço sem checksum canônico (assinado) → INVALID
     ok 11 - carteira registrada com endereço sem checksum canônico (assinado) → INVALID
       ---
-      duration_ms: 23.8874
+      duration_ms: 20.3712
       type: 'test'
       ...
     1..11
 ok 63 - carteira (endereço + rede)
   ---
-  duration_ms: 345.2332
+  duration_ms: 312.4639
   type: 'suite'
   ...
 # Subtest: código e mensagem de comunicado
     # Subtest: código sozinho → RECOGNIZED, mas avisa que não autentica a mensagem e mostra o original
     ok 1 - código sozinho → RECOGNIZED, mas avisa que não autentica a mensagem e mostra o original
       ---
-      duration_ms: 22.1624
+      duration_ms: 16.4942
       type: 'test'
       ...
     # Subtest: código digitado em minúsculas e com O no lugar de 0 → mesmo comunicado
     ok 2 - código digitado em minúsculas e com O no lugar de 0 → mesmo comunicado
       ---
-      duration_ms: 22.3024
+      duration_ms: 11.5592
       type: 'test'
       ...
     # Subtest: código + texto idêntico → RECOGNIZED (texto confere)
     ok 3 - código + texto idêntico → RECOGNIZED (texto confere)
       ---
-      duration_ms: 24.3526
+      duration_ms: 16.0334
       type: 'test'
       ...
     # Subtest: texto com CRLF e espaços nas extremidades → normalizado, confere
     ok 4 - texto com CRLF e espaços nas extremidades → normalizado, confere
       ---
-      duration_ms: 19.1058
+      duration_ms: 15.4907
       type: 'test'
       ...
     # Subtest: código verdadeiro + texto adulterado → UNRECOGNIZED com divergência destacada
     ok 5 - código verdadeiro + texto adulterado → UNRECOGNIZED com divergência destacada
       ---
-      duration_ms: 18.3308
+      duration_ms: 16.539
       type: 'test'
       ...
     # Subtest: diferença só de caixa ou de acentuação é divergência (sem equivalência semântica)
     ok 6 - diferença só de caixa ou de acentuação é divergência (sem equivalência semântica)
       ---
-      duration_ms: 16.406
+      duration_ms: 14.2528
       type: 'test'
       ...
     # Subtest: mensagem colada contendo o código → código extraído automaticamente
     ok 7 - mensagem colada contendo o código → código extraído automaticamente
       ---
-      duration_ms: 22.3901
+      duration_ms: 17.0444
       type: 'test'
       ...
     # Subtest: mensagem idêntica sem código → RECOGNIZED pela busca do texto exato
     ok 8 - mensagem idêntica sem código → RECOGNIZED pela busca do texto exato
       ---
-      duration_ms: 18.1896
+      duration_ms: 14.509
       type: 'test'
       ...
     # Subtest: comunicado legítimo com urgência continua reconhecido (urgência ≠ fraude)
     ok 9 - comunicado legítimo com urgência continua reconhecido (urgência ≠ fraude)
       ---
-      duration_ms: 16.0907
+      duration_ms: 16.2876
       type: 'test'
       ...
     # Subtest: mensagem fraudulenta sem código e sem sinais óbvios → UNRECOGNIZED (texto não registrado)
     ok 10 - mensagem fraudulenta sem código e sem sinais óbvios → UNRECOGNIZED (texto não registrado)
       ---
-      duration_ms: 16.9622
+      duration_ms: 17.298
       type: 'test'
       ...
     # Subtest: código inexistente com formato válido → UNRECOGNIZED
     ok 11 - código inexistente com formato válido → UNRECOGNIZED
       ---
-      duration_ms: 16.6033
+      duration_ms: 15.7762
       type: 'test'
       ...
     # Subtest: comunicado revogado → REVOKED com motivo
     ok 12 - comunicado revogado → REVOKED com motivo
       ---
-      duration_ms: 19.5397
+      duration_ms: 16.8122
       type: 'test'
       ...
     # Subtest: código malformado, vazio ou texto acima do limite → INCONCLUSIVE sem consultar o registro
     ok 13 - código malformado, vazio ou texto acima do limite → INCONCLUSIVE sem consultar o registro
       ---
-      duration_ms: 9.6773
+      duration_ms: 5.7501
       type: 'test'
       ...
     # Subtest: texto oficial alterado no manifesto sem nova assinatura → INVALID
     ok 14 - texto oficial alterado no manifesto sem nova assinatura → INVALID
       ---
-      duration_ms: 15.8786
+      duration_ms: 14.689
       type: 'test'
       ...
     # Subtest: comunicado com textHash incoerente (assinado) → INVALID
     ok 15 - comunicado com textHash incoerente (assinado) → INVALID
       ---
-      duration_ms: 18.9187
+      duration_ms: 17.1393
       type: 'test'
       ...
     # Subtest: dois comunicados com o mesmo texto (assinado) → INVALID (busca por texto ambígua)
     ok 16 - dois comunicados com o mesmo texto (assinado) → INVALID (busca por texto ambígua)
       ---
-      duration_ms: 18.9153
+      duration_ms: 17.1267
       type: 'test'
       ...
     # Subtest: diffText destaca apenas o trecho alterado
     ok 17 - diffText destaca apenas o trecho alterado
       ---
-      duration_ms: 0.7656
+      duration_ms: 0.5541
       type: 'test'
       ...
     1..17
 ok 64 - código e mensagem de comunicado
   ---
-  duration_ms: 299.0395
+  duration_ms: 245.4343
   type: 'suite'
   ...
 # Subtest: documento PDF (SHA-256 local)
     # Subtest: PDF oficial → RECOGNIZED, informando que nada foi enviado
     ok 1 - PDF oficial → RECOGNIZED, informando que nada foi enviado
       ---
-      duration_ms: 62.0745
+      duration_ms: 74.5135
       type: 'test'
       ...
     # Subtest: PDF com um único byte alterado → UNRECOGNIZED
     ok 2 - PDF com um único byte alterado → UNRECOGNIZED
       ---
-      duration_ms: 26.7099
+      duration_ms: 23.8522
       type: 'test'
       ...
     # Subtest: arquivo vazio, não PDF ou acima de 20 MB → INCONCLUSIVE sem consultar o registro
     ok 3 - arquivo vazio, não PDF ou acima de 20 MB → INCONCLUSIVE sem consultar o registro
       ---
-      duration_ms: 7.0424
+      duration_ms: 5.7217
       type: 'test'
       ...
     # Subtest: documento expirado no registro → STALE
     ok 4 - documento expirado no registro → STALE
       ---
-      duration_ms: 33.4829
+      duration_ms: 26.7119
       type: 'test'
       ...
     1..4
 ok 65 - documento PDF (SHA-256 local)
   ---
-  duration_ms: 130.3446
+  duration_ms: 131.7357
   type: 'suite'
   ...
 # Subtest: separação entre tipos
     # Subtest: hash de um tipo nunca corresponde a entrada de outro tipo
     ok 1 - hash de um tipo nunca corresponde a entrada de outro tipo
       ---
-      duration_ms: 18.6193
+      duration_ms: 16.6572
       type: 'test'
       ...
     # Subtest: walletEntry normaliza para checksum e NOW é fixo
     ok 2 - walletEntry normaliza para checksum e NOW é fixo
       ---
-      duration_ms: 0.7298
+      duration_ms: 1.6844
       type: 'test'
       ...
     1..2
 ok 66 - separação entre tipos
   ---
-  duration_ms: 19.7023
+  duration_ms: 18.6247
   type: 'suite'
   ...
 # Subtest: manifesto válido (positivos)
     # Subtest: URL oficial exata → RECOGNIZED com versão, validade e emissor
     ok 1 - URL oficial exata → RECOGNIZED com versão, validade e emissor
       ---
-      duration_ms: 88.1506
+      duration_ms: 85.9326
       type: 'test'
       ...
     # Subtest: query oficial preservada → RECOGNIZED
     ok 2 - query oficial preservada → RECOGNIZED
       ---
-      duration_ms: 35.8192
+      duration_ms: 22.7313
       type: 'test'
       ...
     # Subtest: variações que o parser padroniza (host em maiúsculas, :443) → RECOGNIZED
     ok 3 - variações que o parser padroniza (host em maiúsculas, :443) → RECOGNIZED
       ---
-      duration_ms: 68.4163
+      duration_ms: 48.3837
       type: 'test'
       ...
     # Subtest: fragmento (\#) NÃO é descartado: rota SPA diferente não é reconhecida em silêncio
     ok 4 - fragmento (\#) NÃO é descartado: rota SPA diferente não é reconhecida em silêncio
       ---
-      duration_ms: 130.9486
+      duration_ms: 53.6183
       type: 'test'
       ...
     # Subtest: fragmento registrado explicitamente pela empresa é reconhecido só com o mesmo fragmento
     ok 5 - fragmento registrado explicitamente pela empresa é reconhecido só com o mesmo fragmento
       ---
-      duration_ms: 63.6054
+      duration_ms: 51.9611
       type: 'test'
       ...
     # Subtest: consultas repetidas legítimas da mesma versão continuam reconhecidas
     ok 6 - consultas repetidas legítimas da mesma versão continuam reconhecidas
       ---
-      duration_ms: 100.2568
+      duration_ms: 78.1383
       type: 'test'
       ...
     1..6
 ok 67 - manifesto válido (positivos)
   ---
-  duration_ms: 493.3365
+  duration_ms: 344.6072
   type: 'suite'
   ...
 # Subtest: integridade e autenticidade (I1, I4, I12)
     # Subtest: conteúdo adulterado após a assinatura → INVALID
     ok 1 - conteúdo adulterado após a assinatura → INVALID
       ---
-      duration_ms: 17.9798
+      duration_ms: 18.5073
       type: 'test'
       ...
     # Subtest: um único byte de espaço a mais no manifesto → INVALID (hash dos bytes exatos)
     ok 2 - um único byte de espaço a mais no manifesto → INVALID (hash dos bytes exatos)
       ---
-      duration_ms: 18.8407
+      duration_ms: 12.6888
       type: 'test'
       ...
     # Subtest: URL fraudulenta inserida no manifesto sem nova assinatura → INVALID, nunca RECOGNIZED
     ok 3 - URL fraudulenta inserida no manifesto sem nova assinatura → INVALID, nunca RECOGNIZED
       ---
-      duration_ms: 19.2011
+      duration_ms: 23.2903
       type: 'test'
       ...
     # Subtest: assinatura corrompida → INVALID
     ok 4 - assinatura corrompida → INVALID
       ---
-      duration_ms: 11.7537
+      duration_ms: 8.2143
       type: 'test'
       ...
     # Subtest: autoridade desconhecida → INVALID
     ok 5 - autoridade desconhecida → INVALID
       ---
-      duration_ms: 18.7543
+      duration_ms: 13.0043
       type: 'test'
       ...
     # Subtest: chave de autorização de operações não pode assinar registro → INVALID (separação de chaves)
     ok 6 - chave de autorização de operações não pode assinar registro → INVALID (separação de chaves)
       ---
-      duration_ms: 16.8814
+      duration_ms: 14.9357
       type: 'test'
       ...
     # Subtest: a autoridade vem da configuração fixada, não do conteúdo recebido
     ok 7 - a autoridade vem da configuração fixada, não do conteúdo recebido
       ---
-      duration_ms: 15.3461
+      duration_ms: 16.4821
       type: 'test'
       ...
     # Subtest: assinatura de outro domínio EIP-712 (chainId diferente) → INVALID (I3)
     ok 8 - assinatura de outro domínio EIP-712 (chainId diferente) → INVALID (I3)
       ---
-      duration_ms: 19.7444
+      duration_ms: 15.9177
       type: 'test'
       ...
     # Subtest: âncora de outro emissor (assinada pela autoridade) → INVALID
     ok 9 - âncora de outro emissor (assinada pela autoridade) → INVALID
       ---
-      duration_ms: 15.9283
+      duration_ms: 15.2308
       type: 'test'
       ...
     # Subtest: âncora e manifesto com versões divergentes → INVALID
     ok 10 - âncora e manifesto com versões divergentes → INVALID
       ---
-      duration_ms: 16.322
+      duration_ms: 15.1675
       type: 'test'
       ...
     1..10
 ok 68 - integridade e autenticidade (I1, I4, I12)
   ---
-  duration_ms: 172.982
+  duration_ms: 155.1991
   type: 'suite'
   ...
 # Subtest: tempo, versão e rollback (I6, I7)
     # Subtest: manifesto expirado → STALE
     ok 1 - manifesto expirado → STALE
       ---
-      duration_ms: 21.5602
+      duration_ms: 22.3883
       type: 'test'
       ...
     # Subtest: emissão no futuro além da tolerância → INVALID
     ok 2 - emissão no futuro além da tolerância → INVALID
       ---
-      duration_ms: 16.4449
+      duration_ms: 17.2092
       type: 'test'
       ...
     # Subtest: emissão no futuro dentro da tolerância de relógio → aceita
     ok 3 - emissão no futuro dentro da tolerância de relógio → aceita
       ---
-      duration_ms: 18.5746
+      duration_ms: 18.3106
       type: 'test'
       ...
     # Subtest: validade incoerente (expira antes de emitir) → INVALID
     ok 4 - validade incoerente (expira antes de emitir) → INVALID
       ---
-      duration_ms: 18.2834
+      duration_ms: 17.195
       type: 'test'
       ...
     # Subtest: versão anterior à já verificada → INVALID (rollback)
     ok 5 - versão anterior à já verificada → INVALID (rollback)
       ---
-      duration_ms: 19.8171
+      duration_ms: 14.8428
       type: 'test'
       ...
     # Subtest: versão abaixo do mínimo fixado no verificador → INVALID
     ok 6 - versão abaixo do mínimo fixado no verificador → INVALID
       ---
-      duration_ms: 17.7436
+      duration_ms: 15.3283
       type: 'test'
       ...
     # Subtest: mesma versão com conteúdo diferente → INVALID (conflito)
     ok 7 - mesma versão com conteúdo diferente → INVALID (conflito)
       ---
-      duration_ms: 38.3253
+      duration_ms: 36.5997
       type: 'test'
       ...
     # Subtest: versão mais nova válida avança o checkpoint e a antiga passa a ser recusada
     ok 8 - versão mais nova válida avança o checkpoint e a antiga passa a ser recusada
       ---
-      duration_ms: 35.4059
+      duration_ms: 26.2327
       type: 'test'
       ...
     # Subtest: entrada com validade própria encerrada → UNRECOGNIZED
     ok 9 - entrada com validade própria encerrada → UNRECOGNIZED
       ---
-      duration_ms: 32.8901
+      duration_ms: 34.9915
       type: 'test'
       ...
     1..9
 ok 69 - tempo, versão e rollback (I6, I7)
   ---
-  duration_ms: 220.3581
+  duration_ms: 204.3054
   type: 'suite'
   ...
 # Subtest: revogação
     # Subtest: revogação autenticada → REVOKED com data e motivo
     ok 1 - revogação autenticada → REVOKED com data e motivo
       ---
-      duration_ms: 19.343
+      duration_ms: 20.0772
       type: 'test'
       ...
     # Subtest: REVOKED prevalece sobre STALE para entrada revogada de forma autenticada
     ok 2 - REVOKED prevalece sobre STALE para entrada revogada de forma autenticada
       ---
-      duration_ms: 18.402
+      duration_ms: 19.0527
       type: 'test'
       ...
     # Subtest: revogação não autenticada (status alterado sem assinatura) → INVALID, nunca REVOKED
     ok 3 - revogação não autenticada (status alterado sem assinatura) → INVALID, nunca REVOKED
       ---
-      duration_ms: 16.8364
+      duration_ms: 15.3375
       type: 'test'
       ...
     # Subtest: revogação assinada por chave desconhecida → INVALID
     ok 4 - revogação assinada por chave desconhecida → INVALID
       ---
-      duration_ms: 15.5236
+      duration_ms: 14.2264
       type: 'test'
       ...
     1..4
 ok 70 - revogação
   ---
-  duration_ms: 70.7323
+  duration_ms: 69.3226
   type: 'suite'
   ...
 # Subtest: URLs semelhantes, subdomínios, caminhos e parâmetros (exatidão)
     # Subtest: domínio parecido (l no lugar de i) → UNRECOGNIZED
     ok 1 - domínio parecido (l no lugar de i) → UNRECOGNIZED
       ---
-      duration_ms: 23.7284
+      duration_ms: 18.2819
       type: 'test'
       ...
     # Subtest: domínio oficial como subdomínio de outro → UNRECOGNIZED
     ok 2 - domínio oficial como subdomínio de outro → UNRECOGNIZED
       ---
-      duration_ms: 19.6605
+      duration_ms: 15.8952
       type: 'test'
       ...
     # Subtest: hífen no lugar do ponto → UNRECOGNIZED
     ok 3 - hífen no lugar do ponto → UNRECOGNIZED
       ---
-      duration_ms: 18.2576
+      duration_ms: 17.4995
       type: 'test'
       ...
     # Subtest: homógrafo com letra cirílica → UNRECOGNIZED
     ok 4 - homógrafo com letra cirílica → UNRECOGNIZED
       ---
-      duration_ms: 20.729
+      duration_ms: 16.2823
       type: 'test'
       ...
     # Subtest: subdomínio não autorizado → UNRECOGNIZED
     ok 5 - subdomínio não autorizado → UNRECOGNIZED
       ---
-      duration_ms: 15.7438
+      duration_ms: 15.3187
       type: 'test'
       ...
     # Subtest: domínio pai não autorizado para o caminho → UNRECOGNIZED
     ok 6 - domínio pai não autorizado para o caminho → UNRECOGNIZED
       ---
-      duration_ms: 16.8763
+      duration_ms: 16.8561
       type: 'test'
       ...
     # Subtest: barra final adicionada → UNRECOGNIZED
     ok 7 - barra final adicionada → UNRECOGNIZED
       ---
-      duration_ms: 18.3341
+      duration_ms: 18.9114
       type: 'test'
       ...
     # Subtest: caminho com caixa diferente → UNRECOGNIZED
     ok 8 - caminho com caixa diferente → UNRECOGNIZED
       ---
-      duration_ms: 18.922
+      duration_ms: 15.2251
       type: 'test'
       ...
     # Subtest: caminho estendido → UNRECOGNIZED
     ok 9 - caminho estendido → UNRECOGNIZED
       ---
-      duration_ms: 16.7094
+      duration_ms: 12.7043
       type: 'test'
       ...
     # Subtest: parâmetro acrescentado → UNRECOGNIZED
     ok 10 - parâmetro acrescentado → UNRECOGNIZED
       ---
-      duration_ms: 16.3563
+      duration_ms: 16.5925
       type: 'test'
       ...
     # Subtest: parâmetro alterado → UNRECOGNIZED
     ok 11 - parâmetro alterado → UNRECOGNIZED
       ---
-      duration_ms: 25.7083
+      duration_ms: 20.1711
       type: 'test'
       ...
     # Subtest: parâmetro com caixa diferente → UNRECOGNIZED
     ok 12 - parâmetro com caixa diferente → UNRECOGNIZED
       ---
-      duration_ms: 16.5462
+      duration_ms: 15.3314
       type: 'test'
       ...
     # Subtest: parâmetro adicional → UNRECOGNIZED
     ok 13 - parâmetro adicional → UNRECOGNIZED
       ---
-      duration_ms: 18.0796
+      duration_ms: 14.9296
       type: 'test'
       ...
     # Subtest: parâmetro removido → UNRECOGNIZED
     ok 14 - parâmetro removido → UNRECOGNIZED
       ---
-      duration_ms: 18.1127
+      duration_ms: 13.8124
       type: 'test'
       ...
     1..14
 ok 71 - URLs semelhantes, subdomínios, caminhos e parâmetros (exatidão)
   ---
-  duration_ms: 265.8961
+  duration_ms: 229.5025
   type: 'suite'
   ...
 # Subtest: entradas não interpretáveis → INCONCLUSIVE (sem consultar o registro)
     # Subtest: credenciais com @ para disfarçar o host
     ok 1 - credenciais com @ para disfarçar o host
       ---
-      duration_ms: 5.8979
+      duration_ms: 3.6747
       type: 'test'
       ...
     # Subtest: usuário e senha embutidos
     ok 2 - usuário e senha embutidos
       ---
-      duration_ms: 5.9029
+      duration_ms: 4.6111
       type: 'test'
       ...
     # Subtest: @ com usuário vazio
     ok 3 - @ com usuário vazio
       ---
-      duration_ms: 5.461
+      duration_ms: 3.9846
       type: 'test'
       ...
     # Subtest: http sem TLS
     ok 4 - http sem TLS
       ---
-      duration_ms: 8.3876
+      duration_ms: 5.7626
       type: 'test'
       ...
     # Subtest: sem esquema
     ok 5 - sem esquema
       ---
-      duration_ms: 5.3928
+      duration_ms: 5.1391
       type: 'test'
       ...
     # Subtest: porta não padrão
     ok 6 - porta não padrão
       ---
-      duration_ms: 6.1962
+      duration_ms: 5.2164
       type: 'test'
       ...
     # Subtest: host com ponto final
     ok 7 - host com ponto final
       ---
-      duration_ms: 4.6053
+      duration_ms: 8.8831
       type: 'test'
       ...
     # Subtest: espaço interno
     ok 8 - espaço interno
       ---
-      duration_ms: 4.6232
+      duration_ms: 4.7889
       type: 'test'
       ...
     # Subtest: esquema javascript
     ok 9 - esquema javascript
       ---
-      duration_ms: 5.0007
+      duration_ms: 5.5271
       type: 'test'
       ...
     # Subtest: vazio
     ok 10 - vazio
       ---
-      duration_ms: 4.9367
+      duration_ms: 4.7807
       type: 'test'
       ...
     # Subtest: acima do limite de tamanho
     ok 11 - acima do limite de tamanho
       ---
-      duration_ms: 4.9785
+      duration_ms: 4.7514
       type: 'test'
       ...
     1..11
 ok 72 - entradas não interpretáveis → INCONCLUSIVE (sem consultar o registro)
   ---
-  duration_ms: 62.9746
+  duration_ms: 58.6371
   type: 'suite'
   ...
 # Subtest: formato estrito do registro
     # Subtest: campo desconhecido no manifesto (assinado) → INVALID
     ok 1 - campo desconhecido no manifesto (assinado) → INVALID
       ---
-      duration_ms: 18.8874
+      duration_ms: 18.3382
       type: 'test'
       ...
     # Subtest: campo desconhecido em entrada (assinado) → INVALID
     ok 2 - campo desconhecido em entrada (assinado) → INVALID
       ---
-      duration_ms: 17.3736
+      duration_ms: 17.6099
       type: 'test'
       ...
     # Subtest: campo desconhecido na âncora → INVALID
     ok 3 - campo desconhecido na âncora → INVALID
       ---
-      duration_ms: 5.9013
+      duration_ms: 5.6668
       type: 'test'
       ...
     # Subtest: chave JSON duplicada no manifesto (assinado) → INVALID antes do parser descartar
     ok 4 - chave JSON duplicada no manifesto (assinado) → INVALID antes do parser descartar
       ---
-      duration_ms: 17.6436
+      duration_ms: 18.2059
       type: 'test'
       ...
     # Subtest: chave JSON duplicada na âncora → INVALID
     ok 5 - chave JSON duplicada na âncora → INVALID
       ---
-      duration_ms: 5.4531
+      duration_ms: 5.3259
       type: 'test'
       ...
     # Subtest: identificador de entrada duplicado (assinado) → INVALID
     ok 6 - identificador de entrada duplicado (assinado) → INVALID
       ---
-      duration_ms: 41.6314
+      duration_ms: 15.3609
       type: 'test'
       ...
     # Subtest: duas entradas para o mesmo endereço (conflito, assinado) → INVALID
     ok 7 - duas entradas para o mesmo endereço (conflito, assinado) → INVALID
       ---
-      duration_ms: 16.4578
+      duration_ms: 18.0759
       type: 'test'
       ...
     # Subtest: display incoerente com o hash da entrada (assinado) → INVALID
     ok 8 - display incoerente com o hash da entrada (assinado) → INVALID
       ---
-      duration_ms: 19.6552
+      duration_ms: 11.8453
       type: 'test'
       ...
     # Subtest: manifesto acima do limite de bytes (assinado) → INVALID
     ok 9 - manifesto acima do limite de bytes (assinado) → INVALID
       ---
-      duration_ms: 24.0411
+      duration_ms: 24.8562
       type: 'test'
       ...
     # Subtest: quantidade de entradas acima do limite (assinado) → INVALID
     ok 10 - quantidade de entradas acima do limite (assinado) → INVALID
       ---
-      duration_ms: 41.8865
+      duration_ms: 38.0871
       type: 'test'
       ...
     # Subtest: bytes UTF-8 inválidos no manifesto (assinado) → INVALID
     ok 11 - bytes UTF-8 inválidos no manifesto (assinado) → INVALID
       ---
-      duration_ms: 19.7185
+      duration_ms: 17.9854
       type: 'test'
       ...
     1..11
 ok 73 - formato estrito do registro
   ---
-  duration_ms: 230.2171
+  duration_ms: 192.9618
   type: 'suite'
   ...
 # Subtest: disponibilidade do registro
     # Subtest: falha de rede ao buscar o registro → INCONCLUSIVE (não confirma frescor, I14)
     ok 1 - falha de rede ao buscar o registro → INCONCLUSIVE (não confirma frescor, I14)
       ---
-      duration_ms: 1.2374
+      duration_ms: 1.2256
       type: 'test'
       ...
     # Subtest: resposta vazia do registro → INVALID
     ok 2 - resposta vazia do registro → INVALID
       ---
-      duration_ms: 1.0186
+      duration_ms: 1.0071
       type: 'test'
       ...
     1..2
 ok 74 - disponibilidade do registro
   ---
-  duration_ms: 2.6626
+  duration_ms: 2.5713
   type: 'suite'
   ...
 # Subtest: fixtures: chaves de teste distintas por finalidade
 ok 75 - fixtures: chaves de teste distintas por finalidade
   ---
-  duration_ms: 2.0088
+  duration_ms: 2.0065
   type: 'test'
   ...
 # Subtest: dimensões separadas: autenticidade, validade, frescor e rollback
     # Subtest: RECOGNIZED: assinatura válida e dentro da validade, mas frescor NÃO confirmado
     ok 1 - RECOGNIZED: assinatura válida e dentro da validade, mas frescor NÃO confirmado
       ---
-      duration_ms: 29.9587
+      duration_ms: 17.8493
       type: 'test'
       ...
     # Subtest: STALE: assinatura válida, validade expirada
     ok 2 - STALE: assinatura válida, validade expirada
       ---
-      duration_ms: 16.2188
+      duration_ms: 15.8983
       type: 'test'
       ...
     # Subtest: INVALID por assinatura → autenticidade INVALID; por relógio → validade INVALID; por versão → rollback detectado
     ok 3 - INVALID por assinatura → autenticidade INVALID; por relógio → validade INVALID; por versão → rollback detectado
       ---
-      duration_ms: 72.5621
+      duration_ms: 50.9451
       type: 'test'
       ...
     # Subtest: INCONCLUSIVE antes do registro → nada verificado
     ok 4 - INCONCLUSIVE antes do registro → nada verificado
       ---
-      duration_ms: 5.1828
+      duration_ms: 4.8572
       type: 'test'
       ...
     # Subtest: limite declarado: no primeiro acesso, um registro antigo ainda válido é aceito (checkpoint não é proteção integral)
     ok 5 - limite declarado: no primeiro acesso, um registro antigo ainda válido é aceito (checkpoint não é proteção integral)
       ---
-      duration_ms: 16.9111
+      duration_ms: 17.138
       type: 'test'
       ...
     1..5
 ok 76 - dimensões separadas: autenticidade, validade, frescor e rollback
   ---
-  duration_ms: 141.6656
+  duration_ms: 107.4522
   type: 'suite'
   ...
 # Subtest: operações ERC-20 conhecidas
     # Subtest: transfer para carteira oficial → BAIXO, transferência imediata, valor formatado com decimais confiáveis
     ok 1 - transfer para carteira oficial → BAIXO, transferência imediata, valor formatado com decimais confiáveis
       ---
-      duration_ms: 10.1037
+      duration_ms: 12.4039
       type: 'test'
       ...
     # Subtest: transfer para destino não registrado → ATENÇÃO; para carteira revogada → PERIGO; valor zero → ATENÇÃO
     ok 2 - transfer para destino não registrado → ATENÇÃO; para carteira revogada → PERIGO; valor zero → ATENÇÃO
       ---
-      duration_ms: 2.9585
+      duration_ms: 2.7459
       type: 'test'
       ...
     # Subtest: approve(0) para spender conhecido → BAIXO e REVOGAÇÃO; para desconhecido → ATENÇÃO (não baixo automático)
     ok 3 - approve(0) para spender conhecido → BAIXO e REVOGAÇÃO; para desconhecido → ATENÇÃO (não baixo automático)
       ---
-      duration_ms: 3.4983
+      duration_ms: 3.6292
       type: 'test'
       ...
     # Subtest: approve ilimitado: spender desconhecido → PERIGO; conhecido → no mínimo ATENÇÃO
     ok 4 - approve ilimitado: spender desconhecido → PERIGO; conhecido → no mínimo ATENÇÃO
       ---
-      duration_ms: 1.7534
+      duration_ms: 1.5762
       type: 'test'
       ...
     # Subtest: approve finito: dentro do teto → BAIXO; acima do teto → ATENÇÃO; spender desconhecido → ATENÇÃO
     ok 5 - approve finito: dentro do teto → BAIXO; acima do teto → ATENÇÃO; spender desconhecido → ATENÇÃO
       ---
-      duration_ms: 2.026
+      duration_ms: 1.8259
       type: 'test'
       ...
     # Subtest: approve finito para spender sem teto para o token → ATENÇÃO
     ok 6 - approve finito para spender sem teto para o token → ATENÇÃO
       ---
-      duration_ms: 0.7734
+      duration_ms: 0.7284
       type: 'test'
       ...
     # Subtest: transferFrom: uso de autorização existente; terceiro puxando para destino desconhecido → PERIGO
     ok 7 - transferFrom: uso de autorização existente; terceiro puxando para destino desconhecido → PERIGO
       ---
-      duration_ms: 6.8121
+      duration_ms: 1.6326
       type: 'test'
       ...
     # Subtest: valor nativo junto de chamada ERC-20 impede risco BAIXO
     ok 8 - valor nativo junto de chamada ERC-20 impede risco BAIXO
       ---
-      duration_ms: 0.8218
+      duration_ms: 0.6936
       type: 'test'
       ...
     1..8
 ok 77 - operações ERC-20 conhecidas
   ---
-  duration_ms: 32.9946
+  duration_ms: 29.1835
   type: 'suite'
   ...
 # Subtest: conservadorismo: desconhecido, inválido ou divergente → INDETERMINADO
     # Subtest: contrato desconhecido com seletor conhecido → INDETERMINADO (assinatura não comprova comportamento)
     ok 1 - contrato desconhecido com seletor conhecido → INDETERMINADO (assinatura não comprova comportamento)
       ---
-      duration_ms: 1.3865
+      duration_ms: 5.9552
       type: 'test'
       ...
     # Subtest: token registrado, mas rede divergente → INDETERMINADO
     ok 2 - token registrado, mas rede divergente → INDETERMINADO
       ---
-      duration_ms: 0.9386
+      duration_ms: 1.0639
       type: 'test'
       ...
     # Subtest: seletor desconhecido → INDETERMINADO
     ok 3 - seletor desconhecido → INDETERMINADO
       ---
-      duration_ms: 0.5722
+      duration_ms: 0.5234
       type: 'test'
       ...
     # Subtest: parâmetros inválidos: tamanho errado, endereço com bytes altos, hex inválido, dados vazios
     ok 4 - parâmetros inválidos: tamanho errado, endereço com bytes altos, hex inválido, dados vazios
       ---
-      duration_ms: 0.6527
+      duration_ms: 0.7634
       type: 'test'
       ...
     # Subtest: entradas inválidas ou excessivamente grandes → INDETERMINADO
     ok 5 - entradas inválidas ou excessivamente grandes → INDETERMINADO
       ---
-      duration_ms: 1.0364
+      duration_ms: 1.2797
       type: 'test'
       ...
     # Subtest: sem metadados confiáveis (registro indisponível) nada é BAIXO
     ok 6 - sem metadados confiáveis (registro indisponível) nada é BAIXO
       ---
-      duration_ms: 0.5159
+      duration_ms: 0.5588
       type: 'test'
       ...
     1..6
 ok 78 - conservadorismo: desconhecido, inválido ou divergente → INDETERMINADO
   ---
-  duration_ms: 6.2842
+  duration_ms: 11.3407
   type: 'suite'
   ...
 # Subtest: precisão numérica
     # Subtest: formatUnitsPtBr usa bigint sem perda (18 decimais e valores extremos)
     ok 1 - formatUnitsPtBr usa bigint sem perda (18 decimais e valores extremos)
       ---
-      duration_ms: 0.8904
+      duration_ms: 0.5445
       type: 'test'
       ...
     # Subtest: valor grande finito abaixo do limiar de ilimitado não é tratado como ilimitado
     ok 2 - valor grande finito abaixo do limiar de ilimitado não é tratado como ilimitado
       ---
-      duration_ms: 0.9206
+      duration_ms: 0.6221
       type: 'test'
       ...
     1..2
 ok 79 - precisão numérica
   ---
-  duration_ms: 2.2444
+  duration_ms: 1.6395
   type: 'suite'
   ...
 # Subtest: RULES_VERSION corresponde ao manifesto de congelamento mais recente
 ok 80 - RULES_VERSION corresponde ao manifesto de congelamento mais recente
   ---
-  duration_ms: 3.8377
+  duration_ms: 3.8756
   type: 'test'
   ...
 # Subtest: impressão digital da consulta: determinística e independente da ordem das chaves
 ok 81 - impressão digital da consulta: determinística e independente da ordem das chaves
   ---
-  duration_ms: 1.7761
+  duration_ms: 6.9104
   type: 'test'
   ...
 # Subtest: EP-04B: formato do compromisso
     # Subtest: ida e volta; prefixo, domínio e codificação canônica exigidos; limite de tamanho
     ok 1 - ida e volta; prefixo, domínio e codificação canônica exigidos; limite de tamanho
       ---
-      duration_ms: 31.9619
+      duration_ms: 33.9682
       type: 'test'
       ...
     # Subtest: delegação: só vale assinada pela raiz FIXADA, para o emissor e a rede esperados, com chaves separadas
     ok 2 - delegação: só vale assinada pela raiz FIXADA, para o emissor e a rede esperados, com chaves separadas
       ---
-      duration_ms: 120.0173
+      duration_ms: 96.0499
       type: 'test'
       ...
     1..2
 ok 82 - EP-04B: formato do compromisso
   ---
-  duration_ms: 157.9071
+  duration_ms: 133.4811
   type: 'suite'
   ...
 # Subtest: EP-04B: verificador de ancoragem (transportes simulados)
     # Subtest: ancoragem finalizada e histórico completo → CONFIRMADA e atualidade CONFIRMADA_NO_ESCOPO, com escopo explícito
     ok 1 - ancoragem finalizada e histórico completo → CONFIRMADA e atualidade CONFIRMADA_NO_ESCOPO, com escopo explícito
       ---
-      duration_ms: 66.1871
+      duration_ms: 62.2543
       type: 'test'
       ...
     # Subtest: versão posterior ancorada → VERSAO_SUPERADA (a anterior continua ancorada)
     ok 2 - versão posterior ancorada → VERSAO_SUPERADA (a anterior continua ancorada)
       ---
-      duration_ms: 85.5902
+      duration_ms: 66.032
       type: 'test'
       ...
     # Subtest: índice que OMITE a versão posterior não produz falsa atualidade: o nonce revela a lacuna
     ok 3 - índice que OMITE a versão posterior não produz falsa atualidade: o nonce revela a lacuna
       ---
-      duration_ms: 58.9985
+      duration_ms: 50.8097
       type: 'test'
       ...
     # Subtest: varredura limitada de blocos descobre a versão posterior sem índice; fora do limite, não confirma
     ok 4 - varredura limitada de blocos descobre a versão posterior sem índice; fora do limite, não confirma
       ---
-      duration_ms: 89.7185
+      duration_ms: 94.1618
       type: 'test'
       ...
     # Subtest: digest divergente → INVALIDA
     ok 5 - digest divergente → INVALIDA
       ---
-      duration_ms: 45.2222
+      duration_ms: 36.9432
       type: 'test'
       ...
     # Subtest: rede errada: RPC de outra rede → NAO_VERIFICADA; transação assinada para outra rede → INVALIDA
     ok 6 - rede errada: RPC de outra rede → NAO_VERIFICADA; transação assinada para outra rede → INVALIDA
       ---
-      duration_ms: 56.7678
+      duration_ms: 52.7304
       type: 'test'
       ...
     # Subtest: RPC indisponível → NAO_VERIFICADA e atualidade NAO_CONFIRMADA (nunca 'confirmada' por omissão)
     ok 7 - RPC indisponível → NAO_VERIFICADA e atualidade NAO_CONFIRMADA (nunca 'confirmada' por omissão)
       ---
-      duration_ms: 50.7184
+      duration_ms: 27.3243
       type: 'test'
       ...
     # Subtest: remetente: outra carteira → INVALIDA; RPC que mente o campo 'from' é desmentido pela recuperação local da assinatura
     ok 8 - remetente: outra carteira → INVALIDA; RPC que mente o campo 'from' é desmentido pela recuperação local da assinatura
       ---
-      duration_ms: 85.1553
+      duration_ms: 50.9377
       type: 'test'
       ...
     # Subtest: finalidade: sem blocos suficientes → AGUARDANDO_CONFIRMACOES; política de N confirmações
     ok 9 - finalidade: sem blocos suficientes → AGUARDANDO_CONFIRMACOES; política de N confirmações
       ---
-      duration_ms: 119.5221
+      duration_ms: 76.3372
       type: 'test'
       ...
     # Subtest: provedores divergentes → NAO_VERIFICADA (nenhum provedor isolado decide)
     ok 10 - provedores divergentes → NAO_VERIFICADA (nenhum provedor isolado decide)
       ---
-      duration_ms: 31.5613
+      duration_ms: 29.0811
       type: 'test'
       ...
     # Subtest: uso indevido da carteira dedicada ou transação revertida → atualidade NAO_CONFIRMADA
     ok 11 - uso indevido da carteira dedicada ou transação revertida → atualidade NAO_CONFIRMADA
       ---
-      duration_ms: 92.2252
+      duration_ms: 100.2875
       type: 'test'
       ...
     # Subtest: encadeamento: versão fora de ordem ou elo quebrado → atualidade NAO_CONFIRMADA
     ok 12 - encadeamento: versão fora de ordem ou elo quebrado → atualidade NAO_CONFIRMADA
       ---
-      duration_ms: 112.5144
+      duration_ms: 114.5646
       type: 'test'
       ...
     # Subtest: versão antiga não ancorada numa carteira que já tem versão maior → NAO_ENCONTRADA e VERSAO_SUPERADA
     ok 13 - versão antiga não ancorada numa carteira que já tem versão maior → NAO_ENCONTRADA e VERSAO_SUPERADA
       ---
-      duration_ms: 44.2821
+      duration_ms: 24.3343
       type: 'test'
       ...
     # Subtest: delegação expirada ou versão fora do escopo → atualidade não confirmada / ancoragem inválida
     ok 14 - delegação expirada ou versão fora do escopo → atualidade não confirmada / ancoragem inválida
       ---
-      duration_ms: 48.1889
+      duration_ms: 42.5576
       type: 'test'
       ...
     # Subtest: compromisso vinculado a OUTRA delegação (mesma carteira) é rejeitado
     ok 15 - compromisso vinculado a OUTRA delegação (mesma carteira) é rejeitado
       ---
-      duration_ms: 36.5896
+      duration_ms: 34.2537
       type: 'test'
       ...
     1..15
 ok 83 - EP-04B: verificador de ancoragem (transportes simulados)
   ---
-  duration_ms: 1026.7444
+  duration_ms: 865.1241
   type: 'suite'
   ...
 # Subtest: §4: packages/core/src não importa node:*, lab, tools nem web
 ok 84 - §4: packages/core/src não importa node:*, lab, tools nem web
   ---
-  duration_ms: 18.8015
+  duration_ms: 21.3716
   type: 'test'
   ...
 # Subtest: §4: apps/web/src importa apenas core e bibliotecas de UI aprovadas
 ok 85 - §4: apps/web/src importa apenas core e bibliotecas de UI aprovadas
   ---
-  duration_ms: 8.9343
+  duration_ms: 9.3061
   type: 'test'
   ...
 # Subtest: estrutura EP-00 presente
 ok 86 - estrutura EP-00 presente
   ---
-  duration_ms: 449.9796
+  duration_ms: 383.9789
   type: 'test'
   ...
 # Subtest: nenhuma licença de código aberto aplicada ao código próprio (LICENSE.md só declara direitos reservados — ADR-0004)
 ok 87 - nenhuma licença de código aberto aplicada ao código próprio (LICENSE.md só declara direitos reservados — ADR-0004)
   ---
-  duration_ms: 434.2829
+  duration_ms: 441.5205
   type: 'test'
   ...
 # Subtest: contracts/ é projeto separado, fora dos workspaces, com lockfile próprio
 ok 88 - contracts/ é projeto separado, fora dos workspaces, com lockfile próprio
   ---
-  duration_ms: 39.3371
+  duration_ms: 30.1964
   type: 'test'
   ...
 # Subtest: contracts/: versões fixadas, licenças permissivas e exceção conhecida explícita
 ok 89 - contracts/: versões fixadas, licenças permissivas e exceção conhecida explícita
   ---
-  duration_ms: 4.3094
+  duration_ms: 4.9578
   type: 'test'
   ...
 # Subtest: contracts/: compilador fixado (ADR-0003) e configuração sem redes públicas, URLs de RPC ou chaves
 ok 90 - contracts/: compilador fixado (ADR-0003) e configuração sem redes públicas, URLs de RPC ou chaves
   ---
-  duration_ms: 1.7123
+  duration_ms: 1.5285
   type: 'test'
   ...
 # Subtest: arquivos do dataset de desenvolvimento conferem com os hashes de origem (cópia byte a byte)
 ok 91 - arquivos do dataset de desenvolvimento conferem com os hashes de origem (cópia byte a byte)
   ---
-  duration_ms: 44.4564
+  duration_ms: 12.1993
   type: 'test'
   ...
 # Subtest: isolamento metodológico: só há casos DEV no repositório; nenhum caso de avaliação
 ok 92 - isolamento metodológico: só há casos DEV no repositório; nenhum caso de avaliação
   ---
-  duration_ms: 21.1273
+  duration_ms: 15.2859
   type: 'test'
   ...
 # Subtest: o adaptador usa só input/input_type: alterar o gabarito não muda a saída
 ok 93 - o adaptador usa só input/input_type: alterar o gabarito não muda a saída
   ---
-  duration_ms: 1394.4808
+  duration_ms: 1355.5713
   type: 'test'
   ...
 # Subtest: regressão no conjunto de DESENVOLVIMENTO: todas as saídas dentro das aceitáveis (não é avaliação)
 ok 94 - regressão no conjunto de DESENVOLVIMENTO: todas as saídas dentro das aceitáveis (não é avaliação)
   ---
-  duration_ms: 546.3444
+  duration_ms: 583.3598
   type: 'test'
   ...
 # Subtest: exemplos de transação da interface produzem os riscos esperados no registro de demonstração
 ok 95 - exemplos de transação da interface produzem os riscos esperados no registro de demonstração
   ---
-  duration_ms: 305.043
+  duration_ms: 262.6557
   type: 'test'
   ...
 # Subtest: carteira oficial com finalidade de aporte → OK; mensagem com pressão e senha → PERIGO
 ok 96 - carteira oficial com finalidade de aporte → OK; mensagem com pressão e senha → PERIGO
   ---
-  duration_ms: 105.0011
+  duration_ms: 91.4932
   type: 'test'
   ...
 # Subtest: exemplos fictícios do protocolo do investidor recebem PERIGO, com os indícios documentados
 ok 97 - exemplos fictícios do protocolo do investidor recebem PERIGO, com os indícios documentados
   ---
-  duration_ms: 208.9805
+  duration_ms: 198.5177
   type: 'test'
   ...
 # Subtest: EP-04A: exemplos da interface no modelo semântico — bônus vira permissão ilimitada calculada; contrato fora do registro não é modelado
 ok 98 - EP-04A: exemplos da interface no modelo semântico — bônus vira permissão ilimitada calculada; contrato fora do registro não é modelado
   ---
-  duration_ms: 29.8444
+  duration_ms: 27.6657
   type: 'test'
   ...
 # Subtest: executor v13: preservação do original e integridade
     # Subtest: executor original intacto (protocolo 1.0, arquivo sem alteração no Git)
     ok 1 - executor original intacto (protocolo 1.0, arquivo sem alteração no Git)
       ---
-      duration_ms: 83.6662
+      duration_ms: 97.5787
       type: 'test'
       ...
     # Subtest: rules-v1.3 conferida por 14 hashes e RULES_VERSION; adulteração e versão errada recusadas
     ok 2 - rules-v1.3 conferida por 14 hashes e RULES_VERSION; adulteração e versão errada recusadas
       ---
-      duration_ms: 20.6225
+      duration_ms: 20.7904
       type: 'test'
       ...
     # Subtest: executor congelado: o manifesto docs/EVAL_V13_EXECUTOR_FREEZE.md confere com a árvore
     ok 3 - executor congelado: o manifesto docs/EVAL_V13_EXECUTOR_FREEZE.md confere com a árvore
       ---
-      duration_ms: 5.4686
+      duration_ms: 5.6804
       type: 'test'
       ...
     # Subtest: congelamento do executor: manifesto ausente ou divergente → não íntegro
     ok 4 - congelamento do executor: manifesto ausente ou divergente → não íntegro
       ---
-      duration_ms: 2.235
+      duration_ms: 1.6966
       type: 'test'
       ...
     # Subtest: nenhum schema aprovado registrado ainda: só o de fixtures, que não serve ao modo final
     ok 5 - nenhum schema aprovado registrado ainda: só o de fixtures, que não serve ao modo final
       ---
-      duration_ms: 1.0025
+      duration_ms: 0.4834
       type: 'test'
       ...
     1..5
 ok 99 - executor v13: preservação do original e integridade
   ---
-  duration_ms: 116.5601
+  duration_ms: 129.8649
   type: 'suite'
   ...
 # Subtest: executor v13: recusas registradas
     # Subtest: schema de fixtures, schema desconhecido, confirmação, autorização, hash, regras, executor e conjunto inválido
     ok 1 - schema de fixtures, schema desconhecido, confirmação, autorização, hash, regras, executor e conjunto inválido
       ---
-      duration_ms: 27.6951
+      duration_ms: 29.6049
       type: 'test'
       ...
     # Subtest: conjunto inválido (id fora do padrão) é recusado inteiro, sem métricas parciais
     ok 2 - conjunto inválido (id fora do padrão) é recusado inteiro, sem métricas parciais
       ---
-      duration_ms: 5.3952
+      duration_ms: 5.539
       type: 'test'
       ...
     1..2
 ok 100 - executor v13: recusas registradas
   ---
-  duration_ms: 33.7521
+  duration_ms: 35.9056
   type: 'suite'
   ...
 # Subtest: executor v13: execução única e falha técnica
     # Subtest: caminho completo com schema de teste: resultado atômico, tentativas registradas, segunda execução recusada
     ok 1 - caminho completo com schema de teste: resultado atômico, tentativas registradas, segunda execução recusada
       ---
-      duration_ms: 789.8013
+      duration_ms: 825.4087
       type: 'test'
       ...
     # Subtest: falha técnica: sem métricas parciais; até 2 novas tentativas; a seguinte é recusada
     ok 2 - falha técnica: sem métricas parciais; até 2 novas tentativas; a seguinte é recusada
       ---
-      duration_ms: 28.3787
+      duration_ms: 28.6118
       type: 'test'
       ...
     1..2
 ok 101 - executor v13: execução única e falha técnica
   ---
-  duration_ms: 818.9361
+  duration_ms: 854.8017
   type: 'suite'
   ...
 # Subtest: protocolo 1.1: métricas acrescentadas
     # Subtest: parâmetros: só os de ABI, endereço sem caixa e quantia normalizada; campos de apresentação ignorados
     ok 1 - parâmetros: só os de ABI, endereço sem caixa e quantia normalizada; campos de apresentação ignorados
       ---
-      duration_ms: 2.1544
+      duration_ms: 2.1419
       type: 'test'
       ...
     # Subtest: justificativa: J1 (motivo em saída não OK), J2 (divergência explícita em autêntico arriscado), J3 (sem afirmação absoluta)
     ok 2 - justificativa: J1 (motivo em saída não OK), J2 (divergência explícita em autêntico arriscado), J3 (sem afirmação absoluta)
       ---
-      duration_ms: 1.1472
+      duration_ms: 1.2198
       type: 'test'
       ...
     # Subtest: estratos (n < 5 só descritivo), falso positivo em aviso educativo e OK em ambíguo; base 1.0 reaproveitada
     ok 3 - estratos (n < 5 só descritivo), falso positivo em aviso educativo e OK em ambíguo; base 1.0 reaproveitada
       ---
-      duration_ms: 0.8229
+      duration_ms: 1.0249
       type: 'test'
       ...
     # Subtest: modo de fixtures: rótulo explícito de que não é avaliação
     ok 4 - modo de fixtures: rótulo explícito de que não é avaliação
       ---
-      duration_ms: 608.5797
+      duration_ms: 602.5489
       type: 'test'
       ...
     1..4
 ok 102 - protocolo 1.1: métricas acrescentadas
   ---
-  duration_ms: 613.3226
+  duration_ms: 607.5288
   type: 'suite'
   ...
 # Subtest: rules-v1.0: os 13 hashes do congelamento conferem com o commit 344487d (evidência preservada)
 ok 103 - rules-v1.0: os 13 hashes do congelamento conferem com o commit 344487d (evidência preservada)
   ---
-  duration_ms: 1436.8017
+  duration_ms: 1039.0855
   type: 'test'
   ...
 # Subtest: rules-v1.1: os 14 hashes conferem com o commit 53857bc (versão preservada)
 ok 104 - rules-v1.1: os 14 hashes conferem com o commit 53857bc (versão preservada)
   ---
-  duration_ms: 1201.1237
+  duration_ms: 1299.5122
   type: 'test'
   ...
 # Subtest: rules-v1.2: os 14 hashes conferem com o commit 8a660c8 (versão preservada)
 ok 105 - rules-v1.2: os 14 hashes conferem com o commit 8a660c8 (versão preservada)
   ---
-  duration_ms: 1185.3402
+  duration_ms: 1162.4952
   type: 'test'
   ...
 # Subtest: rules-v1.3: arquivos de regras e adaptadores idênticos ao manifesto de congelamento da v1.3
 ok 106 - rules-v1.3: arquivos de regras e adaptadores idênticos ao manifesto de congelamento da v1.3
   ---
-  duration_ms: 7.028
+  duration_ms: 6.9723
   type: 'test'
   ...
 # Subtest: exercício fictício de incidente cumpre os critérios de encerramento
 ok 107 - exercício fictício de incidente cumpre os critérios de encerramento
   ---
-  duration_ms: 765.9202
+  duration_ms: 1106.3667
   type: 'test'
   ...
 # Subtest: diretório de chaves do emissor fica fora da árvore do projeto
 ok 108 - diretório de chaves do emissor fica fora da árvore do projeto
   ---
-  duration_ms: 2.2476
+  duration_ms: 2.739
   type: 'test'
   ...
 # Subtest: nenhum arquivo de chave dentro da árvore do projeto
 ok 109 - nenhum arquivo de chave dentro da árvore do projeto
   ---
-  duration_ms: 433.1534
+  duration_ms: 408.555
   type: 'test'
   ...
 # Subtest: as chaves do emissor não aparecem em código, registro, bundle nem evidências
 ok 110 - as chaves do emissor não aparecem em código, registro, bundle nem evidências
   ---
-  duration_ms: 7616.3433
+  duration_ms: 5767.7919
   type: 'test'
   ...
 # Subtest: D12: sob carga controlada não há 5xx, a saúde responde, o limitador aciona com Retry-After, o serviço se recupera e a força bruta gera alerta
 ok 111 - D12: sob carga controlada não há 5xx, a saúde responde, o limitador aciona com Retry-After, o serviço se recupera e a força bruta gera alerta
   ---
-  duration_ms: 2171.0728
+  duration_ms: 3645.4216
   type: 'test'
   ...
 # Subtest: licenças: todo pacote do lockfile (diretos, transitivos, dev e opcionais) é permissivo
 ok 112 - licenças: todo pacote do lockfile (diretos, transitivos, dev e opcionais) é permissivo
   ---
-  duration_ms: 36.274
+  duration_ms: 35.7238
   type: 'test'
   ...
 # Subtest: versões diretas fixadas exatamente como aprovado na EP-00
 ok 113 - versões diretas fixadas exatamente como aprovado na EP-00
   ---
-  duration_ms: 3.5058
+  duration_ms: 3.6115
   type: 'test'
   ...
 # Subtest: matriz D01–D14: cada ID uma vez, status válido, CONCLUÍDO exige evidência
 ok 114 - matriz D01–D14: cada ID uma vez, status válido, CONCLUÍDO exige evidência
   ---
-  duration_ms: 6.9868
+  duration_ms: 5.8155
   type: 'test'
   ...
 # Subtest: CSP: desativada não muda nada; ativada acrescenta só a origem exata do provedor aprovado
 ok 115 - CSP: desativada não muda nada; ativada acrescenta só a origem exata do provedor aprovado
   ---
-  duration_ms: 4.5409
+  duration_ms: 2.8982
   type: 'test'
   ...
 # Subtest: CSP: curinga, http, credenciais, consulta, contrato ausente ou lista vazia são recusados
 ok 116 - CSP: curinga, http, credenciais, consulta, contrato ausente ou lista vazia são recusados
   ---
-  duration_ms: 3.67
+  duration_ms: 1.764
   type: 'test'
   ...
 # Subtest: a configuração versionada libera só o provedor aprovado e o contrato publicado (CSP base no index.html de origem)
 ok 117 - a configuração versionada libera só o provedor aprovado e o contrato publicado (CSP base no index.html de origem)
   ---
-  duration_ms: 7.9001
+  duration_ms: 5.1696
   type: 'test'
   ...
 # Subtest: privacidade: a consulta só lê funções públicas do contrato com o número da versão; nenhuma entrada do usuário
 ok 118 - privacidade: a consulta só lê funções públicas do contrato com o número da versão; nenhuma entrada do usuário
   ---
-  duration_ms: 29.5852
+  duration_ms: 14.6925
   type: 'test'
   ...
 # Subtest: o componente de rede não referencia a entrada da pessoa (inspeção do código)
 ok 119 - o componente de rede não referencia a entrada da pessoa (inspeção do código)
   ---
-  duration_ms: 1.8342
+  duration_ms: 1.1887
   type: 'test'
   ...
 # Subtest: PDF de demonstração estruturalmente válido e sem conteúdo ativo: informe-2026-oficial-ficticio.pdf
 ok 120 - PDF de demonstração estruturalmente válido e sem conteúdo ativo: informe-2026-oficial-ficticio.pdf
   ---
-  duration_ms: 3.3854
+  duration_ms: 4.0502
   type: 'test'
   ...
 # Subtest: PDF de demonstração estruturalmente válido e sem conteúdo ativo: informe-2026-alterado-ficticio.pdf
 ok 121 - PDF de demonstração estruturalmente válido e sem conteúdo ativo: informe-2026-alterado-ficticio.pdf
   ---
-  duration_ms: 1.1311
+  duration_ms: 1.1608
   type: 'test'
   ...
 # Subtest: cópia pública exclui a baseline vulnerável e a suíte que a executa
 ok 122 - cópia pública exclui a baseline vulnerável e a suíte que a executa
   ---
-  duration_ms: 88.8363
+  duration_ms: 90.164
   type: 'test'
   ...
 # Subtest: nenhum arquivo incluído na cópia pública importa a baseline estaticamente
 ok 123 - nenhum arquivo incluído na cópia pública importa a baseline estaticamente
   ---
-  duration_ms: 134.6065
+  duration_ms: 143.6097
   type: 'test'
   ...
 # Subtest: matriz de confusão: cada uma das 12 células recebe exatamente sua contagem bruta
 ok 124 - matriz de confusão: cada uma das 12 células recebe exatamente sua contagem bruta
   ---
-  duration_ms: 9.0125
+  duration_ms: 9.1798
   type: 'test'
   ...
 # Subtest: denominador zero: métrica não aplicável (null), sem intervalo e sem valor inventado
 ok 125 - denominador zero: métrica não aplicável (null), sem intervalo e sem valor inventado
   ---
-  duration_ms: 1.24
+  duration_ms: 1.2675
   type: 'test'
   ...
 # Subtest: sensibilidade global, condicional, não detecção e falsa tranquilização
 ok 126 - sensibilidade global, condicional, não detecção e falsa tranquilização
   ---
-  duration_ms: 5.5345
+  duration_ms: 2.4629
   type: 'test'
   ...
 # Subtest: legítimos: alerta preventivo aceito não é alerta inadequado; especificidade condicional exclui abstenções aceitas e não aceitas
 ok 127 - legítimos: alerta preventivo aceito não é alerta inadequado; especificidade condicional exclui abstenções aceitas e não aceitas
   ---
-  duration_ms: 1.7204
+  duration_ms: 1.7029
   type: 'test'
   ...
 # Subtest: casos ambíguos, acerto exato e acerto dentro das aceitáveis
 ok 128 - casos ambíguos, acerto exato e acerto dentro das aceitáveis
   ---
-  duration_ms: 0.6715
+  duration_ms: 0.8496
   type: 'test'
   ...
 # Subtest: concordância de procedência, comparação de mensagem, indícios e risco transacional
 ok 129 - concordância de procedência, comparação de mensagem, indícios e risco transacional
   ---
-  duration_ms: 1.0996
+  duration_ms: 2.1288
   type: 'test'
   ...
 # Subtest: intervalo de Wilson 95%: valores de referência e limites
 ok 130 - intervalo de Wilson 95%: valores de referência e limites
   ---
-  duration_ms: 0.9262
+  duration_ms: 0.8583
   type: 'test'
   ...
 # Subtest: validação: identificadores duplicados, entradas duplicadas, contagem, versão e split
 ok 131 - validação: identificadores duplicados, entradas duplicadas, contagem, versão e split
   ---
-  duration_ms: 15.8443
+  duration_ms: 20.5712
   type: 'test'
   ...
 # Subtest: validação de schema: campos ausentes, extras, enums e regra de maliciosos
 ok 132 - validação de schema: campos ausentes, extras, enums e regra de maliciosos
   ---
-  duration_ms: 3.4855
+  duration_ms: 6.9871
   type: 'test'
   ...
 # Subtest: separação gabarito × classificador: a visão do classificador só tem id, input_type e input, e trocar o gabarito não muda a saída
 ok 133 - separação gabarito × classificador: a visão do classificador só tem id, input_type e input, e trocar o gabarito não muda a saída
   ---
-  duration_ms: 607.8885
+  duration_ms: 543.1803
   type: 'test'
   ...
 # Subtest: modo DEV: métricas calculadas com os 20 casos DEV, rotuladas como desenvolvimento
 ok 134 - modo DEV: métricas calculadas com os 20 casos DEV, rotuladas como desenvolvimento
   ---
-  duration_ms: 649.7814
+  duration_ms: 557.786
   type: 'test'
   ...
 # Subtest: hashes congelados v1.0: 13 entradas íntegras no commit 344487d; adulteração simulada é detectada; árvore v1.1 é recusada
 ok 135 - hashes congelados v1.0: 13 entradas íntegras no commit 344487d; adulteração simulada é detectada; árvore v1.1 é recusada
   ---
-  duration_ms: 2591.0478
+  duration_ms: 2133.2664
   type: 'test'
   ...
 # Subtest: modo final: exige confirmação, autorização, hash correto e regras intactas; registra cada tentativa
 ok 136 - modo final: exige confirmação, autorização, hash correto e regras intactas; registra cada tentativa
   ---
-  duration_ms: 1060.062
+  duration_ms: 1054.434
   type: 'test'
   ...
 # Subtest: I9 (preliminar): nenhum segredo detectável nos arquivos do repositório
 ok 137 - I9 (preliminar): nenhum segredo detectável nos arquivos do repositório
   ---
-  duration_ms: 2351.2261
+  duration_ms: 2189.2587
   type: 'test'
   ...
 # Subtest: detector reconhece segredos sintéticos (controle do próprio teste)
 ok 138 - detector reconhece segredos sintéticos (controle do próprio teste)
   ---
-  duration_ms: 0.6146
+  duration_ms: 0.7973
   type: 'test'
   ...
 # Subtest: todas as evidências versionadas seguem o schema e estão sanitizadas
 ok 139 - todas as evidências versionadas seguem o schema e estão sanitizadas
   ---
-  duration_ms: 148.5768
+  duration_ms: 146.3207
   type: 'test'
   ...
 # Subtest: validador de evidência rejeita caminho de usuário e campo sensível
 ok 140 - validador de evidência rejeita caminho de usuário e campo sensível
   ---
-  duration_ms: 2.9652
+  duration_ms: 2.8141
   type: 'test'
   ...
 # Subtest: chaves de teste locais e binários baixados ficam fora do versionamento
 ok 141 - chaves de teste locais e binários baixados ficam fora do versionamento
   ---
-  duration_ms: 254.5066
+  duration_ms: 218.7029
   type: 'test'
   ...
 # Subtest: v13: controle positivo e hash do schema recebido
     # Subtest: o conjunto artificial de 120 linhas passa em todas as camadas (inclui ledgers)
     ok 1 - o conjunto artificial de 120 linhas passa em todas as camadas (inclui ledgers)
       ---
-      duration_ms: 63.8732
+      duration_ms: 57.6192
       type: 'test'
       ...
     # Subtest: o schema integrado é exatamente o recebido no pacote (sha256 conferido no manifesto modelo)
     ok 2 - o schema integrado é exatamente o recebido no pacote (sha256 conferido no manifesto modelo)
       ---
-      duration_ms: 4.3664
+      duration_ms: 3.5861
       type: 'test'
       ...
     1..2
 ok 142 - v13: controle positivo e hash do schema recebido
   ---
-  duration_ms: 71.4873
+  duration_ms: 64.4173
   type: 'suite'
   ...
 # Subtest: v13: transporte e JSON estrito
     # Subtest: BOM, CRLF, LF final ausente, linha vazia interna e UTF-8 inválido são recusados
     ok 1 - BOM, CRLF, LF final ausente, linha vazia interna e UTF-8 inválido são recusados
       ---
-      duration_ms: 20.1667
+      duration_ms: 16.3947
       type: 'test'
       ...
     # Subtest: chave JSON duplicada e NaN são recusados pelo parser estrito (sem correção automática)
     ok 2 - chave JSON duplicada e NaN são recusados pelo parser estrito (sem correção automática)
       ---
-      duration_ms: 1.9691
+      duration_ms: 1.417
       type: 'test'
       ...
     1..2
 ok 143 - v13: transporte e JSON estrito
   ---
-  duration_ms: 23.0371
+  duration_ms: 18.4795
   type: 'suite'
   ...
 # Subtest: v13: estrutura (espelho do schema)
     # Subtest: aceita os cinco tipos e as quatro formas de função (inclui nula)
     ok 1 - aceita os cinco tipos e as quatro formas de função (inclui nula)
       ---
-      duration_ms: 2.7245
+      duration_ms: 2.2865
       type: 'test'
       ...
     # Subtest: recusa campo extra, enum fora da lista, chave obrigatória ausente, params incompletos ou inesperados, tx fora de transação e saída preferida fora das aceitáveis
     ok 2 - recusa campo extra, enum fora da lista, chave obrigatória ausente, params incompletos ou inesperados, tx fora de transação e saída preferida fora das aceitáveis
       ---
-      duration_ms: 4.7489
+      duration_ms: 4.3654
       type: 'test'
       ...
     1..2
 ok 144 - v13: estrutura (espelho do schema)
   ---
-  duration_ms: 8.1881
+  duration_ms: 7.3256
   type: 'suite'
   ...
 # Subtest: v13: ressalvas da auditoria independente (passam no schema, falham na semântica)
     # Subtest: comunicado autêntico com message_text só de espaço
     ok 1 - comunicado autêntico com message_text só de espaço
       ---
-      duration_ms: 1.402
+      duration_ms: 1.1447
       type: 'test'
       ...
     # Subtest: amount ABI acima de 2^256−1
     ok 2 - amount ABI acima de 2^256−1
       ---
-      duration_ms: 1.2111
+      duration_ms: 1.0098
       type: 'test'
       ...
     # Subtest: value do envelope: acima de 2^256−1, mais de 78 dígitos ou não canônico
     ok 3 - value do envelope: acima de 2^256−1, mais de 78 dígitos ou não canônico
       ---
-      duration_ms: 1.6856
+      duration_ms: 1.513
       type: 'test'
       ...
     1..3
 ok 145 - v13: ressalvas da auditoria independente (passam no schema, falham na semântica)
   ---
-  duration_ms: 5.3025
+  duration_ms: 4.6499
   type: 'suite'
   ...
 # Subtest: v13: coerência do gabarito e regras semânticas
     # Subtest: gabarito ABI comparado com decodificação independente dos dados
     ok 1 - gabarito ABI comparado com decodificação independente dos dados
       ---
-      duration_ms: 2.6922
+      duration_ms: 2.2113
       type: 'test'
       ...
     # Subtest: cenário × verdade documental, ambíguo com as quatro saídas, autoria e família que codifica classe
     ok 2 - cenário × verdade documental, ambíguo com as quatro saídas, autoria e família que codifica classe
       ---
-      duration_ms: 1.1829
+      duration_ms: 1.2081
       type: 'test'
       ...
     1..2
 ok 146 - v13: coerência do gabarito e regras semânticas
   ---
-  duration_ms: 4.372
+  duration_ms: 4.7233
   type: 'suite'
   ...
 # Subtest: v13: conjunto e cotas
     # Subtest: IDs extremos válidos; duplicata de ID, entrada repetida com ordem de propriedades distinta e linha a menos são recusadas
     ok 1 - IDs extremos válidos; duplicata de ID, entrada repetida com ordem de propriedades distinta e linha a menos são recusadas
       ---
-      duration_ms: 106.8278
+      duration_ms: 81.4108
       type: 'test'
       ...
     # Subtest: classe ou cota inválida rejeita o conjunto inteiro
     ok 2 - classe ou cota inválida rejeita o conjunto inteiro
       ---
-      duration_ms: 27.4202
+      duration_ms: 31.1309
       type: 'test'
       ...
     # Subtest: referências de auditoria precisam resolver nos ledgers privados
     ok 3 - referências de auditoria precisam resolver nos ledgers privados
       ---
-      duration_ms: 49.5521
+      duration_ms: 44.8713
       type: 'test'
       ...
     1..3
 ok 147 - v13: conjunto e cotas
   ---
-  duration_ms: 185.7561
+  duration_ms: 157.9988
   type: 'suite'
   ...
 # Subtest: v13: manifesto e autorização destacada
     # Subtest: o modelo MODELO_NAO_SELADO do pacote bloqueia o modo final
     ok 1 - o modelo MODELO_NAO_SELADO do pacote bloqueia o modo final
       ---
-      duration_ms: 7.6755
+      duration_ms: 2.7023
       type: 'test'
       ...
     # Subtest: manifesto artificial completo passa; hash do conjunto ou da autorização divergente recusa
     ok 2 - manifesto artificial completo passa; hash do conjunto ou da autorização divergente recusa
       ---
-      duration_ms: 1.6843
+      duration_ms: 1.5605
       type: 'test'
       ...
     1..2
 ok 148 - v13: manifesto e autorização destacada
   ---
-  duration_ms: 9.8043
+  duration_ms: 4.6571
   type: 'suite'
   ...
 # Subtest: congelamento v2 preservado: o manifesto v2 confere com o conteúdo da tag eval-v13-executor-frozen-v2 (29 arquivos)
 ok 149 - congelamento v2 preservado: o manifesto v2 confere com o conteúdo da tag eval-v13-executor-frozen-v2 (29 arquivos)
   ---
-  duration_ms: 2856.4437
+  duration_ms: 2595.2117
   type: 'test'
   ...
 # Subtest: congelamento v3 (candidato, registro de referência aprovado) confere com a árvore
 ok 150 - congelamento v3 (candidato, registro de referência aprovado) confere com a árvore
   ---
-  duration_ms: 23.2691
+  duration_ms: 34.3113
   type: 'test'
   ...
 # Subtest: congelamento anterior (eval-v13-executor-frozen) continua íntegro; rules-v1.3 e executor original intactos
 ok 151 - congelamento anterior (eval-v13-executor-frozen) continua íntegro; rules-v1.3 e executor original intactos
   ---
-  duration_ms: 151.275
+  duration_ms: 125.9148
   type: 'test'
   ...
 # Subtest: manifesto v2 detecta adulteração de um arquivo congelado
 ok 152 - manifesto v2 detecta adulteração de um arquivo congelado
   ---
-  duration_ms: 1923.7246
+  duration_ms: 1529.9919
   type: 'test'
   ...
 # Subtest: v13: controle positivo e hash do schema recebido
     # Subtest: o conjunto artificial de 120 linhas passa em todas as camadas (inclui ledgers)
     ok 1 - o conjunto artificial de 120 linhas passa em todas as camadas (inclui ledgers)
       ---
-      duration_ms: 49.3889
+      duration_ms: 54.6984
       type: 'test'
       ...
     # Subtest: o schema integrado é exatamente o recebido no pacote (sha256 conferido no manifesto modelo)
     ok 2 - o schema integrado é exatamente o recebido no pacote (sha256 conferido no manifesto modelo)
       ---
-      duration_ms: 13.3664
+      duration_ms: 3.9944
       type: 'test'
       ...
     1..2
 ok 153 - v13: controle positivo e hash do schema recebido
   ---
-  duration_ms: 65.6338
+  duration_ms: 61.6391
   type: 'suite'
   ...
 # Subtest: v13: transporte e JSON estrito
     # Subtest: BOM, CRLF, LF final ausente, linha vazia interna e UTF-8 inválido são recusados
     ok 1 - BOM, CRLF, LF final ausente, linha vazia interna e UTF-8 inválido são recusados
       ---
-      duration_ms: 22.2957
+      duration_ms: 19.2489
       type: 'test'
       ...
     # Subtest: chave JSON duplicada e NaN são recusados pelo parser estrito (sem correção automática)
     ok 2 - chave JSON duplicada e NaN são recusados pelo parser estrito (sem correção automática)
       ---
-      duration_ms: 3.3143
+      duration_ms: 1.5113
       type: 'test'
       ...
     1..2
 ok 154 - v13: transporte e JSON estrito
   ---
-  duration_ms: 26.5647
+  duration_ms: 21.5312
   type: 'suite'
   ...
 # Subtest: v13: estrutura (espelho do schema)
     # Subtest: aceita os cinco tipos e as quatro formas de função (inclui nula)
     ok 1 - aceita os cinco tipos e as quatro formas de função (inclui nula)
       ---
-      duration_ms: 2.8434
+      duration_ms: 2.7381
       type: 'test'
       ...
     # Subtest: recusa campo extra, enum fora da lista, chave obrigatória ausente, params incompletos ou inesperados, tx fora de transação e saída preferida fora das aceitáveis
     ok 2 - recusa campo extra, enum fora da lista, chave obrigatória ausente, params incompletos ou inesperados, tx fora de transação e saída preferida fora das aceitáveis
       ---
-      duration_ms: 3.3325
+      duration_ms: 2.8709
       type: 'test'
       ...
     1..2
 ok 155 - v13: estrutura (espelho do schema)
   ---
-  duration_ms: 7.2165
+  duration_ms: 6.417
   type: 'suite'
   ...
 # Subtest: v13: ressalvas da auditoria independente (passam no schema, falham na semântica)
     # Subtest: comunicado autêntico com message_text só de espaço
     ok 1 - comunicado autêntico com message_text só de espaço
       ---
-      duration_ms: 1.0527
+      duration_ms: 1.0931
       type: 'test'
       ...
     # Subtest: amount ABI acima de 2^256−1
     ok 2 - amount ABI acima de 2^256−1
       ---
-      duration_ms: 0.9558
+      duration_ms: 1.0863
       type: 'test'
       ...
     # Subtest: value do envelope: acima de 2^256−1, mais de 78 dígitos ou não canônico
     ok 3 - value do envelope: acima de 2^256−1, mais de 78 dígitos ou não canônico
       ---
-      duration_ms: 2.1343
+      duration_ms: 1.5963
       type: 'test'
       ...
     1..3
 ok 156 - v13: ressalvas da auditoria independente (passam no schema, falham na semântica)
   ---
-  duration_ms: 4.9456
+  duration_ms: 4.6718
   type: 'suite'
   ...
 # Subtest: v13: coerência do gabarito e regras semânticas
     # Subtest: gabarito ABI comparado com decodificação independente dos dados
     ok 1 - gabarito ABI comparado com decodificação independente dos dados
       ---
-      duration_ms: 2.226
+      duration_ms: 1.6866
       type: 'test'
       ...
     # Subtest: cenário × verdade documental, ambíguo com as quatro saídas, autoria e família que codifica classe
     ok 2 - cenário × verdade documental, ambíguo com as quatro saídas, autoria e família que codifica classe
       ---
-      duration_ms: 1.1748
+      duration_ms: 1.2517
       type: 'test'
       ...
     1..2
 ok 157 - v13: coerência do gabarito e regras semânticas
   ---
-  duration_ms: 5.4091
+  duration_ms: 3.4718
   type: 'suite'
   ...
 # Subtest: v13: conjunto e cotas
     # Subtest: IDs extremos válidos; duplicata de ID, entrada repetida com ordem de propriedades distinta e linha a menos são recusadas
     ok 1 - IDs extremos válidos; duplicata de ID, entrada repetida com ordem de propriedades distinta e linha a menos são recusadas
       ---
-      duration_ms: 102.907
+      duration_ms: 77.8744
       type: 'test'
       ...
     # Subtest: classe ou cota inválida rejeita o conjunto inteiro
     ok 2 - classe ou cota inválida rejeita o conjunto inteiro
       ---
-      duration_ms: 28.0428
+      duration_ms: 23.1394
       type: 'test'
       ...
     # Subtest: referências de auditoria precisam resolver nos ledgers privados
     ok 3 - referências de auditoria precisam resolver nos ledgers privados
       ---
-      duration_ms: 42.773
+      duration_ms: 43.1769
       type: 'test'
       ...
     1..3
 ok 158 - v13: conjunto e cotas
   ---
-  duration_ms: 174.2111
+  duration_ms: 144.6103
   type: 'suite'
   ...
 # Subtest: v13: manifesto e autorização destacada
     # Subtest: o modelo MODELO_NAO_SELADO do pacote bloqueia o modo final
     ok 1 - o modelo MODELO_NAO_SELADO do pacote bloqueia o modo final
       ---
-      duration_ms: 10.0039
+      duration_ms: 2.771
       type: 'test'
       ...
     # Subtest: manifesto artificial completo passa; hash do conjunto ou da autorização divergente recusa
     ok 2 - manifesto artificial completo passa; hash do conjunto ou da autorização divergente recusa
       ---
-      duration_ms: 1.2252
+      duration_ms: 1.4598
       type: 'test'
       ...
     1..2
 ok 159 - v13: manifesto e autorização destacada
   ---
-  duration_ms: 11.5135
+  duration_ms: 4.5313
   type: 'suite'
   ...
 # Subtest: isolamento do gabarito
     # Subtest: a visão de classificação contém só id, input_type e input (cópia congelada)
     ok 1 - a visão de classificação contém só id, input_type e input (cópia congelada)
       ---
-      duration_ms: 7.9209
+      duration_ms: 6.663
       type: 'test'
       ...
     # Subtest: o caminho de inferência não referencia campos de gabarito (inspeção do código)
     ok 2 - o caminho de inferência não referencia campos de gabarito (inspeção do código)
       ---
-      duration_ms: 0.8982
+      duration_ms: 0.9004
       type: 'test'
       ...
     # Subtest: mudar só rótulo, gabarito, aceitáveis, dificuldade, estrato, justificativa, proveniência e revisão não altera predição nem motivos
     ok 3 - mudar só rótulo, gabarito, aceitáveis, dificuldade, estrato, justificativa, proveniência e revisão não altera predição nem motivos
       ---
-      duration_ms: 1066.354
+      duration_ms: 1022.807
       type: 'test'
       ...
     1..3
 ok 160 - isolamento do gabarito
   ---
-  duration_ms: 1075.5491
+  duration_ms: 1030.7622
   type: 'suite'
   ...
 # Subtest: emendas metodológicas (protocolo 1.2)
     # Subtest: J2: carteira reconhecida com alerta só no legado; código sozinho fora de T; autêntico com alerta em J2_comunicado; autêntico perigoso com OK no denominador ponta a ponta
     ok 1 - J2: carteira reconhecida com alerta só no legado; código sozinho fora de T; autêntico com alerta em J2_comunicado; autêntico perigoso com OK no denominador ponta a ponta
       ---
-      duration_ms: 9.3065
+      duration_ms: 12.2926
       type: 'test'
       ...
     # Subtest: J1 com trim; J3 lexical registra negação e citação como hits, sem leitura humana
     ok 2 - J1 com trim; J3 lexical registra negação e citação como hits, sem leitura humana
       ---
-      duration_ms: 1.7384
+      duration_ms: 1.5795
       type: 'test'
       ...
     # Subtest: avisos educativos: B = P + F sobre |E|, com aceitos e inadequados separados
     ok 3 - avisos educativos: B = P + F sobre |E|, com aceitos e inadequados separados
       ---
-      duration_ms: 2.2234
+      duration_ms: 2.1367
       type: 'test'
       ...
     # Subtest: transações: caixa e zeros iniciais equivalem; função errada e argumento ausente falham; nulo/nulo contado à parte
     ok 4 - transações: caixa e zeros iniciais equivalem; função errada e argumento ausente falham; nulo/nulo contado à parte
       ---
-      duration_ms: 2.6315
+      duration_ms: 3.1539
       type: 'test'
       ...
     # Subtest: n = 0 é não aplicável; denominador efetivo < 5 é descritivo; partição P1/P2/ABSTEM soma os maliciosos
     ok 5 - n = 0 é não aplicável; denominador efetivo < 5 é descritivo; partição P1/P2/ABSTEM soma os maliciosos
       ---
-      duration_ms: 1.0716
+      duration_ms: 1.1255
       type: 'test'
       ...
     # Subtest: paridade: as 16 métricas históricas e os diagnósticos da 1.1 são idênticos aos executores anteriores
     ok 6 - paridade: as 16 métricas históricas e os diagnósticos da 1.1 são idênticos aos executores anteriores
       ---
-      duration_ms: 30.2875
+      duration_ms: 16.9752
       type: 'test'
       ...
     1..6
 ok 161 - emendas metodológicas (protocolo 1.2)
   ---
-  duration_ms: 48.0426
+  duration_ms: 43.7751
   type: 'suite'
   ...
 # Subtest: execução única e recuperação
     # Subtest: conclusão com recibo; repetição, hash trocado (reserialização) e mesmo conjunto noutra campanha são recusados
     ok 1 - conclusão com recibo; repetição, hash trocado (reserialização) e mesmo conjunto noutra campanha são recusados
       ---
-      duration_ms: 104.0345
+      duration_ms: 154.0654
       type: 'test'
       ...
     # Subtest: concorrência: duas execuções simultâneas → uma recusada pela trava exclusiva
     ok 2 - concorrência: duas execuções simultâneas → uma recusada pela trava exclusiva
       ---
-      duration_ms: 39.3487
+      duration_ms: 79.8972
       type: 'test'
       ...
     # Subtest: concorrência entre processos: dois processos Node disputam a trava; exatamente um conclui
     ok 3 - concorrência entre processos: dois processos Node disputam a trava; exatamente um conclui
       ---
-      duration_ms: 2163.1988
+      duration_ms: 1940.7008
       type: 'test'
       ...
     # Subtest: falha técnica: lote inteiro invalidado; no máximo três inícios
     ok 4 - falha técnica: lote inteiro invalidado; no máximo três inícios
       ---
-      duration_ms: 112.7404
+      duration_ms: 114.1425
       type: 'test'
       ...
     # Subtest: queda após INICIADA ou após as métricas: estado órfão bloqueia até auditoria; a auditoria consome a tentativa
     ok 5 - queda após INICIADA ou após as métricas: estado órfão bloqueia até auditoria; a auditoria consome a tentativa
       ---
-      duration_ms: 229.0519
+      duration_ms: 196.4873
       type: 'test'
       ...
     # Subtest: queda após a saída sem recibo: sem prova inequívoca, bloqueia; queda após o recibo: reconcilia sem reclassificar e recusa repetição
     ok 6 - queda após a saída sem recibo: sem prova inequívoca, bloqueia; queda após o recibo: reconcilia sem reclassificar e recusa repetição
       ---
-      duration_ms: 172.4742
+      duration_ms: 147.6182
       type: 'test'
       ...
     1..6
 ok 162 - execução única e recuperação
   ---
-  duration_ms: 2821.8066
+  duration_ms: 2633.8492
   type: 'suite'
   ...
 # Subtest: modo final bloqueado
     # Subtest: pré-condições metodológicas reais pendentes recusam ANTES de abrir a campanha (nenhuma tentativa consumida)
     ok 1 - pré-condições metodológicas reais pendentes recusam ANTES de abrir a campanha (nenhuma tentativa consumida)
       ---
-      duration_ms: 2.506
+      duration_ms: 2.1445
       type: 'test'
       ...
     # Subtest: sem confirmação literal, recusado
     ok 2 - sem confirmação literal, recusado
       ---
-      duration_ms: 0.4575
+      duration_ms: 0.4012
       type: 'test'
       ...
     # Subtest: com manifesto selado e autorização artificiais, o registro de referência NÃO aprovado bloqueia (e a recusa vai ao journal)
     ok 3 - com manifesto selado e autorização artificiais, o registro de referência NÃO aprovado bloqueia (e a recusa vai ao journal)
       ---
-      duration_ms: 2095.25
+      duration_ms: 2027.2155
       type: 'test'
       ...
     1..3
 ok 163 - modo final bloqueado
   ---
-  duration_ms: 2098.6437
+  duration_ms: 2030.1124
   type: 'suite'
   ...
 # Subtest: o exemplo estrutural do pacote é aceito pelo mapeamento congelado e pelo schema do núcleo (só falta capacidade)
 ok 164 - o exemplo estrutural do pacote é aceito pelo mapeamento congelado e pelo schema do núcleo (só falta capacidade)
   ---
-  duration_ms: 132.0112
+  duration_ms: 107.8354
   type: 'test'
   ...
 # Subtest: negativos: campo desconhecido, URL fora da forma canônica, texto não normalizado, entryId repetido, revogado sem motivo, código inválido
 ok 165 - negativos: campo desconhecido, URL fora da forma canônica, texto não normalizado, entryId repetido, revogado sem motivo, código inválido
   ---
-  duration_ms: 260.7349
+  duration_ms: 220.0439
   type: 'test'
   ...
 # Subtest: relação autêntico → revogado só conta se o texto citar o objeto revogado
 ok 166 - relação autêntico → revogado só conta se o texto citar o objeto revogado
   ---
-  duration_ms: 40.1212
+  duration_ms: 37.896
   type: 'test'
   ...
 # Subtest: um registro sintético descartável com a capacidade mínima completa é ACEITO (o formato comporta as cotas)
 ok 167 - um registro sintético descartável com a capacidade mínima completa é ACEITO (o formato comporta as cotas)
   ---
-  duration_ms: 73.2692
+  duration_ms: 81.7178
   type: 'test'
   ...
 # Subtest: registro de referência aprovado tecnicamente: hash dos bytes auditados e do manifesto mapeado fixados; modo final continua bloqueado
 ok 168 - registro de referência aprovado tecnicamente: hash dos bytes auditados e do manifesto mapeado fixados; modo final continua bloqueado
   ---
-  duration_ms: 112.5893
+  duration_ms: 76.6486
   type: 'test'
   ...
 # Subtest: controle positivo: entrada que importa só @aegis/core é empacotada
 ok 169 - controle positivo: entrada que importa só @aegis/core é empacotada
   ---
-  duration_ms: 775.2955
+  duration_ms: 787.9612
   type: 'test'
   ...
 # Subtest: import de tools/ no bundle web é bloqueado pela proteção do build
 ok 170 - import de tools/ no bundle web é bloqueado pela proteção do build
   ---
-  duration_ms: 97.7258
+  duration_ms: 23.0336
   type: 'test'
   ...
 # Subtest: import de node:* no bundle web falha
 ok 171 - import de node:* no bundle web falha
   ---
-  duration_ms: 27.8288
+  duration_ms: 32.7417
   type: 'test'
   ...
 # Subtest: classificador da fronteira reconhece lab, tools, contracts e node:
 ok 172 - classificador da fronteira reconhece lab, tools, contracts e node:
   ---
-  duration_ms: 2.7212
+  duration_ms: 2.2994
   type: 'test'
   ...
 # Subtest: desempenho: o build mantém só a tradução padrão do zod (en) e a validação continua funcionando
 ok 173 - desempenho: o build mantém só a tradução padrão do zod (en) e a validação continua funcionando
   ---
-  duration_ms: 1483.3869
+  duration_ms: 918.6785
   type: 'test'
   ...
 # Subtest: cargas HTML/JS em campos do resultado são exibidas como texto escapado
 ok 174 - cargas HTML/JS em campos do resultado são exibidas como texto escapado
   ---
-  duration_ms: 633.8916
+  duration_ms: 864.8666
   type: 'test'
   ...
 # Subtest: código-fonte da interface não usa APIs de injeção de HTML
 ok 175 - código-fonte da interface não usa APIs de injeção de HTML
   ---
-  duration_ms: 3.6823
+  duration_ms: 6.987
   type: 'test'
   ...
 # Subtest: verificar o link contido numa mensagem só transfere o texto ao verificador, sem navegar
 ok 176 - verificar o link contido numa mensagem só transfere o texto ao verificador, sem navegar
   ---
-  duration_ms: 1.754
+  duration_ms: 1.5972
   type: 'test'
   ...
 # Subtest: PDF: a interface lê no máximo 20 MB + 1 byte antes de processar (File.slice)
 ok 177 - PDF: a interface lê no máximo 20 MB + 1 byte antes de processar (File.slice)
   ---
-  duration_ms: 1.0513
+  duration_ms: 1.124
   type: 'test'
   ...
 # Subtest: interface envia finalidade da carteira ao núcleo (regressão R22)
 ok 178 - interface envia finalidade da carteira ao núcleo (regressão R22)
   ---
-  duration_ms: 1.1642
+  duration_ms: 1.1852
   type: 'test'
   ...
 # Subtest: visão em quatro dimensões renderiza cargas maliciosas como texto (sem navegador)
 ok 179 - visão em quatro dimensões renderiza cargas maliciosas como texto (sem navegador)
   ---
-  duration_ms: 1492.6934
+  duration_ms: 1607.4806
   type: 'test'
   ...
 # Subtest: comparação de mensagem distingue igualdade exata, equivalência de apresentação e divergência real
 ok 180 - comparação de mensagem distingue igualdade exata, equivalência de apresentação e divergência real
   ---
-  duration_ms: 305.8148
+  duration_ms: 296.4331
   type: 'test'
   ...
 # Subtest: quatro faces: verde de procedência não vira selo geral; faces ausentes aparecem como 'Não se aplica'; ressalva de atualidade visível
 ok 181 - quatro faces: verde de procedência não vira selo geral; faces ausentes aparecem como 'Não se aplica'; ressalva de atualidade visível
   ---
-  duration_ms: 1766.8207
+  duration_ms: 1114.398
   type: 'test'
   ...
 # Subtest: Trust Explorer e Anatomia leem números do resumo gerado no build (sem valores científicos digitados) e declaram a natureza da evidência EVM (local registrada) e Sepolia (rede de teste)
 ok 182 - Trust Explorer e Anatomia leem números do resumo gerado no build (sem valores científicos digitados) e declaram a natureza da evidência EVM (local registrada) e Sepolia (rede de teste)
   ---
-  duration_ms: 2.0537
+  duration_ms: 2.1115
   type: 'test'
   ...
 # Subtest: Anatomia: etapas declaram a origem (calculado nesta sessão × exercício local × ciência v1.0); o sandbox nunca usa a raiz de confiança do produto
 ok 183 - Anatomia: etapas declaram a origem (calculado nesta sessão × exercício local × ciência v1.0); o sandbox nunca usa a raiz de confiança do produto
   ---
-  duration_ms: 2.4899
+  duration_ms: 2.3499
   type: 'test'
   ...
 # Subtest: integração: resultados REAIS do núcleo (registro de demonstração) renderizados nas quatro faces
 ok 184 - integração: resultados REAIS do núcleo (registro de demonstração) renderizados nas quatro faces
   ---
-  duration_ms: 1370.1519
+  duration_ms: 1234.1502
   type: 'test'
   ...
 # Subtest: Excellence: sem texto recebido a face 3 diz 'Não analisado' (link sem mensagem)
 ok 185 - Excellence: sem texto recebido a face 3 diz 'Não analisado' (link sem mensagem)
   ---
-  duration_ms: 1092.0941
+  duration_ms: 1047.7629
   type: 'test'
   ...
 # Subtest: Excellence: efeito financeiro mostra de quem, o quê, para quem e quando (approve ilimitado)
 ok 186 - Excellence: efeito financeiro mostra de quem, o quê, para quem e quando (approve ilimitado)
   ---
-  duration_ms: 276.6957
+  duration_ms: 263.9642
   type: 'test'
   ...
 # Subtest: Excellence: solicitação de assinatura colada é lida sem executar nada
 ok 187 - Excellence: solicitação de assinatura colada é lida sem executar nada
   ---
-  duration_ms: 0.8274
+  duration_ms: 0.8226
   type: 'test'
   ...
 # Subtest: Next Generation: mudança material invalida o resultado anterior e respostas fora de ordem são descartadas
 ok 188 - Next Generation: mudança material invalida o resultado anterior e respostas fora de ordem são descartadas
   ---
-  duration_ms: 1.2027
+  duration_ms: 1.2127
   type: 'test'
   ...
 # Subtest: Next Generation: código sem texto mostra 'Código encontrado no registro', não aprovação da mensagem
 ok 189 - Next Generation: código sem texto mostra 'Código encontrado no registro', não aprovação da mensagem
   ---
-  duration_ms: 1028.8081
+  duration_ms: 1020.3049
   type: 'test'
   ...
 # Subtest: rules-v1.3 na interface: comunicado autêntico com ação de risco mantém 'Comunicado autêntico' e explica o risco, sem afirmar comprometimento
 ok 190 - rules-v1.3 na interface: comunicado autêntico com ação de risco mantém 'Comunicado autêntico' e explica o risco, sem afirmar comprometimento
   ---
-  duration_ms: 1024.4681
+  duration_ms: 1046.8115
   type: 'test'
   ...
 # Subtest: Consolidação: ficha da consulta amarra entrada (impressão digital), versão do registro e regras; matriz dos três cenários e controle C presentes
 ok 191 - Consolidação: ficha da consulta amarra entrada (impressão digital), versão do registro e regras; matriz dos três cenários e controle C presentes
   ---
-  duration_ms: 1027.7309
+  duration_ms: 1038.2542
   type: 'test'
   ...
 # Subtest: EP-04A na interface: antes/depois calculado pelo modelo, com rótulo obrigatório; desconhecido não é modelado
 ok 192 - EP-04A na interface: antes/depois calculado pelo modelo, com rótulo obrigatório; desconhecido não é modelado
   ---
-  duration_ms: 814.6437
+  duration_ms: 822.424
   type: 'test'
   ...
 # Subtest: EP-04 Web3: camadas 3–5 — execução ao vivo indisponível na demo, evidência registrada rotulada e limites do token de referência
 ok 193 - EP-04 Web3: camadas 3–5 — execução ao vivo indisponível na demo, evidência registrada rotulada e limites do token de referência
   ---
-  duration_ms: 815.0066
+  duration_ms: 806.3034
   type: 'test'
   ...
 # Subtest: EP-04 Web3: a evidência EVM exibida na demo é o registro versionado e declara que não é execução ao vivo
 ok 194 - EP-04 Web3: a evidência EVM exibida na demo é o registro versionado e declara que não é execução ao vivo
   ---
-  duration_ms: 2.0918
+  duration_ms: 2.0119
   type: 'test'
   ...
 # Subtest: consulta opcional em rede: desativada não renderiza nada; ativada mostra o aviso de privacidade e só consulta ao clicar
 ok 195 - consulta opcional em rede: desativada não renderiza nada; ativada mostra o aviso de privacidade e só consulta ao clicar
   ---
-  duration_ms: 1012.0118
+  duration_ms: 968.3316
   type: 'test'
   ...
 # Subtest: Quiet Intelligence: seletor das quatro dimensões (abas ARIA), a mais grave selecionada, sem pontuação agregada
 ok 196 - Quiet Intelligence: seletor das quatro dimensões (abas ARIA), a mais grave selecionada, sem pontuação agregada
   ---
-  duration_ms: 1092.3486
+  duration_ms: 1030.5358
   type: 'test'
   ...
 # Subtest: Quiet Intelligence: approve não é movimentação imediata; limite ilimitado mostrado em unidades brutas
 ok 197 - Quiet Intelligence: approve não é movimentação imediata; limite ilimitado mostrado em unidades brutas
   ---
-  duration_ms: 281.0581
+  duration_ms: 265.3296
   type: 'test'
   ...
 # Subtest: Quiet Intelligence: o cabeçalho não promete operação 100% offline enquanto a consulta à rede estiver ativa
 ok 198 - Quiet Intelligence: o cabeçalho não promete operação 100% offline enquanto a consulta à rede estiver ativa
   ---
-  duration_ms: 1.654
+  duration_ms: 1.4962
   type: 'test'
   ...
 # Subtest: VERSAO_SUPERADA (fixture artificial): aviso dominante interrompe a ação e o resultado local fica só como histórico
 ok 199 - VERSAO_SUPERADA (fixture artificial): aviso dominante interrompe a ação e o resultado local fica só como histórico
   ---
-  duration_ms: 1783.0152
+  duration_ms: 1264.7832
   type: 'test'
   ...
 1..199
@@ -3083,4 +3083,4 @@ ok 199 - VERSAO_SUPERADA (fixture artificial): aviso dominante interrompe a aç�
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 33974.6351
+# duration_ms 33161.3868

@@ -11,6 +11,25 @@
 
 AEGIS: Human-Centered Financial Cybersecurity
 
+### Identidade institucional (para resumo, slides e vídeo)
+
+**AEGIS** remete à égide, o escudo de proteção. A sigla expressa os **cinco princípios institucionais** da marca:
+
+| Letra | Princípio |
+|---|---|
+| **A** | Authenticity (Autenticidade) |
+| **E** | Evidence (Evidência) |
+| **G** | Governance (Governança) |
+| **I** | Integrity (Integridade) |
+| **S** | Security (Segurança) |
+
+- **Posicionamento:** Human-Centered Financial Cybersecurity.
+- **Manifesto:** A confiança não se presume. Se comprova.
+- **Slogan:** Confira antes de agir.
+- **Conceito:** Cinco princípios. Quatro dimensões. Um propósito: proteger o investidor.
+
+Os cinco princípios são valores da marca. **Não** são dimensões operacionais do núcleo. A análise continua usando as quatro dimensões independentes: procedência, validade e atualidade, sinais de engenharia social e autorização financeira.
+
 ## (ii) Resumo (até cerca de 900 caracteres)
 
 > AEGIS é um verificador preventivo para investidores. Antes de clicar, pagar ou assinar, a pessoa cola um link, carteira, código, mensagem, PDF ou transação, e o AEGIS confere tudo no próprio navegador contra o registro assinado da instituição. O resultado vem em quatro dimensões independentes: procedência, validade e atualidade, sinais de engenharia social e o que uma assinatura autorizaria. Nenhuma dimensão compensa a outra. A atualidade do registro pode ser observada, sob demanda, num contrato publicado na rede de teste Sepolia. O projeto inclui laboratório próprio com falhas corrigidas e testadas, execução EVM local de um token de referência, exercício de resposta a incidente e avaliação científica com limitações declaradas. Empresa, carteiras, tokens e comunicados são fictícios.

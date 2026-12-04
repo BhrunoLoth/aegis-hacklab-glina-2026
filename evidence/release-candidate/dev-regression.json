@@ -3,8 +3,8 @@
   "id": "rc-dev-regression",
   "stage": "RELEASE-READINESS",
   "scenario": "Regressão de rules-v1.3 no conjunto de DESENVOLVIMENTO (DEV-01..20); não é avaliação",
-  "commit": "57267e74c21a2fe910620160c4a4685867e03edd",
-  "timestamp": "2026-12-04T16:18:39.373Z",
+  "commit": "458843d68c2dd0db166bda2f0e7888ccfacbd69e",
+  "timestamp": "2026-12-04T16:58:34.633Z",
   "tools": {
     "node": "24.16.0"
   },

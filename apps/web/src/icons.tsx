@@ -94,6 +94,12 @@ const P: Record<string, ReactNode> = {
   ),
   arrow: <path d="M5 12h14M13 6l6 6-6 6" />,
   hash: <path d="M5 9h14M5 15h14M10 4L8 20M16 4l-2 16" />,
+  lock: (
+    <>
+      <rect x="5" y="10.5" width="14" height="9.5" rx="2" />
+      <path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3" />
+    </>
+  ),
 };
 
 export type IconName = keyof typeof P;

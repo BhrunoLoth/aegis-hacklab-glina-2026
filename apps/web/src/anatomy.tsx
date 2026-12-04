@@ -153,6 +153,13 @@ export function AnatomyPage() {
     setStep(Math.min(STEPS.length, Math.max(1, n)));
     panelRef.current?.focus();
   };
+  // Celular: o índice de etapas é uma faixa rolável; a etapa atual é trazida para a vista (sem rolar a página).
+  useEffect(() => {
+    const strip = document.querySelector<HTMLElement>(".stepper ol");
+    const cur = document.querySelector<HTMLElement>(".step-btn.is-current");
+    if (!strip || !cur || strip.scrollWidth <= strip.clientWidth) return;
+    strip.scrollLeft = cur.offsetLeft - (strip.clientWidth - cur.offsetWidth) / 2;
+  }, [step]);
 
   async function run<K extends keyof Live>(key: K, fn: () => Promise<Live[K]>) {
     if (!sb) return;

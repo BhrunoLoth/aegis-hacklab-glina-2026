@@ -3,8 +3,8 @@
   "id": "performance",
   "stage": "REGULATORY-CLEARANCE",
   "scenario": "Desempenho do build web (divisão por rota + tradução padrão do zod) e tempos em navegador real, sem restrição e com perfil modesto emulado",
-  "commit": "62c77e3f880519de0b61294e9d2d8d5246c26594",
-  "timestamp": "2026-12-04T15:53:16.464Z",
+  "commit": "48fd0e6366c6be7a90109f4e3ad982cb338eabc8",
+  "timestamp": "2026-12-04T16:56:45.644Z",
   "tools": {
     "node": "24.16.0",
     "condicoes": "{\"servidor\":\"tools/e2e/serve-static.ts em 127.0.0.1 (sem compressão HTTP)\",\"navegador\":\"Chromium headless do Playwright\",\"viewport\":{\"width\":1280,\"height\":720},\"perfil_modesto\":\"CDP: Emulation.setCPUThrottlingRate 4; Network.emulateNetworkConditions latência 150 ms, 1,6 Mbit/s descida, 750 kbit/s su"
@@ -13,10 +13,10 @@
     {
       "check": "JS total gerado",
       "status": "PASS",
-      "detail": "933.9 KiB (gzip 288.2 KiB, brotli 246.6 KiB) em 12 arquivos; antes desta etapa: 919,5 KiB (gzip 241,5 KiB) em 1 arquivo"
+      "detail": "934.3 KiB (gzip 288.3 KiB, brotli 246.8 KiB) em 12 arquivos; antes desta etapa: 919,5 KiB (gzip 241,5 KiB) em 1 arquivo"
     },
     {
-      "check": "arquivo chunks/chunk-PZ6HQTDJ.js",
+      "check": "arquivo chunks/chunk-XOFOQJX4.js",
       "status": "PASS",
       "detail": "464.9 KiB (gzip 141.2 KiB)"
     },
@@ -31,9 +31,9 @@
       "detail": "121.9 KiB (gzip 35.9 KiB)"
     },
     {
-      "check": "arquivo chunks/anatomy-V6QTUUCK.js",
+      "check": "arquivo chunks/anatomy-PS4DIDGP.js",
       "status": "PASS",
-      "detail": "35.0 KiB (gzip 9.5 KiB)"
+      "detail": "35.2 KiB (gzip 9.6 KiB)"
     },
     {
       "check": "arquivo chunks/chunk-QJKM5XWI.js",
@@ -41,64 +41,64 @@
       "detail": "33.1 KiB (gzip 13.8 KiB)"
     },
     {
-      "check": "arquivo chunks/banca-GIIC34PL.js",
+      "check": "arquivo chunks/banca-ICTGV4UO.js",
       "status": "PASS",
       "detail": "19.0 KiB (gzip 5.4 KiB)"
     },
     {
       "check": "maiores pacotes no bundle",
       "status": "PASS",
-      "detail": "react-dom 204.3 KiB; viem 195.8 KiB; zod 188.6 KiB; apps/web (próprio) 143.7 KiB; @aegis/core (próprio) 79.4 KiB; ox 48.1 KiB"
+      "detail": "react-dom 204.3 KiB; viem 195.8 KiB; zod 188.6 KiB; apps/web (próprio) 144.0 KiB; @aegis/core (próprio) 79.4 KiB; ox 48.1 KiB"
     },
     {
       "check": "local_sem_restricao: rota inicio",
       "status": "PASS",
-      "detail": "visível em 336 ms; JS decodificado 879.1 KiB"
+      "detail": "visível em 338 ms; JS decodificado 879.3 KiB"
     },
     {
       "check": "local_sem_restricao: rota anatomia",
       "status": "PASS",
-      "detail": "visível em 399 ms; JS decodificado 914.1 KiB"
+      "detail": "visível em 411 ms; JS decodificado 914.5 KiB"
     },
     {
       "check": "local_sem_restricao: rota trust_explorer",
       "status": "PASS",
-      "detail": "visível em 19 ms; JS decodificado 933.1 KiB"
+      "detail": "visível em 19 ms; JS decodificado 933.5 KiB"
     },
     {
       "check": "local_sem_restricao: caso do bônus (mediana de 5)",
       "status": "PASS",
-      "detail": "173 ms"
+      "detail": "180 ms"
     },
     {
       "check": "local_sem_restricao: verificação de link (mediana de 5)",
       "status": "PASS",
-      "detail": "220 ms"
+      "detail": "212 ms"
     },
     {
       "check": "perfil_modesto_emulado: rota inicio",
       "status": "PASS",
-      "detail": "visível em 5585 ms; JS decodificado 879.1 KiB"
+      "detail": "visível em 5616 ms; JS decodificado 879.3 KiB"
     },
     {
       "check": "perfil_modesto_emulado: rota anatomia",
       "status": "PASS",
-      "detail": "visível em 579 ms; JS decodificado 914.1 KiB"
+      "detail": "visível em 577 ms; JS decodificado 914.5 KiB"
     },
     {
       "check": "perfil_modesto_emulado: rota trust_explorer",
       "status": "PASS",
-      "detail": "visível em 44 ms; JS decodificado 914.1 KiB"
+      "detail": "visível em 41 ms; JS decodificado 914.5 KiB"
     },
     {
       "check": "perfil_modesto_emulado: caso do bônus (mediana de 5)",
       "status": "PASS",
-      "detail": "729 ms"
+      "detail": "847 ms"
     },
     {
       "check": "perfil_modesto_emulado: verificação de link (mediana de 5)",
       "status": "PASS",
-      "detail": "1482 ms"
+      "detail": "1418 ms"
     }
   ],
   "limitations": [

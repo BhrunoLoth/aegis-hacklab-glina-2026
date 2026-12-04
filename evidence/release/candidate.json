@@ -3,8 +3,8 @@
   "id": "release-candidate",
   "stage": "RELEASE-READINESS",
   "scenario": "Versão candidata local: repositório público novo (sem push) e site estático com cabeçalhos e compressão (sem hospedagem efetiva)",
-  "commit": "974b2d85eed5bf7b1304ae228283a1fd94613cb8",
-  "timestamp": "2026-12-04T15:26:04.232Z",
+  "commit": "a36acae973f6de9feb9e8397631f4a85b64c47eb",
+  "timestamp": "2026-12-04T17:23:46.855Z",
   "tools": {
     "node": "24.16.0"
   },
@@ -12,7 +12,7 @@
     {
       "check": "repositório público novo, sem histórico privado",
       "status": "PASS",
-      "detail": "1 commit local (975495a), gerado do privado 974b2d8"
+      "detail": "1 commit local (ac181f7), gerado do privado a36acae"
     },
     {
       "check": "sem remoto e sem push",
@@ -22,7 +22,7 @@
     {
       "check": "sem baseline vulnerável",
       "status": "PASS",
-      "detail": "520 arquivos no repositório candidato"
+      "detail": "565 arquivos no repositório candidato"
     },
     {
       "check": "sem chaves, .env, binários, dependências instaladas ou artefatos de compilação",
@@ -47,7 +47,7 @@
     {
       "check": "avisos de licença de terceiros no site",
       "status": "PASS",
-      "detail": "app.js.LEGAL.txt, chunks/chunk-PZERXACS.js.LEGAL.txt, chunks/chunk-QJKM5XWI.js.LEGAL.txt, chunks/chunk-VJ2AADHF.js.LEGAL.txt"
+      "detail": "app.js.LEGAL.txt, chunks/chunk-PZERXACS.js.LEGAL.txt, chunks/chunk-QJKM5XWI.js.LEGAL.txt, chunks/chunk-YKNHEAID.js.LEGAL.txt"
     },
     {
       "check": "cabeçalhos HTTP preparados (_headers)",
@@ -62,7 +62,7 @@
     {
       "check": "compressão pré-gerada",
       "status": "PASS",
-      "detail": "texto 1094.6 KiB → brotli 280.3 KiB, gzip 325.5 KiB"
+      "detail": "texto 1105.5 KiB → brotli 282.2 KiB, gzip 327.9 KiB"
     }
   ],
   "limitations": [

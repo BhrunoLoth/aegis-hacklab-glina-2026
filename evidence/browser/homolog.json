@@ -3,8 +3,8 @@
   "id": "browser-homologation",
   "stage": "REGULATORY-CLEARANCE",
   "scenario": "Homologação em navegador real: Chromium headless do Playwright (local, 127.0.0.1), projetos desktop (1280×720) e mobile (Pixel 7), larguras 320/390/768/1280/1920, temas claro e escuro",
-  "commit": "ad736894d2692ea8357628c8dbef26911034b421",
-  "timestamp": "2026-12-04T16:16:41.097Z",
+  "commit": "48fd0e6366c6be7a90109f4e3ad982cb338eabc8",
+  "timestamp": "2026-12-04T16:55:15.735Z",
   "tools": {
     "node": "24.16.0",
     "playwright": "1.65.2",
@@ -18,13 +18,13 @@
     },
     {
       "check": "[desktop-chromium] freshness.spec.ts:47:1 › ao vivo (AEGIS_LIVE_RPC=1): versão corrente observada no contrato, só leituras públicas enviadas",
-      "status": "PASS",
-      "detail": "5.7s"
+      "status": "SKIPPED",
+      "detail": "pulado por desenho (matriz completa só no desktop)"
     },
     {
       "check": "[desktop-chromium] freshness.spec.ts:75:1 › resposta tardia da rede depois de a entrada mudar é descartada (nada sobe ao cabeçalho nem ao novo resultado)",
       "status": "PASS",
-      "detail": "5.0s"
+      "detail": "4.5s"
     },
     {
       "check": "[desktop-chromium] guided.spec.ts:17:1 › primeiro acesso: recepção discreta, sem bloquear o verificador; dispensa lembrada; reabertura pela Ajuda",
@@ -34,27 +34,27 @@
     {
       "check": "[desktop-chromium] guided.spec.ts:46:1 › caminho 1 (mensagem ou link) e 'ir direto' levam ao campo do verificador; caminho 2 abre o modo transação",
       "status": "PASS",
-      "detail": "853ms"
+      "detail": "889ms"
     },
     {
       "check": "[desktop-chromium] guided.spec.ts:61:1 › caminho 3: experiência guiada em 3 etapas sobre o resultado REAL do caso do bônus; recomendação continua em primeiro",
       "status": "PASS",
-      "detail": "1.6s"
+      "detail": "1.4s"
     },
     {
       "check": "[desktop-chromium] guided.spec.ts:95:1 › glossário: termos abrem por teclado e toque, fecham com Esc; revogação de registro ≠ revogação de permissão",
       "status": "PASS",
-      "detail": "597ms"
+      "detail": "583ms"
     },
     {
       "check": "[desktop-chromium] guided.spec.ts:111:1 › links diretos e caso do bônus preservados; nenhuma requisição externa",
       "status": "PASS",
-      "detail": "982ms"
+      "detail": "974ms"
     },
     {
       "check": "[desktop-chromium] homolog.spec.ts:56:3 › Investor Shield › página inicial: aviso de cenário fictício, CSP declarada, nenhuma requisição externa",
       "status": "PASS",
-      "detail": "687ms"
+      "detail": "701ms"
     },
     {
       "check": "[desktop-chromium] homolog.spec.ts:70:3 › Investor Shield › caso do bônus: PERIGO, cinco camadas, modelo rotulado e evidência EVM registrada (não ao vivo)",
@@ -64,17 +64,17 @@
     {
       "check": "[desktop-chromium] homolog.spec.ts:92:3 › Investor Shield › link direto #/?caso=bonus abre o caso",
       "status": "PASS",
-      "detail": "652ms"
+      "detail": "575ms"
     },
     {
       "check": "[desktop-chromium] homolog.spec.ts:97:3 › Investor Shield › todos os exemplos fictícios do verificador produzem resultado",
       "status": "PASS",
-      "detail": "5.9s"
+      "detail": "5.6s"
     },
     {
       "check": "[desktop-chromium] homolog.spec.ts:117:3 › Investor Shield › modo transação: os cinco exemplos têm o risco esperado",
       "status": "PASS",
-      "detail": "3.2s"
+      "detail": "2.9s"
     },
     {
       "check": "[desktop-chromium] homolog.spec.ts:132:3 › Investor Shield › código sem texto: 'Código encontrado no registro', sem tranquilização indevida",
@@ -89,17 +89,17 @@
     {
       "check": "[desktop-chromium] homolog.spec.ts:150:3 › Investor Shield › PDF: original confere e versão alterada é detectada (hash local)",
       "status": "PASS",
-      "detail": "1.3s"
+      "detail": "1.4s"
     },
     {
       "check": "[desktop-chromium] homolog.spec.ts:167:3 › Investor Shield › resultado obsoleto: editar a entrada invalida o resultado",
       "status": "PASS",
-      "detail": "746ms"
+      "detail": "761ms"
     },
     {
       "check": "[desktop-chromium] homolog.spec.ts:175:3 › Investor Shield › respostas fora de ordem: só o resultado da última verificação aparece",
       "status": "PASS",
-      "detail": "2.8s"
+      "detail": "3.0s"
     },
     {
       "check": "[desktop-chromium] homolog.spec.ts:201:3 › Quiet Intelligence: três níveis e seletor das quatro dimensões › nível 1 primeiro; seletor navegável por teclado com foco preservado; nível 3 recolhido",
@@ -109,32 +109,32 @@
     {
       "check": "[desktop-chromium] homolog.spec.ts:242:3 › Anatomia de uma fraude › as 11 etapas executadas no sandbox, com A/B/C, comunicado autêntico perigoso e rollback",
       "status": "PASS",
-      "detail": "8.7s"
+      "detail": "8.4s"
     },
     {
       "check": "[desktop-chromium] homolog.spec.ts:270:3 › Anatomia de uma fraude › percurso reduzido (etapas 1 e 4) funciona no dispositivo atual",
       "status": "PASS",
-      "detail": "2.4s"
+      "detail": "2.2s"
     },
     {
       "check": "[desktop-chromium] homolog.spec.ts:287:3 › Trust Explorer › todas as abas renderizam (EVM, Sepolia, evidências, metodologia, limitações e matriz)",
       "status": "PASS",
-      "detail": "3.5s"
+      "detail": "3.6s"
     },
     {
       "check": "[desktop-chromium] homolog.spec.ts:322:3 › responsividade, temas, acessibilidade, CSP e XSS › larguras 320–1920: sem rolagem horizontal; capturas claro e escuro",
       "status": "PASS",
-      "detail": "7.6s"
+      "detail": "7.4s"
     },
     {
       "check": "[desktop-chromium] homolog.spec.ts:352:3 › responsividade, temas, acessibilidade, CSP e XSS › teclado: pular para o conteúdo, foco visível, verificar com Enter e foco no resultado",
       "status": "PASS",
-      "detail": "664ms"
+      "detail": "636ms"
     },
     {
       "check": "[desktop-chromium] homolog.spec.ts:369:3 › responsividade, temas, acessibilidade, CSP e XSS › contraste do texto principal ≥ 4,5:1 nos dois temas",
       "status": "PASS",
-      "detail": "1.0s"
+      "detail": "1.1s"
     },
     {
       "check": "[desktop-chromium] homolog.spec.ts:407:3 › responsividade, temas, acessibilidade, CSP e XSS › movimento reduzido respeitado e significado não depende só de cor (escala de cinza)",
@@ -144,7 +144,7 @@
     {
       "check": "[desktop-chromium] homolog.spec.ts:424:3 › responsividade, temas, acessibilidade, CSP e XSS › XSS: cargas na entrada não executam e a CSP bloqueia script em linha",
       "status": "PASS",
-      "detail": "1.5s"
+      "detail": "1.4s"
     },
     {
       "check": "[desktop-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › inicio (dark)",
@@ -169,22 +169,22 @@
     {
       "check": "[desktop-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › comunicado-adulterado (dark)",
       "status": "PASS",
-      "detail": "1.8s"
+      "detail": "1.7s"
     },
     {
       "check": "[desktop-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › autorizacao-ilimitada (dark)",
       "status": "PASS",
-      "detail": "2.1s"
+      "detail": "2.0s"
     },
     {
       "check": "[desktop-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › inicio (light)",
       "status": "PASS",
-      "detail": "1.1s"
+      "detail": "1.0s"
     },
     {
       "check": "[desktop-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › caso-bonus (light)",
       "status": "PASS",
-      "detail": "1.8s"
+      "detail": "1.7s"
     },
     {
       "check": "[desktop-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › link-reconhecido (light)",
@@ -199,17 +199,17 @@
     {
       "check": "[desktop-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › comunicado-adulterado (light)",
       "status": "PASS",
-      "detail": "1.5s"
+      "detail": "1.7s"
     },
     {
       "check": "[desktop-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › autorizacao-ilimitada (light)",
       "status": "PASS",
-      "detail": "1.9s"
+      "detail": "1.8s"
     },
     {
       "check": "[desktop-chromium] journeys.spec.ts:98:3 › percursos principais: primeiro viewport e página inteira, dois temas › PDF original e alterado (desktop, dois temas)",
       "status": "PASS",
-      "detail": "2.8s"
+      "detail": "3.0s"
     },
     {
       "check": "[desktop-chromium] journeys.spec.ts:111:3 › percursos principais: primeiro viewport e página inteira, dois temas › Anatomia e Trust Explorer (dois temas)",
@@ -232,54 +232,84 @@
       "detail": ""
     },
     {
+      "check": "[desktop-chromium] responsive.spec.ts:53:5 › responsividade por elemento (13 larguras × 2 temas) › Trust Explorer: todas as abas visíveis e acessíveis por teclado (dark)",
+      "status": "PASS",
+      "detail": "2.2s"
+    },
+    {
+      "check": "[desktop-chromium] responsive.spec.ts:73:5 › responsividade por elemento (13 larguras × 2 temas) › Investor Shield, resultado, Anatomia: nada cortado nem fora da viewport (dark)",
+      "status": "PASS",
+      "detail": "11.8s"
+    },
+    {
+      "check": "[desktop-chromium] responsive.spec.ts:53:5 › responsividade por elemento (13 larguras × 2 temas) › Trust Explorer: todas as abas visíveis e acessíveis por teclado (light)",
+      "status": "PASS",
+      "detail": "2.1s"
+    },
+    {
+      "check": "[desktop-chromium] responsive.spec.ts:73:5 › responsividade por elemento (13 larguras × 2 temas) › Investor Shield, resultado, Anatomia: nada cortado nem fora da viewport (light)",
+      "status": "PASS",
+      "detail": "11.4s"
+    },
+    {
+      "check": "[desktop-chromium] responsive.spec.ts:105:3 › responsividade por elemento (13 larguras × 2 temas) › desktop largo usa a largura disponível (BUG-UI-002) sem linhas de texto excessivas",
+      "status": "PASS",
+      "detail": "802ms"
+    },
+    {
+      "check": "[desktop-chromium] responsive.spec.ts:124:3 › responsividade por elemento (13 larguras × 2 temas) › cabeçalho e ajuda: controles inteiros e sem sobreposição em todas as larguras",
+      "status": "PASS",
+      "detail": "3.2s"
+    },
+    {
       "check": "[desktop-chromium] verify.spec.ts:41:3 › links › URL oficial fictícia → Reconhecido, com versão, validade e orientação",
       "status": "PASS",
-      "detail": "689ms"
+      "detail": "700ms"
     },
     {
       "check": "[desktop-chromium] verify.spec.ts:56:3 › links › endereço parecido → Não reconhecido, sem requisição ao endereço informado",
       "status": "PASS",
-      "detail": "650ms"
+      "detail": "638ms"
     },
     {
       "check": "[desktop-chromium] verify.spec.ts:65:3 › links › subdomínio e parâmetro alterados → Não reconhecido",
       "status": "PASS",
-      "detail": "886ms"
+      "detail": "884ms"
     },
     {
       "check": "[desktop-chromium] verify.spec.ts:74:3 › links › campanha revogada → Cancelado pela empresa, com motivo",
       "status": "PASS",
-      "detail": "683ms"
+      "detail": "625ms"
     },
     {
       "check": "[desktop-chromium] verify.spec.ts:80:3 › links › URL com usuário embutido → Inconclusivo, com explicação",
       "status": "PASS",
-      "detail": "736ms"
+      "detail": "689ms"
     },
     {
       "check": "[desktop-chromium] verify.spec.ts:91:3 › carteira › carteira oficial na rede correta → Reconhecido; outra rede → Não reconhecido",
       "status": "PASS",
-      "detail": "925ms"
+      "detail": "912ms"
     },
     {
       "check": "[desktop-chromium] verify.spec.ts:111:3 › código e mensagem › código sozinho → Reconhecido, mostra o texto oficial e avisa para comparar",
       "status": "PASS",
-      "detail": "734ms"
+      "detail": "683ms"
     },
     {
       "check": "[desktop-chromium] verify.spec.ts:123:3 › código e mensagem › mensagem adulterada com código verdadeiro → Não reconhecido com diferença destacada",
       "status": "PASS",
-      "detail": "846ms"
+      "detail": "712ms"
     },
     {
       "check": "[desktop-chromium] verify.spec.ts:139:3 › código e mensagem › link contido na mensagem pode ser verificado separadamente",
       "status": "PASS",
-      "detail": "792ms"
+      "detail": "697ms"
     },
     {
       "check": "[desktop-chromium] verify.spec.ts:146:3 › código e mensagem › comunicado cancelado → Cancelado pela empresa",
       "status": "PASS",
-      "detail": "938ms"
+      "detail": "659ms"
     },
     {
       "check": "[desktop-chromium] verify.spec.ts:153:3 › documento PDF (local) › PDF oficial → Reconhecido; PDF com um valor alterado → Não reconhecido; nada é enviado",
@@ -289,27 +319,27 @@
     {
       "check": "[desktop-chromium] verify.spec.ts:180:3 › integridade do registro e acessibilidade › registro adulterado em trânsito → Registro inválido",
       "status": "PASS",
-      "detail": "756ms"
+      "detail": "683ms"
     },
     {
       "check": "[desktop-chromium] verify.spec.ts:191:3 › integridade do registro e acessibilidade › registro indisponível → Não foi possível conferir",
       "status": "PASS",
-      "detail": "633ms"
+      "detail": "670ms"
     },
     {
       "check": "[desktop-chromium] verify.spec.ts:198:3 › integridade do registro e acessibilidade › teclado: Enter verifica e consultas repetidas continuam reconhecidas",
       "status": "PASS",
-      "detail": "1.1s"
+      "detail": "1.0s"
     },
     {
       "check": "[desktop-chromium] verify.spec.ts:208:3 › integridade do registro e acessibilidade › seleção manual de tipo prevalece sobre a detecção",
       "status": "PASS",
-      "detail": "771ms"
+      "detail": "732ms"
     },
     {
       "check": "[desktop-chromium] verify.spec.ts:215:3 › integridade do registro e acessibilidade › sem rolagem horizontal na largura da tela",
       "status": "PASS",
-      "detail": "626ms"
+      "detail": "482ms"
     },
     {
       "check": "[mobile-chromium] freshness.spec.ts:22:1 › sem rede: falha explícita, verificação local preservada, nenhuma consulta antes do clique",
@@ -329,27 +359,27 @@
     {
       "check": "[mobile-chromium] guided.spec.ts:17:1 › primeiro acesso: recepção discreta, sem bloquear o verificador; dispensa lembrada; reabertura pela Ajuda",
       "status": "PASS",
-      "detail": "2.4s"
+      "detail": "2.2s"
     },
     {
       "check": "[mobile-chromium] guided.spec.ts:46:1 › caminho 1 (mensagem ou link) e 'ir direto' levam ao campo do verificador; caminho 2 abre o modo transação",
       "status": "PASS",
-      "detail": "1.1s"
+      "detail": "822ms"
     },
     {
       "check": "[mobile-chromium] guided.spec.ts:61:1 › caminho 3: experiência guiada em 3 etapas sobre o resultado REAL do caso do bônus; recomendação continua em primeiro",
       "status": "PASS",
-      "detail": "5.6s"
+      "detail": "5.5s"
     },
     {
       "check": "[mobile-chromium] guided.spec.ts:95:1 › glossário: termos abrem por teclado e toque, fecham com Esc; revogação de registro ≠ revogação de permissão",
       "status": "PASS",
-      "detail": "566ms"
+      "detail": "570ms"
     },
     {
       "check": "[mobile-chromium] guided.spec.ts:111:1 › links diretos e caso do bônus preservados; nenhuma requisição externa",
       "status": "PASS",
-      "detail": "953ms"
+      "detail": "1.0s"
     },
     {
       "check": "[mobile-chromium] homolog.spec.ts:56:3 › Investor Shield › página inicial: aviso de cenário fictício, CSP declarada, nenhuma requisição externa",
@@ -359,12 +389,12 @@
     {
       "check": "[mobile-chromium] homolog.spec.ts:70:3 › Investor Shield › caso do bônus: PERIGO, cinco camadas, modelo rotulado e evidência EVM registrada (não ao vivo)",
       "status": "PASS",
-      "detail": "3.1s"
+      "detail": "2.9s"
     },
     {
       "check": "[mobile-chromium] homolog.spec.ts:92:3 › Investor Shield › link direto #/?caso=bonus abre o caso",
       "status": "PASS",
-      "detail": "660ms"
+      "detail": "617ms"
     },
     {
       "check": "[mobile-chromium] homolog.spec.ts:97:3 › Investor Shield › todos os exemplos fictícios do verificador produzem resultado",
@@ -384,7 +414,7 @@
     {
       "check": "[mobile-chromium] homolog.spec.ts:140:3 › Investor Shield › comparação de mensagens: texto adulterado com código verdadeiro",
       "status": "PASS",
-      "detail": "2.0s"
+      "detail": "1.9s"
     },
     {
       "check": "[mobile-chromium] homolog.spec.ts:150:3 › Investor Shield › PDF: original confere e versão alterada é detectada (hash local)",
@@ -394,7 +424,7 @@
     {
       "check": "[mobile-chromium] homolog.spec.ts:167:3 › Investor Shield › resultado obsoleto: editar a entrada invalida o resultado",
       "status": "PASS",
-      "detail": "748ms"
+      "detail": "692ms"
     },
     {
       "check": "[mobile-chromium] homolog.spec.ts:175:3 › Investor Shield › respostas fora de ordem: só o resultado da última verificação aparece",
@@ -404,7 +434,7 @@
     {
       "check": "[mobile-chromium] homolog.spec.ts:201:3 › Quiet Intelligence: três níveis e seletor das quatro dimensões › nível 1 primeiro; seletor navegável por teclado com foco preservado; nível 3 recolhido",
       "status": "PASS",
-      "detail": "4.7s"
+      "detail": "4.3s"
     },
     {
       "check": "[mobile-chromium] homolog.spec.ts:242:3 › Anatomia de uma fraude › as 11 etapas executadas no sandbox, com A/B/C, comunicado autêntico perigoso e rollback",
@@ -429,22 +459,22 @@
     {
       "check": "[mobile-chromium] homolog.spec.ts:352:3 › responsividade, temas, acessibilidade, CSP e XSS › teclado: pular para o conteúdo, foco visível, verificar com Enter e foco no resultado",
       "status": "PASS",
-      "detail": "668ms"
+      "detail": "680ms"
     },
     {
       "check": "[mobile-chromium] homolog.spec.ts:369:3 › responsividade, temas, acessibilidade, CSP e XSS › contraste do texto principal ≥ 4,5:1 nos dois temas",
       "status": "PASS",
-      "detail": "1.0s"
+      "detail": "963ms"
     },
     {
       "check": "[mobile-chromium] homolog.spec.ts:407:3 › responsividade, temas, acessibilidade, CSP e XSS › movimento reduzido respeitado e significado não depende só de cor (escala de cinza)",
       "status": "PASS",
-      "detail": "4.6s"
+      "detail": "4.4s"
     },
     {
       "check": "[mobile-chromium] homolog.spec.ts:424:3 › responsividade, temas, acessibilidade, CSP e XSS › XSS: cargas na entrada não executam e a CSP bloqueia script em linha",
       "status": "PASS",
-      "detail": "1.4s"
+      "detail": "1.3s"
     },
     {
       "check": "[mobile-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › inicio (dark)",
@@ -454,12 +484,12 @@
     {
       "check": "[mobile-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › caso-bonus (dark)",
       "status": "PASS",
-      "detail": "4.0s"
+      "detail": "3.9s"
     },
     {
       "check": "[mobile-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › link-reconhecido (dark)",
       "status": "PASS",
-      "detail": "2.9s"
+      "detail": "2.8s"
     },
     {
       "check": "[mobile-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › codigo-sem-texto (dark)",
@@ -474,7 +504,7 @@
     {
       "check": "[mobile-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › autorizacao-ilimitada (dark)",
       "status": "PASS",
-      "detail": "4.1s"
+      "detail": "4.0s"
     },
     {
       "check": "[mobile-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › inicio (light)",
@@ -484,27 +514,27 @@
     {
       "check": "[mobile-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › caso-bonus (light)",
       "status": "PASS",
-      "detail": "4.0s"
+      "detail": "3.8s"
     },
     {
       "check": "[mobile-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › link-reconhecido (light)",
       "status": "PASS",
-      "detail": "2.6s"
+      "detail": "2.7s"
     },
     {
       "check": "[mobile-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › codigo-sem-texto (light)",
       "status": "PASS",
-      "detail": "2.9s"
+      "detail": "2.8s"
     },
     {
       "check": "[mobile-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › comunicado-adulterado (light)",
       "status": "PASS",
-      "detail": "3.0s"
+      "detail": "2.8s"
     },
     {
       "check": "[mobile-chromium] journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › autorizacao-ilimitada (light)",
       "status": "PASS",
-      "detail": "4.2s"
+      "detail": "4.0s"
     },
     {
       "check": "[mobile-chromium] journeys.spec.ts:98:3 › percursos principais: primeiro viewport e página inteira, dois temas › PDF original e alterado (desktop, dois temas)",
@@ -514,17 +544,17 @@
     {
       "check": "[mobile-chromium] journeys.spec.ts:111:3 › percursos principais: primeiro viewport e página inteira, dois temas › Anatomia e Trust Explorer (dois temas)",
       "status": "PASS",
-      "detail": "14.1s"
+      "detail": "13.9s"
     },
     {
       "check": "[mobile-chromium] journeys.spec.ts:132:3 › cabeçalho fixo e contraste secundário › cabeçalho fixo permanece no topo durante a rolagem (o meio da captura de página inteira é artefato)",
       "status": "PASS",
-      "detail": "1.1s"
+      "detail": "1.0s"
     },
     {
       "check": "[mobile-chromium] journeys.spec.ts:145:3 › cabeçalho fixo e contraste secundário › contraste ≥ 4,5:1 em textos secundários, rótulos e controles, nos dois temas",
       "status": "PASS",
-      "detail": "1.1s"
+      "detail": "1.0s"
     },
     {
       "check": "[mobile-chromium] perf.spec.ts:62:3 › desempenho › máquina local sem restrição e perfil modesto emulado",
@@ -532,69 +562,99 @@
       "detail": "pulado por desenho (matriz completa só no desktop)"
     },
     {
+      "check": "[mobile-chromium] responsive.spec.ts:53:5 › responsividade por elemento (13 larguras × 2 temas) › Trust Explorer: todas as abas visíveis e acessíveis por teclado (dark)",
+      "status": "SKIPPED",
+      "detail": "pulado por desenho (matriz completa só no desktop)"
+    },
+    {
+      "check": "[mobile-chromium] responsive.spec.ts:73:5 › responsividade por elemento (13 larguras × 2 temas) › Investor Shield, resultado, Anatomia: nada cortado nem fora da viewport (dark)",
+      "status": "SKIPPED",
+      "detail": "pulado por desenho (matriz completa só no desktop)"
+    },
+    {
+      "check": "[mobile-chromium] responsive.spec.ts:53:5 › responsividade por elemento (13 larguras × 2 temas) › Trust Explorer: todas as abas visíveis e acessíveis por teclado (light)",
+      "status": "SKIPPED",
+      "detail": "pulado por desenho (matriz completa só no desktop)"
+    },
+    {
+      "check": "[mobile-chromium] responsive.spec.ts:73:5 › responsividade por elemento (13 larguras × 2 temas) › Investor Shield, resultado, Anatomia: nada cortado nem fora da viewport (light)",
+      "status": "SKIPPED",
+      "detail": "pulado por desenho (matriz completa só no desktop)"
+    },
+    {
+      "check": "[mobile-chromium] responsive.spec.ts:105:3 › responsividade por elemento (13 larguras × 2 temas) › desktop largo usa a largura disponível (BUG-UI-002) sem linhas de texto excessivas",
+      "status": "SKIPPED",
+      "detail": "pulado por desenho (matriz completa só no desktop)"
+    },
+    {
+      "check": "[mobile-chromium] responsive.spec.ts:124:3 › responsividade por elemento (13 larguras × 2 temas) › cabeçalho e ajuda: controles inteiros e sem sobreposição em todas as larguras",
+      "status": "SKIPPED",
+      "detail": "pulado por desenho (matriz completa só no desktop)"
+    },
+    {
       "check": "[mobile-chromium] verify.spec.ts:41:3 › links › URL oficial fictícia → Reconhecido, com versão, validade e orientação",
       "status": "PASS",
-      "detail": "714ms"
+      "detail": "663ms"
     },
     {
       "check": "[mobile-chromium] verify.spec.ts:56:3 › links › endereço parecido → Não reconhecido, sem requisição ao endereço informado",
       "status": "PASS",
-      "detail": "658ms"
+      "detail": "635ms"
     },
     {
       "check": "[mobile-chromium] verify.spec.ts:65:3 › links › subdomínio e parâmetro alterados → Não reconhecido",
       "status": "PASS",
-      "detail": "842ms"
+      "detail": "831ms"
     },
     {
       "check": "[mobile-chromium] verify.spec.ts:74:3 › links › campanha revogada → Cancelado pela empresa, com motivo",
       "status": "PASS",
-      "detail": "667ms"
+      "detail": "652ms"
     },
     {
       "check": "[mobile-chromium] verify.spec.ts:80:3 › links › URL com usuário embutido → Inconclusivo, com explicação",
       "status": "PASS",
-      "detail": "650ms"
+      "detail": "637ms"
     },
     {
       "check": "[mobile-chromium] verify.spec.ts:91:3 › carteira › carteira oficial na rede correta → Reconhecido; outra rede → Não reconhecido",
       "status": "PASS",
-      "detail": "904ms"
+      "detail": "919ms"
     },
     {
       "check": "[mobile-chromium] verify.spec.ts:111:3 › código e mensagem › código sozinho → Reconhecido, mostra o texto oficial e avisa para comparar",
       "status": "PASS",
-      "detail": "684ms"
+      "detail": "657ms"
     },
     {
       "check": "[mobile-chromium] verify.spec.ts:123:3 › código e mensagem › mensagem adulterada com código verdadeiro → Não reconhecido com diferença destacada",
       "status": "PASS",
-      "detail": "710ms"
+      "detail": "675ms"
     },
     {
       "check": "[mobile-chromium] verify.spec.ts:139:3 › código e mensagem › link contido na mensagem pode ser verificado separadamente",
       "status": "PASS",
-      "detail": "682ms"
+      "detail": "677ms"
     },
     {
       "check": "[mobile-chromium] verify.spec.ts:146:3 › código e mensagem › comunicado cancelado → Cancelado pela empresa",
       "status": "PASS",
-      "detail": "653ms"
+      "detail": "649ms"
     },
     {
       "check": "[mobile-chromium] verify.spec.ts:153:3 › documento PDF (local) › PDF oficial → Reconhecido; PDF com um valor alterado → Não reconhecido; nada é enviado",
       "status": "PASS",
-      "detail": "929ms"
+      "detail": "835ms"
     },
     {
       "check": "[mobile-chromium] verify.spec.ts:180:3 › integridade do registro e acessibilidade › registro adulterado em trânsito → Registro inválido",
       "status": "PASS",
-      "detail": "697ms"
+      "detail": "701ms"
     },
     {
       "check": "[mobile-chromium] verify.spec.ts:191:3 › integridade do registro e acessibilidade › registro indisponível → Não foi possível conferir",
       "status": "PASS",
-      "detail": "590ms"
+      "detail": "584ms"
     },
     {
       "check": "[mobile-chromium] verify.spec.ts:198:3 › integridade do registro e acessibilidade › teclado: Enter verifica e consultas repetidas continuam reconhecidas",
@@ -604,17 +664,17 @@
     {
       "check": "[mobile-chromium] verify.spec.ts:208:3 › integridade do registro e acessibilidade › seleção manual de tipo prevalece sobre a detecção",
       "status": "PASS",
-      "detail": "798ms"
+      "detail": "669ms"
     },
     {
       "check": "[mobile-chromium] verify.spec.ts:215:3 › integridade do registro e acessibilidade › sem rolagem horizontal na largura da tela",
       "status": "PASS",
-      "detail": "540ms"
+      "detail": "554ms"
     },
     {
       "check": "totais do Playwright",
       "status": "PASS",
-      "detail": "109 aprovados, 0 reprovados, 11 pulados"
+      "detail": "114 aprovados, 0 reprovados, 18 pulados"
     },
     {
       "check": "capturas reais gravadas",
@@ -624,7 +684,7 @@
     {
       "check": "tempos medidos pela suíte (ms, máquina do participante, servidor local)",
       "status": "PASS",
-      "detail": "desktop-chromium: inicio_visivel_ms_desktop-chromium = 321; desktop-chromium: caso_bonus_ms_desktop-chromium = 440; desktop-chromium: exemplo_1_ms = 250; desktop-chromium: exemplo_2_ms = 244; desktop-chromium: exemplo_3_ms = 218; desktop-chromium: exemplo_4_ms = 228; desktop-chromium: exemplo_5_ms = 232; desktop-chromium: exemplo_6_ms = 259; desktop-chromium: exemplo_7_ms = 231; desktop-chromium: exemplo_8_ms = 220; desktop-chromium: exemplo_9_ms = 223; desktop-chromium: exemplo_10_ms = 214; desktop-chromium: exemplo_11_ms = 235; desktop-chromium: contraste_min_light = 5.26; desktop-chromium: contraste_min_dark = 6.96; mobile-chromium: inicio_visivel_ms_mobile-chromium = 309; mobile-chromium: caso_bonus_ms_mobile-chromium = 444; mobile-chromium: contraste_min_light = 5.26; mobile-chromium: contraste_min_dark = 6.96"
+      "detail": "desktop-chromium: inicio_visivel_ms_desktop-chromium = 330; desktop-chromium: caso_bonus_ms_desktop-chromium = 435; desktop-chromium: exemplo_1_ms = 244; desktop-chromium: exemplo_2_ms = 220; desktop-chromium: exemplo_3_ms = 203; desktop-chromium: exemplo_4_ms = 236; desktop-chromium: exemplo_5_ms = 149; desktop-chromium: exemplo_6_ms = 241; desktop-chromium: exemplo_7_ms = 225; desktop-chromium: exemplo_8_ms = 207; desktop-chromium: exemplo_9_ms = 216; desktop-chromium: exemplo_10_ms = 226; desktop-chromium: exemplo_11_ms = 157; desktop-chromium: contraste_min_light = 5.26; desktop-chromium: contraste_min_dark = 6.96; mobile-chromium: inicio_visivel_ms_mobile-chromium = 305; mobile-chromium: caso_bonus_ms_mobile-chromium = 430; mobile-chromium: contraste_min_light = 5.26; mobile-chromium: contraste_min_dark = 6.96"
     }
   ],
   "limitations": [

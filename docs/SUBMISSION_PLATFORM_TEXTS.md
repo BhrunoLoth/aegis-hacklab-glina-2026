@@ -82,7 +82,7 @@ Todos veem o mesmo resultado. Os detalhes técnicos continuam disponíveis sob d
 - Sinais heurísticos não são prova de fraude.
 - A EVM registrada vale só para o token de referência.
 - A Sepolia é rede de teste, com um único provedor RPC.
-- Houve só uma rodada qualitativa com cinco pessoas; compreensão e tempo de decisão não foram medidos formalmente.
+- Houve só uma rodada qualitativa com seis pessoas; compreensão e tempo de decisão não foram medidos formalmente.
 
 **Componentes e licenças:**
 - Componentes de terceiros distribuídos: permissivos (MIT, ISC, BSD, Apache-2.0). Ver SBOM e `docs/licencas-categorias.md`.

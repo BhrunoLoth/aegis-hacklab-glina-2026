@@ -81,6 +81,6 @@ node tools/e2e/run.ts test   # testes de navegador (Chromium local do Playwright
 - Sinais heurísticos não são prova de fraude.
 - A EVM registrada vale só para o token de referência.
 - A consulta à Sepolia usa um único provedor.
-- Houve só uma rodada qualitativa com cinco pessoas; compreensão e tempo de decisão não foram medidos formalmente.
+- Houve só uma rodada qualitativa com seis pessoas; compreensão e tempo de decisão não foram medidos formalmente.
 
 Testes de segurança são feitos apenas no laboratório local próprio. Nenhuma chave real, frase de recuperação ou ativo real é usado.

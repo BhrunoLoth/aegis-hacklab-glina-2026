@@ -51,10 +51,10 @@ test("matriz D01–D14 da demo sincronizada com a matriz documentada (D02 conclu
   await expect(page.locator("tr", { has: page.locator("th", { hasText: "D14" }) })).toContainText("PARCIAL");
 });
 
-test("Trust Explorer, Limitações: rodada qualitativa com cinco pessoas, com link para o relatório", async ({ page }) => {
+test("Trust Explorer, Limitações: rodada qualitativa com seis pessoas, com link para o relatório", async ({ page }) => {
   await page.goto("/#/evidencias/limitacoes");
   const main = page.locator("main");
-  await expect(main).toContainText("Rodada qualitativa com cinco pessoas; compreensão e tempo de decisão não medidos formalmente");
+  await expect(main).toContainText("Rodada qualitativa com seis pessoas; compreensão e tempo de decisão não medidos formalmente");
   await expect(main).not.toContainText("Sem teste com usuários");
   await expect(page.getByRole("link", { name: /relatório da rodada qualitativa/ })).toHaveAttribute("href", /AEGIS_HUMAN_VALIDATION_REPORT\.md$/);
 });

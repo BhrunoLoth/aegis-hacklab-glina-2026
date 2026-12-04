@@ -23,7 +23,7 @@ const LIMITS = [
   "Revocação de sinais de urgência e autoridade ainda baixa na avaliação da v1.0; sinais heurísticos não são prova de fraude.",
   "Execução EVM registrada vale para o token de referência próprio, em rede simulada local; não comprova o comportamento de contratos arbitrários.",
   "Sepolia é rede de teste pública: ativos e contas fictícios. A consulta de atualidade usa um único provedor apto; um segundo provedor independente está pendente.",
-  "Rodada qualitativa com cinco pessoas; compreensão e tempo de decisão não medidos formalmente.",
+  "Rodada qualitativa com seis pessoas; compreensão e tempo de decisão não medidos formalmente.",
   "Demo publicada, vídeo e pitch (D14): pendentes de execução e autorização de publicação.",
 ];
 
@@ -364,7 +364,7 @@ function Limits() {
       <p className="meta">
         Validação com pessoas:{" "}
         <a href="https://github.com/BhrunoLoth/aegis-hacklab-glina-2026/blob/main/docs/AEGIS_HUMAN_VALIDATION_REPORT.md" target="_blank" rel="noopener noreferrer">
-          relatório da rodada qualitativa com cinco pessoas
+          relatório da rodada qualitativa com seis pessoas
         </a>{" "}
         (amostra pequena e de conveniência; gravações não publicadas por conterem dados pessoais).
       </p>

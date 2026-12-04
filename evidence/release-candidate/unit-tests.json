@@ -3,8 +3,8 @@
   "id": "rc-unit-tests",
   "stage": "RELEASE-READINESS",
   "scenario": "Suítes node:test com rules-v1.3 e os módulos da EP-04 (modelo semântico, ancoragem com transportes simulados, executor v13 com fixtures); log TAP completo em evidence/release-candidate/logs/suite.tap",
-  "commit": "ab2c7b0ef71acf4ba0b6fe7ec101d59503370a66",
-  "timestamp": "2026-12-04T22:09:51.079Z",
+  "commit": "99c8843bfa906df389b8f25c3584df98bab58cc3",
+  "timestamp": "2026-12-04T22:15:37.819Z",
   "tools": {
     "node": "24.16.0"
   },

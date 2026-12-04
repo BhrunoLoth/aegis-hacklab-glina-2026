@@ -1,0 +1,37 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep04-eval-v13-readiness",
+  "stage": "EVAL-V13-READINESS",
+  "scenario": "Executor run-eval-v13.ts (ep03-eval-protocol/1.1) congelado e exercitado só com fixtures artificiais; schema do benchmark pendente",
+  "commit": "32d4e9ddf6261e6435a2c2f734bb1d6f8d7f7c59",
+  "timestamp": "2026-12-04T00:28:08.229Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "rules-v1.3 íntegra (14 hashes + RULES_VERSION)",
+      "status": "PASS",
+      "detail": "14 entradas; divergentes: 0"
+    },
+    {
+      "check": "executor congelado (docs/EVAL_V13_EXECUTOR_FREEZE.md)",
+      "status": "PASS",
+      "detail": "5 arquivos; divergentes: nenhum"
+    },
+    {
+      "check": "pipeline com fixtures artificiais",
+      "status": "PASS",
+      "detail": "21 fixtures processadas; números NÃO são métricas"
+    },
+    {
+      "check": "modo final bloqueado até schema aprovado",
+      "status": "PASS",
+      "detail": "SCHEMAS contém apenas fixture-artificial/1 (não aprovado); teste eval-v13 confere a recusa"
+    }
+  ],
+  "limitations": [
+    "FIXTURE ARTIFICIAL — não é avaliação; nenhuma métrica deve ser citada como resultado",
+    "O novo conjunto de avaliação não foi acessado; o conjunto reservado original não foi reutilizado."
+  ]
+}

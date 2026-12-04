@@ -1,0 +1,44 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep04-anchoring-sim",
+  "stage": "EP-04B",
+  "scenario": "Ancoragem EOA + viem do registro de demonstração numa cadeia SIMULADA (SIMULADO — cadeia em memória; nenhuma transação real)",
+  "commit": "32d4e9ddf6261e6435a2c2f734bb1d6f8d7f7c59",
+  "timestamp": "2026-12-04T00:28:07.899Z",
+  "tools": {
+    "node": "24.16.0",
+    "runner": "tools/anchor/publish-anchor.ts --simulate"
+  },
+  "results": [
+    {
+      "check": "compromisso AEGIS-ANCHOR/1 do registro de demonstração",
+      "status": "PASS",
+      "detail": "versão 5, hash 0xf583a27084bcbeb9…, delegação 0xbe6dbf70a1d1369e…"
+    },
+    {
+      "check": "logo após a inclusão: aguardando finalidade",
+      "status": "PASS",
+      "detail": "AGUARDANDO_CONFIRMACOES / NAO_CONFIRMADA"
+    },
+    {
+      "check": "após 2 blocos (finalizado): ancoragem confirmada e atualidade no escopo",
+      "status": "PASS",
+      "detail": "CONFIRMADA / CONFIRMADA_NO_ESCOPO; bloco de corte 1; nonces conferidos 1"
+    },
+    {
+      "check": "RPC indisponível: atualidade não confirmada",
+      "status": "PASS",
+      "detail": "NAO_VERIFICADA / NAO_CONFIRMADA"
+    }
+  ],
+  "limitations": [
+    "SIMULADO — cadeia em memória; nenhuma transação real",
+    "Carteira de ancoragem efêmera (descartada); raiz de confiança de demonstração (chave fictícia local).",
+    "Rede local 31337: não é Sepolia nem qualquer rede pública. Nenhuma transação foi transmitida.",
+    "Inclusão, recibo e contagem de nonce dependem dos provedores RPC consultados; vários provedores independentes reduzem, mas não eliminam, essa dependência.",
+    "A descoberta por nonce pressupõe carteira de ancoragem dedicada; qualquer outra transação dela torna a atualidade não confirmada.",
+    "Comprometer a carteira de ancoragem permite negar serviço (marcar a versão como superada), mas não reapresentar um registro antigo como atual: o hash precisa bater com o manifesto assinado pela raiz de confiança.",
+    "A atualidade vale para o escopo informado (rede, carteira, bloco de corte), não para o futuro.",
+    "Nesta etapa, todos os transportes são simulados; nenhuma transação real foi enviada ou consultada."
+  ]
+}

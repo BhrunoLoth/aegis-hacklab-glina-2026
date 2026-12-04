@@ -1,0 +1,77 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "sepolia-preflight",
+  "stage": "SEPOLIA-READINESS",
+  "scenario": "Pré-voo somente leitura na Sepolia via ethereum-sepolia-rpc.publicnode.com: abastecimento, saldo, nonce, taxas e gás; nenhuma transação enviada",
+  "commit": "05d84ab8ba9f3af562cafff01afeca0c859c43df",
+  "timestamp": "2026-12-04T09:34:15.685Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "rede",
+      "status": "PASS",
+      "detail": "chainId 11155111"
+    },
+    {
+      "check": "recibo do abastecimento",
+      "status": "PASS",
+      "detail": "status success; bloco 12268510; 205 confirmações; finalizado"
+    },
+    {
+      "check": "destinatário",
+      "status": "PASS",
+      "detail": "para 0xe35e8994f7a93b726bb34c579e5794a434621db8; de 0x159ca92b12f67e5676d82c238f4906692618a555"
+    },
+    {
+      "check": "valor recebido",
+      "status": "PASS",
+      "detail": "0.05 ETH de teste"
+    },
+    {
+      "check": "saldo disponível",
+      "status": "PASS",
+      "detail": "0.05 ETH de teste"
+    },
+    {
+      "check": "nonce da carteira (nenhum envio anterior)",
+      "status": "PASS",
+      "detail": "nonce 0"
+    },
+    {
+      "check": "integridade do bytecode a implantar",
+      "status": "PASS",
+      "detail": "registro 0x135892033339d2ccbfc92cdf22893b1fc90c197a05fe71a5c4a3230fb9c695c0; token 0x98cf9490573637d2a5ab92fc2a6a62a120af020bc69408360313195a05ff8cd1"
+    },
+    {
+      "check": "gás estimado na rede: implantação do registro",
+      "status": "PASS",
+      "detail": "6081052 (local 908476)"
+    },
+    {
+      "check": "gás estimado na rede: implantação do token",
+      "status": "PASS",
+      "detail": "2568888 (local 392172)"
+    },
+    {
+      "check": "gás total das 6 operações",
+      "status": "PASS",
+      "detail": "8895530 (implantações estimadas na rede; publish, approve, approve(0) e transfer medidos localmente: 245590)"
+    },
+    {
+      "check": "taxas atuais",
+      "status": "PASS",
+      "detail": "maxFeePerGas 0.000429354 gwei; priority 0.000000002 gwei"
+    },
+    {
+      "check": "custo máximo (pior caso, taxas atuais) dentro do teto de 0,01 ETH e do saldo",
+      "status": "PASS",
+      "detail": "0.00000381933138762 ETH de teste; saldo 0.05; folga para retentativas com taxas 100× maiores: sim"
+    }
+  ],
+  "limitations": [
+    "Instantâneo: taxas variam; o script de execução reestima antes de cada envio.",
+    "Gás de publish/approve/transfer medido em EVM local, pois depende dos endereços implantados."
+  ]
+}

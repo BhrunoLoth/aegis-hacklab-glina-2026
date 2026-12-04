@@ -1,0 +1,7 @@
+{
+  "environment": "local-preview",
+  "issuerId": "aurora-ficticia",
+  "registryAuthority": "0xb9D88210F17A89697C53fA9dDd2e3d0eD45950e3",
+  "writeApprover": "0x73F0539F3c07855e96c181FC687FeaAb8Ed78bF9",
+  "minRegistryVersion": 1
+}

@@ -1,0 +1,47 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "nextgen-checks",
+  "stage": "NEXT-GEN",
+  "scenario": "Next Generation: suíte completa, invalidação de resultado obsoleto, código sem texto, caso do bônus, controle A/B e rótulos de origem na Anatomia (SSR), sandbox, build e integridade das regras v1.0–v1.2",
+  "commit": "d7bdb030bb06ebd716f2beaef1b14313b4c1b86d",
+  "timestamp": "2026-12-03T22:22:00.201Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "suíte completa: testes executados",
+      "status": "PASS",
+      "detail": "302"
+    },
+    {
+      "check": "suíte completa: falhas",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "interface (SSR, sem navegador): testes aprovados",
+      "status": "PASS",
+      "detail": "16/16"
+    },
+    {
+      "check": "integridade rules-v1.0, v1.1 (Git) e v1.2 (árvore)",
+      "status": "PASS",
+      "detail": "3/3"
+    },
+    {
+      "check": "sandbox criptográfico (isolamento, 1 byte, aprovação, revogação, rollback)",
+      "status": "PASS",
+      "detail": "8/8"
+    },
+    {
+      "check": "build web",
+      "status": "PASS",
+      "detail": "build web ok: 583 módulos de entrada, saída em apps/web/dist"
+    }
+  ],
+  "limitations": [
+    "Sem teste em navegador (Chromium suspenso): responsividade, contraste real e leitor de tela não foram validados.",
+    "Renderização estática (SSR) não equivale a teste em navegador."
+  ]
+}

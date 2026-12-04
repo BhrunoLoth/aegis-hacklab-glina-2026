@@ -1,0 +1,66 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "sepolia-plan",
+  "stage": "SEPOLIA-READINESS",
+  "scenario": "Plano de publicação na Sepolia (chainId 11155111): gás medido na EVM LOCAL com o mesmo bytecode; nada foi enviado à rede",
+  "commit": "708a59bf418d92da2fc483b0725980b0ecda2b81",
+  "timestamp": "2026-12-04T09:15:05.748Z",
+  "tools": {
+    "node": "24.16.0",
+    "hardhat": "3.24.0",
+    "edr": "0.26.0",
+    "viem": "2.58.8",
+    "solc": "0.8.30+commit.73712a01"
+  },
+  "results": [
+    {
+      "check": "deploy-registry: Implantar AegisTrustRegistry (instituição = raiz de confiança de demonstração; publicador = carteira dedicada)",
+      "status": "PASS",
+      "detail": "gás medido 908476"
+    },
+    {
+      "check": "publish-v5: Ancorar o registro de demonstração v5 (assinatura institucional já existente no anchor.json)",
+      "status": "PASS",
+      "detail": "gás medido 124067"
+    },
+    {
+      "check": "deploy-token: Implantar AegisReferenceToken fictício (5.000 aBRL-REF para a carteira dedicada)",
+      "status": "PASS",
+      "detail": "gás medido 392172"
+    },
+    {
+      "check": "approve-unlimited: approve ilimitado para spender fictício (autoriza, não movimenta)",
+      "status": "PASS",
+      "detail": "gás medido 46266"
+    },
+    {
+      "check": "approve-zero: approve(0): revogação da permissão",
+      "status": "PASS",
+      "detail": "gás medido 23982"
+    },
+    {
+      "check": "transfer: transfer de 1.500 aBRL-REF para destinatário fictício",
+      "status": "PASS",
+      "detail": "gás medido 51275"
+    },
+    {
+      "check": "gás total previsto",
+      "status": "PASS",
+      "detail": "1546238 unidades; custo em ETH de teste: 0.001546238 (1 gwei), 0.00773119 (5 gwei), 0.03092476 (20 gwei)"
+    },
+    {
+      "check": "carteira dedicada de teste",
+      "status": "PASS",
+      "detail": "endereço 0xE35e8994f7A93b726Bb34c579e5794a434621DB8"
+    },
+    {
+      "check": "código do registro e do token",
+      "status": "PASS",
+      "detail": "registro: criação keccak 0x135892033339d2cc…, fonte sha256 20e2486777a4a3ba…; token: criação keccak 0x98cf9490573637d2…"
+    }
+  ],
+  "limitations": [
+    "Gás medido localmente (EDR, alvo cancun); na Sepolia o consumo deve ser igual para o mesmo bytecode e estado, mas o preço do gás varia: os custos são cenários, não cotação.",
+    "Execução externa pendente de aprovação operacional do participante (rede, contrato, carteira, RPC, termos e operações)."
+  ]
+}

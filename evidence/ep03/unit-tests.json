@@ -1,0 +1,35 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep03-unit-tests",
+  "stage": "EP-03",
+  "scenario": "Suítes node:test: núcleo (inclui Transaction Guard e Human Shield), laboratório corrigido, dataset de desenvolvimento, fluxos da demo, exercício de incidente e guardas do repositório",
+  "commit": "d07fbbfe262fc7c919c07a8306da539cdf259a7b",
+  "timestamp": "2026-12-03T11:48:17.181Z",
+  "tools": {
+    "node": "24.16.0",
+    "typescript": "6.0.3",
+    "viem": "2.58.8",
+    "zod": "4.6.7"
+  },
+  "results": [
+    {
+      "check": "testes executados",
+      "status": "PASS",
+      "detail": "231"
+    },
+    {
+      "check": "testes aprovados",
+      "status": "PASS",
+      "detail": "231"
+    },
+    {
+      "check": "falhas",
+      "status": "PASS",
+      "detail": "0"
+    }
+  ],
+  "limitations": [
+    "Casos sintéticos e fictícios; não medem taxa de acerto em comunicações reais.",
+    "Sem testes em navegador (Chromium suspenso, R04)."
+  ]
+}

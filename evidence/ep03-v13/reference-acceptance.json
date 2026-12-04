@@ -1,0 +1,98 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "v13-reference-acceptance",
+  "stage": "EVAL-V13-REFERENCE-ACCEPTANCE",
+  "scenario": "Aceite técnico do ambiente de referência v13 (ZIP bfc9f549e7d8…, fixture eabc12d7049a…); bytes em custódia privada fora do repositório; heurísticas NÃO executadas sobre os comunicados",
+  "commit": "e57583977e84a66a2124136b5af48bbb18f07c99",
+  "timestamp": "2026-12-04T14:23:02.802Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "identidade do ZIP auditado",
+      "status": "PASS",
+      "detail": "bfc9f549e7d891cfd20381e2ca2b2057a43cd253544171f136b74a33f5b893f0"
+    },
+    {
+      "check": "identidade do fixture",
+      "status": "PASS",
+      "detail": "eabc12d7049a7ef1d3c9e3d4304a58bc0baf3b602cb85f12062431d8d471b1a8"
+    },
+    {
+      "check": "identidade da declaração de capacidade",
+      "status": "PASS",
+      "detail": "bc9b26a9fc02b967987d7435f34337d011c57569b0950771d274b4b9390b4770"
+    },
+    {
+      "check": "verificador de aceite versionado (adaptador congelado, schema estrito, capacidade e relações de revogação)",
+      "status": "PASS",
+      "detail": "ACEITO"
+    },
+    {
+      "check": "entradas do manifesto = 69",
+      "status": "PASS",
+      "detail": "69"
+    },
+    {
+      "check": "comunicados = 38",
+      "status": "PASS",
+      "detail": "38"
+    },
+    {
+      "check": "limite de 256 entradas",
+      "status": "PASS",
+      "detail": "69/256"
+    },
+    {
+      "check": "limite de 65536 bytes do manifesto mapeado",
+      "status": "PASS",
+      "detail": "39606/65536"
+    },
+    {
+      "check": "relógio científico fixo dentro da validade do registro",
+      "status": "PASS",
+      "detail": "2031-04-08T12:00:00Z ∈ [2031-03-01T00:00:00Z, 2031-05-01T00:00:00Z)"
+    },
+    {
+      "check": "assinatura interna EIP-712 determinística (duas assinaturas idênticas)",
+      "status": "PASS",
+      "detail": "543c0882f0e78adef26ff356fdbf998d0398a3964c430749c23bd8e2a9f50363"
+    },
+    {
+      "check": "ida e volta criptográfica (assinado → verificado pelo Trust Core no relógio científico)",
+      "status": "PASS",
+      "detail": "RECOGNIZED"
+    },
+    {
+      "check": "controle negativo: manifesto alterado não é reconhecido",
+      "status": "PASS",
+      "detail": "INVALID"
+    },
+    {
+      "check": "manifesto mapeado (privado)",
+      "status": "PASS",
+      "detail": "39606 bytes · sha256 51ec72c51e21ff3e3a0c8e61ff7666cdc51c92975a1bc141c18b282166b84a82 · keccak256 0x761c66116ead47194f207af1f3ec197773eb26c084ad592059849b63c6d33dad · 69 entradas · versão 1"
+    },
+    {
+      "check": "artefatos",
+      "status": "PASS",
+      "detail": "zip bfc9f549e7d891cfd20381e2ca2b2057a43cd253544171f136b74a33f5b893f0 · fixture eabc12d7049a7ef1d3c9e3d4304a58bc0baf3b602cb85f12062431d8d471b1a8 (21801 bytes) · declaração bc9b26a9fc02b967987d7435f34337d011c57569b0950771d274b4b9390b4770"
+    },
+    {
+      "check": "contagens",
+      "status": "PASS",
+      "detail": "activeUrls=12 · revokedUrls=3 · activeWalletsSepolia=8 · revokedWallets=2 · otherChainWallets=1 · tokens=3 · spenders=2 · activeValidNotices=33 · revokedNotices=3 · expiredNotices=2 · distinctNoticeTexts=38 · declarado:legit_notices=12 · declarado:authentic_risk_notices=8 · declarado:educational_notices=8 · declarado:revocation_relations=5 · declarado:revocation_relation_notices=5"
+    },
+    {
+      "check": "veredito do recibo: ACEITO",
+      "status": "PASS",
+      "detail": "relógio 2031-04-08T12:00:00Z; assinatura EIP-712 (aegis.anchor/v1), determinística=true"
+    }
+  ],
+  "limitations": [
+    "Aceite técnico: não equivale a revisão humana independente da referência nem dos rótulos.",
+    "As heurísticas não foram executadas sobre os comunicados (nenhuma medição de desempenho nem seleção de conteúdo).",
+    "A assinatura da execução oficial usará o rótulo da campanha; o hash do manifesto mapeado não depende do rótulo."
+  ]
+}

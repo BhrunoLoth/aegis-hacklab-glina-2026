@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+apps/web/public/registry/*.json -text
+datasets/ep03-v1.0/** -text
+docs/v13/** -text
+docs/v13-handoff/** -text

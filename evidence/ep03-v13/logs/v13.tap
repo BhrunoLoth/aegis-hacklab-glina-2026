@@ -1,0 +1,460 @@
+TAP version 13
+# Subtest: v13: controle positivo e hash do schema recebido
+    # Subtest: o conjunto artificial de 120 linhas passa em todas as camadas (inclui ledgers)
+    ok 1 - o conjunto artificial de 120 linhas passa em todas as camadas (inclui ledgers)
+      ---
+      duration_ms: 35.1463
+      type: 'test'
+      ...
+    # Subtest: o schema integrado é exatamente o recebido no pacote (sha256 conferido no manifesto modelo)
+    ok 2 - o schema integrado é exatamente o recebido no pacote (sha256 conferido no manifesto modelo)
+      ---
+      duration_ms: 3.3768
+      type: 'test'
+      ...
+    1..2
+ok 1 - v13: controle positivo e hash do schema recebido
+  ---
+  duration_ms: 40.9686
+  type: 'suite'
+  ...
+# Subtest: v13: transporte e JSON estrito
+    # Subtest: BOM, CRLF, LF final ausente, linha vazia interna e UTF-8 inválido são recusados
+    ok 1 - BOM, CRLF, LF final ausente, linha vazia interna e UTF-8 inválido são recusados
+      ---
+      duration_ms: 9.0082
+      type: 'test'
+      ...
+    # Subtest: chave JSON duplicada e NaN são recusados pelo parser estrito (sem correção automática)
+    ok 2 - chave JSON duplicada e NaN são recusados pelo parser estrito (sem correção automática)
+      ---
+      duration_ms: 1.2341
+      type: 'test'
+      ...
+    1..2
+ok 2 - v13: transporte e JSON estrito
+  ---
+  duration_ms: 10.6546
+  type: 'suite'
+  ...
+# Subtest: v13: estrutura (espelho do schema)
+    # Subtest: aceita os cinco tipos e as quatro formas de função (inclui nula)
+    ok 1 - aceita os cinco tipos e as quatro formas de função (inclui nula)
+      ---
+      duration_ms: 1.3508
+      type: 'test'
+      ...
+    # Subtest: recusa campo extra, enum fora da lista, chave obrigatória ausente, params incompletos ou inesperados, tx fora de transação e saída preferida fora das aceitáveis
+    ok 2 - recusa campo extra, enum fora da lista, chave obrigatória ausente, params incompletos ou inesperados, tx fora de transação e saída preferida fora das aceitáveis
+      ---
+      duration_ms: 1.7065
+      type: 'test'
+      ...
+    1..2
+ok 3 - v13: estrutura (espelho do schema)
+  ---
+  duration_ms: 3.4862
+  type: 'suite'
+  ...
+# Subtest: v13: ressalvas da auditoria independente (passam no schema, falham na semântica)
+    # Subtest: comunicado autêntico com message_text só de espaço
+    ok 1 - comunicado autêntico com message_text só de espaço
+      ---
+      duration_ms: 0.8915
+      type: 'test'
+      ...
+    # Subtest: amount ABI acima de 2^256−1
+    ok 2 - amount ABI acima de 2^256−1
+      ---
+      duration_ms: 0.7289
+      type: 'test'
+      ...
+    # Subtest: value do envelope: acima de 2^256−1, mais de 78 dígitos ou não canônico
+    ok 3 - value do envelope: acima de 2^256−1, mais de 78 dígitos ou não canônico
+      ---
+      duration_ms: 0.9638
+      type: 'test'
+      ...
+    1..3
+ok 4 - v13: ressalvas da auditoria independente (passam no schema, falham na semântica)
+  ---
+  duration_ms: 3.3553
+  type: 'suite'
+  ...
+# Subtest: v13: coerência do gabarito e regras semânticas
+    # Subtest: gabarito ABI comparado com decodificação independente dos dados
+    ok 1 - gabarito ABI comparado com decodificação independente dos dados
+      ---
+      duration_ms: 1.0258
+      type: 'test'
+      ...
+    # Subtest: cenário × verdade documental, ambíguo com as quatro saídas, autoria e família que codifica classe
+    ok 2 - cenário × verdade documental, ambíguo com as quatro saídas, autoria e família que codifica classe
+      ---
+      duration_ms: 0.6108
+      type: 'test'
+      ...
+    1..2
+ok 5 - v13: coerência do gabarito e regras semânticas
+  ---
+  duration_ms: 1.8794
+  type: 'suite'
+  ...
+# Subtest: v13: conjunto e cotas
+    # Subtest: IDs extremos válidos; duplicata de ID, entrada repetida com ordem de propriedades distinta e linha a menos são recusadas
+    ok 1 - IDs extremos válidos; duplicata de ID, entrada repetida com ordem de propriedades distinta e linha a menos são recusadas
+      ---
+      duration_ms: 58.7627
+      type: 'test'
+      ...
+    # Subtest: classe ou cota inválida rejeita o conjunto inteiro
+    ok 2 - classe ou cota inválida rejeita o conjunto inteiro
+      ---
+      duration_ms: 26.0495
+      type: 'test'
+      ...
+    # Subtest: referências de auditoria precisam resolver nos ledgers privados
+    ok 3 - referências de auditoria precisam resolver nos ledgers privados
+      ---
+      duration_ms: 33.4515
+      type: 'test'
+      ...
+    1..3
+ok 6 - v13: conjunto e cotas
+  ---
+  duration_ms: 118.6517
+  type: 'suite'
+  ...
+# Subtest: v13: manifesto e autorização destacada
+    # Subtest: o modelo MODELO_NAO_SELADO do pacote bloqueia o modo final
+    ok 1 - o modelo MODELO_NAO_SELADO do pacote bloqueia o modo final
+      ---
+      duration_ms: 1.9461
+      type: 'test'
+      ...
+    # Subtest: manifesto artificial completo passa; hash do conjunto ou da autorização divergente recusa
+    ok 2 - manifesto artificial completo passa; hash do conjunto ou da autorização divergente recusa
+      ---
+      duration_ms: 0.9827
+      type: 'test'
+      ...
+    1..2
+ok 7 - v13: manifesto e autorização destacada
+  ---
+  duration_ms: 3.1517
+  type: 'suite'
+  ...
+# Subtest: congelamento v2 preservado: o manifesto v2 confere com o conteúdo da tag eval-v13-executor-frozen-v2 (29 arquivos)
+ok 8 - congelamento v2 preservado: o manifesto v2 confere com o conteúdo da tag eval-v13-executor-frozen-v2 (29 arquivos)
+  ---
+  duration_ms: 1501.1287
+  type: 'test'
+  ...
+# Subtest: congelamento v3 (candidato, registro de referência aprovado) confere com a árvore
+ok 9 - congelamento v3 (candidato, registro de referência aprovado) confere com a árvore
+  ---
+  duration_ms: 13.4588
+  type: 'test'
+  ...
+# Subtest: congelamento anterior (eval-v13-executor-frozen) continua íntegro; rules-v1.3 e executor original intactos
+ok 10 - congelamento anterior (eval-v13-executor-frozen) continua íntegro; rules-v1.3 e executor original intactos
+  ---
+  duration_ms: 59.1541
+  type: 'test'
+  ...
+# Subtest: manifesto v2 detecta adulteração de um arquivo congelado
+ok 11 - manifesto v2 detecta adulteração de um arquivo congelado
+  ---
+  duration_ms: 1402.3061
+  type: 'test'
+  ...
+# Subtest: v13: controle positivo e hash do schema recebido
+    # Subtest: o conjunto artificial de 120 linhas passa em todas as camadas (inclui ledgers)
+    ok 1 - o conjunto artificial de 120 linhas passa em todas as camadas (inclui ledgers)
+      ---
+      duration_ms: 31.359
+      type: 'test'
+      ...
+    # Subtest: o schema integrado é exatamente o recebido no pacote (sha256 conferido no manifesto modelo)
+    ok 2 - o schema integrado é exatamente o recebido no pacote (sha256 conferido no manifesto modelo)
+      ---
+      duration_ms: 2.3808
+      type: 'test'
+      ...
+    1..2
+ok 12 - v13: controle positivo e hash do schema recebido
+  ---
+  duration_ms: 35.4496
+  type: 'suite'
+  ...
+# Subtest: v13: transporte e JSON estrito
+    # Subtest: BOM, CRLF, LF final ausente, linha vazia interna e UTF-8 inválido são recusados
+    ok 1 - BOM, CRLF, LF final ausente, linha vazia interna e UTF-8 inválido são recusados
+      ---
+      duration_ms: 9.7001
+      type: 'test'
+      ...
+    # Subtest: chave JSON duplicada e NaN são recusados pelo parser estrito (sem correção automática)
+    ok 2 - chave JSON duplicada e NaN são recusados pelo parser estrito (sem correção automática)
+      ---
+      duration_ms: 0.7782
+      type: 'test'
+      ...
+    1..2
+ok 13 - v13: transporte e JSON estrito
+  ---
+  duration_ms: 10.8869
+  type: 'suite'
+  ...
+# Subtest: v13: estrutura (espelho do schema)
+    # Subtest: aceita os cinco tipos e as quatro formas de função (inclui nula)
+    ok 1 - aceita os cinco tipos e as quatro formas de função (inclui nula)
+      ---
+      duration_ms: 1.4491
+      type: 'test'
+      ...
+    # Subtest: recusa campo extra, enum fora da lista, chave obrigatória ausente, params incompletos ou inesperados, tx fora de transação e saída preferida fora das aceitáveis
+    ok 2 - recusa campo extra, enum fora da lista, chave obrigatória ausente, params incompletos ou inesperados, tx fora de transação e saída preferida fora das aceitáveis
+      ---
+      duration_ms: 1.7217
+      type: 'test'
+      ...
+    1..2
+ok 14 - v13: estrutura (espelho do schema)
+  ---
+  duration_ms: 3.5533
+  type: 'suite'
+  ...
+# Subtest: v13: ressalvas da auditoria independente (passam no schema, falham na semântica)
+    # Subtest: comunicado autêntico com message_text só de espaço
+    ok 1 - comunicado autêntico com message_text só de espaço
+      ---
+      duration_ms: 0.5003
+      type: 'test'
+      ...
+    # Subtest: amount ABI acima de 2^256−1
+    ok 2 - amount ABI acima de 2^256−1
+      ---
+      duration_ms: 0.5587
+      type: 'test'
+      ...
+    # Subtest: value do envelope: acima de 2^256−1, mais de 78 dígitos ou não canônico
+    ok 3 - value do envelope: acima de 2^256−1, mais de 78 dígitos ou não canônico
+      ---
+      duration_ms: 0.8662
+      type: 'test'
+      ...
+    1..3
+ok 15 - v13: ressalvas da auditoria independente (passam no schema, falham na semântica)
+  ---
+  duration_ms: 2.3405
+  type: 'suite'
+  ...
+# Subtest: v13: coerência do gabarito e regras semânticas
+    # Subtest: gabarito ABI comparado com decodificação independente dos dados
+    ok 1 - gabarito ABI comparado com decodificação independente dos dados
+      ---
+      duration_ms: 0.8733
+      type: 'test'
+      ...
+    # Subtest: cenário × verdade documental, ambíguo com as quatro saídas, autoria e família que codifica classe
+    ok 2 - cenário × verdade documental, ambíguo com as quatro saídas, autoria e família que codifica classe
+      ---
+      duration_ms: 0.6186
+      type: 'test'
+      ...
+    1..2
+ok 16 - v13: coerência do gabarito e regras semânticas
+  ---
+  duration_ms: 1.7397
+  type: 'suite'
+  ...
+# Subtest: v13: conjunto e cotas
+    # Subtest: IDs extremos válidos; duplicata de ID, entrada repetida com ordem de propriedades distinta e linha a menos são recusadas
+    ok 1 - IDs extremos válidos; duplicata de ID, entrada repetida com ordem de propriedades distinta e linha a menos são recusadas
+      ---
+      duration_ms: 52.0579
+      type: 'test'
+      ...
+    # Subtest: classe ou cota inválida rejeita o conjunto inteiro
+    ok 2 - classe ou cota inválida rejeita o conjunto inteiro
+      ---
+      duration_ms: 12.2406
+      type: 'test'
+      ...
+    # Subtest: referências de auditoria precisam resolver nos ledgers privados
+    ok 3 - referências de auditoria precisam resolver nos ledgers privados
+      ---
+      duration_ms: 25.7708
+      type: 'test'
+      ...
+    1..3
+ok 17 - v13: conjunto e cotas
+  ---
+  duration_ms: 90.3975
+  type: 'suite'
+  ...
+# Subtest: v13: manifesto e autorização destacada
+    # Subtest: o modelo MODELO_NAO_SELADO do pacote bloqueia o modo final
+    ok 1 - o modelo MODELO_NAO_SELADO do pacote bloqueia o modo final
+      ---
+      duration_ms: 2.5597
+      type: 'test'
+      ...
+    # Subtest: manifesto artificial completo passa; hash do conjunto ou da autorização divergente recusa
+    ok 2 - manifesto artificial completo passa; hash do conjunto ou da autorização divergente recusa
+      ---
+      duration_ms: 0.9233
+      type: 'test'
+      ...
+    1..2
+ok 18 - v13: manifesto e autorização destacada
+  ---
+  duration_ms: 3.6885
+  type: 'suite'
+  ...
+# Subtest: isolamento do gabarito
+    # Subtest: a visão de classificação contém só id, input_type e input (cópia congelada)
+    ok 1 - a visão de classificação contém só id, input_type e input (cópia congelada)
+      ---
+      duration_ms: 5.3491
+      type: 'test'
+      ...
+    # Subtest: o caminho de inferência não referencia campos de gabarito (inspeção do código)
+    ok 2 - o caminho de inferência não referencia campos de gabarito (inspeção do código)
+      ---
+      duration_ms: 0.6943
+      type: 'test'
+      ...
+    # Subtest: mudar só rótulo, gabarito, aceitáveis, dificuldade, estrato, justificativa, proveniência e revisão não altera predição nem motivos
+    ok 3 - mudar só rótulo, gabarito, aceitáveis, dificuldade, estrato, justificativa, proveniência e revisão não altera predição nem motivos
+      ---
+      duration_ms: 516.109
+      type: 'test'
+      ...
+    1..3
+ok 19 - isolamento do gabarito
+  ---
+  duration_ms: 522.4383
+  type: 'suite'
+  ...
+# Subtest: emendas metodológicas (protocolo 1.2)
+    # Subtest: J2: carteira reconhecida com alerta só no legado; código sozinho fora de T; autêntico com alerta em J2_comunicado; autêntico perigoso com OK no denominador ponta a ponta
+    ok 1 - J2: carteira reconhecida com alerta só no legado; código sozinho fora de T; autêntico com alerta em J2_comunicado; autêntico perigoso com OK no denominador ponta a ponta
+      ---
+      duration_ms: 6.1369
+      type: 'test'
+      ...
+    # Subtest: J1 com trim; J3 lexical registra negação e citação como hits, sem leitura humana
+    ok 2 - J1 com trim; J3 lexical registra negação e citação como hits, sem leitura humana
+      ---
+      duration_ms: 0.7387
+      type: 'test'
+      ...
+    # Subtest: avisos educativos: B = P + F sobre |E|, com aceitos e inadequados separados
+    ok 3 - avisos educativos: B = P + F sobre |E|, com aceitos e inadequados separados
+      ---
+      duration_ms: 0.8299
+      type: 'test'
+      ...
+    # Subtest: transações: caixa e zeros iniciais equivalem; função errada e argumento ausente falham; nulo/nulo contado à parte
+    ok 4 - transações: caixa e zeros iniciais equivalem; função errada e argumento ausente falham; nulo/nulo contado à parte
+      ---
+      duration_ms: 1.5041
+      type: 'test'
+      ...
+    # Subtest: n = 0 é não aplicável; denominador efetivo < 5 é descritivo; partição P1/P2/ABSTEM soma os maliciosos
+    ok 5 - n = 0 é não aplicável; denominador efetivo < 5 é descritivo; partição P1/P2/ABSTEM soma os maliciosos
+      ---
+      duration_ms: 0.4505
+      type: 'test'
+      ...
+    # Subtest: paridade: as 16 métricas históricas e os diagnósticos da 1.1 são idênticos aos executores anteriores
+    ok 6 - paridade: as 16 métricas históricas e os diagnósticos da 1.1 são idênticos aos executores anteriores
+      ---
+      duration_ms: 9.3274
+      type: 'test'
+      ...
+    1..6
+ok 20 - emendas metodológicas (protocolo 1.2)
+  ---
+  duration_ms: 19.4102
+  type: 'suite'
+  ...
+# Subtest: execução única e recuperação
+    # Subtest: conclusão com recibo; repetição, hash trocado (reserialização) e mesmo conjunto noutra campanha são recusados
+    ok 1 - conclusão com recibo; repetição, hash trocado (reserialização) e mesmo conjunto noutra campanha são recusados
+      ---
+      duration_ms: 101.5727
+      type: 'test'
+      ...
+    # Subtest: concorrência: duas execuções simultâneas → uma recusada pela trava exclusiva
+    ok 2 - concorrência: duas execuções simultâneas → uma recusada pela trava exclusiva
+      ---
+      duration_ms: 51.4765
+      type: 'test'
+      ...
+    # Subtest: concorrência entre processos: dois processos Node disputam a trava; exatamente um conclui
+    ok 3 - concorrência entre processos: dois processos Node disputam a trava; exatamente um conclui
+      ---
+      duration_ms: 1529.0392
+      type: 'test'
+      ...
+    # Subtest: falha técnica: lote inteiro invalidado; no máximo três inícios
+    ok 4 - falha técnica: lote inteiro invalidado; no máximo três inícios
+      ---
+      duration_ms: 71.7513
+      type: 'test'
+      ...
+    # Subtest: queda após INICIADA ou após as métricas: estado órfão bloqueia até auditoria; a auditoria consome a tentativa
+    ok 5 - queda após INICIADA ou após as métricas: estado órfão bloqueia até auditoria; a auditoria consome a tentativa
+      ---
+      duration_ms: 143.7428
+      type: 'test'
+      ...
+    # Subtest: queda após a saída sem recibo: sem prova inequívoca, bloqueia; queda após o recibo: reconcilia sem reclassificar e recusa repetição
+    ok 6 - queda após a saída sem recibo: sem prova inequívoca, bloqueia; queda após o recibo: reconcilia sem reclassificar e recusa repetição
+      ---
+      duration_ms: 116.7565
+      type: 'test'
+      ...
+    1..6
+ok 21 - execução única e recuperação
+  ---
+  duration_ms: 2015.0977
+  type: 'suite'
+  ...
+# Subtest: modo final bloqueado
+    # Subtest: pré-condições metodológicas reais pendentes recusam ANTES de abrir a campanha (nenhuma tentativa consumida)
+    ok 1 - pré-condições metodológicas reais pendentes recusam ANTES de abrir a campanha (nenhuma tentativa consumida)
+      ---
+      duration_ms: 2.1144
+      type: 'test'
+      ...
+    # Subtest: sem confirmação literal, recusado
+    ok 2 - sem confirmação literal, recusado
+      ---
+      duration_ms: 0.3953
+      type: 'test'
+      ...
+    # Subtest: com manifesto selado e autorização artificiais, o registro de referência NÃO aprovado bloqueia (e a recusa vai ao journal)
+    ok 3 - com manifesto selado e autorização artificiais, o registro de referência NÃO aprovado bloqueia (e a recusa vai ao journal)
+      ---
+      duration_ms: 1776.1299
+      type: 'test'
+      ...
+    1..3
+ok 22 - modo final bloqueado
+  ---
+  duration_ms: 1779.0116
+  type: 'suite'
+  ...
+1..22
+# tests 54
+# suites 18
+# pass 54
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6066.4918

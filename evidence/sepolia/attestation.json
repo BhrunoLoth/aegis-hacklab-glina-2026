@@ -1,0 +1,68 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "sepolia-attestation",
+  "stage": "SEPOLIA-DEPLOYMENT",
+  "scenario": "Atestação somente leitura da publicação na Sepolia (chainId 11155111) via ethereum-sepolia-rpc.publicnode.com; ativos e contas fictícios",
+  "commit": "73c41bb81e78c5048c39a4ef6f218efb23ecb784",
+  "timestamp": "2026-12-04T10:04:20.057Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "código do registro = artefato compilado (immutables mascarados)",
+      "status": "PASS",
+      "detail": "0xaa58feb4308c0939cd6a2a4a9cd8fc43ed2fbf4f; keccak implantado 0x6552cf505d0e5a4e2c2f7a8e48cf5cfbb2c0992c33181a0b85577eca1eb1f2fb"
+    },
+    {
+      "check": "código do token = artefato compilado (immutables mascarados)",
+      "status": "PASS",
+      "detail": "0x0f7486a57d6968ef3de243a504661f99da49d20c; keccak implantado 0x4bdde78819d679349f0c430099df373a7a570619ffdc926c0e47bbed715fcc01"
+    },
+    {
+      "check": "registro: versão e digest ancorados",
+      "status": "PASS",
+      "detail": "versão 5; digest 0xf583a27084bcbeb9bf68710e6d11b74a9c4802036e989e93d2ca7eba563a08a7"
+    },
+    {
+      "check": "registro: instituição = raiz de confiança de demonstração; publicador = carteira dedicada",
+      "status": "PASS",
+      "detail": "instituição 0xb9D88210F17A89697C53fA9dDd2e3d0eD45950e3; publicador 0xE35e8994f7A93b726Bb34c579e5794a434621DB8"
+    },
+    {
+      "check": "registro: evento RegistryAnchored na transação de publicação",
+      "status": "PASS",
+      "detail": "bloco 12268754; tx 0x821e65a5aa6fe2a4e7dd327301c597effa31b32bc20517869b1b8b40f5f225ae"
+    },
+    {
+      "check": "token: saldos depois do transfer de 1.500 (estado atual da rede de teste)",
+      "status": "PASS",
+      "detail": "carteira 3500000000; destinatário fictício 1500000000"
+    },
+    {
+      "check": "token: permissão zerada depois de approve ilimitado → approve(0)",
+      "status": "PASS",
+      "detail": "allowance 0"
+    },
+    {
+      "check": "token: evento Approval com 2^256-1 no approve ilimitado",
+      "status": "PASS",
+      "detail": "tx 0xee650e60c50b31f11c79f38f279290ed6020a616d58b7a78ae64fedea0ecdd5c"
+    },
+    {
+      "check": "gás efetivamente consumido",
+      "status": "PASS",
+      "detail": "9342148 unidades; custo 3696695138716 wei de ETH de teste"
+    },
+    {
+      "check": "atualidade (bloco finalizado)",
+      "status": "PASS",
+      "detail": "CONFIRMADA / VERSAO_CORRENTE_OBSERVADA"
+    }
+  ],
+  "limitations": [
+    "Um único provedor apto (PublicNode); consulta independente por segundo provedor pendente de chave própria.",
+    "Estado da rede de teste no instante da consulta; não é rede principal nem ativo real.",
+    "O gás real na Sepolia foi maior que o medido no EDR local (tabelas de gás diferentes entre o simulador e a rede); os efeitos semânticos são os mesmos."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "aegis.anchor/v1",
+  "environment": "local-preview",
+  "issuerId": "aurora-ficticia",
+  "registryVersion": 5,
+  "manifestHash": "0xf583a27084bcbeb9bf68710e6d11b74a9c4802036e989e93d2ca7eba563a08a7",
+  "issuedAt": "2026-12-03T11:33:35Z",
+  "expiresAt": "2027-01-17T11:33:35Z",
+  "signature": "0x7982b090973192813f8fa0010a60c1464f9fb4f82a53ffea4e7011425c7d3faf1fa7e2c9a4b3438ff176009faf997a7c7bc7f2ae07d7fadf164c2c7d5d368fc01b"
+}

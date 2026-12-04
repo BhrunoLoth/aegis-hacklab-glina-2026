@@ -1,0 +1,110 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep02-before-after",
+  "stage": "EP-02",
+  "scenario": "Breach-to-Shield L1-L6: mesmo cenário na baseline local e na versão corrigida (127.0.0.1, dados fictícios)",
+  "commit": "d07fbbfe262fc7c919c07a8306da539cdf259a7b",
+  "timestamp": "2026-12-03T11:46:18.739Z",
+  "tools": {
+    "node": "24.16.0",
+    "runner": "node:test",
+    "database": "node:sqlite"
+  },
+  "results": [
+    {
+      "check": "L1a baseline: falha reproduzida",
+      "status": "PASS",
+      "detail": "assinatura do atacante → HTTP 200; aprovador legítimo → HTTP 200"
+    },
+    {
+      "check": "L1a corrigido: falha rejeitada e fluxo legítimo preservado",
+      "status": "PASS",
+      "detail": "assinatura do atacante → HTTP 403; aprovador legítimo → HTTP 200"
+    },
+    {
+      "check": "L1b baseline: falha reproduzida",
+      "status": "PASS",
+      "detail": "digest divergente → HTTP 200; edição após aprovação → status APPROVED"
+    },
+    {
+      "check": "L1b corrigido: falha rejeitada e fluxo legítimo preservado",
+      "status": "PASS",
+      "detail": "digest divergente → HTTP 403; edição após aprovação → status PENDING"
+    },
+    {
+      "check": "L1c baseline: falha reproduzida",
+      "status": "PASS",
+      "detail": "primeira aprovação → HTTP 200; reapresentação → HTTP 200"
+    },
+    {
+      "check": "L1c corrigido: falha rejeitada e fluxo legítimo preservado",
+      "status": "PASS",
+      "detail": "primeira aprovação → HTTP 200; reapresentação → HTTP 409"
+    },
+    {
+      "check": "L2 baseline: falha reproduzida",
+      "status": "PASS",
+      "detail": "outro cliente → HTTP 200; titular → HTTP 200"
+    },
+    {
+      "check": "L2 corrigido: falha rejeitada e fluxo legítimo preservado",
+      "status": "PASS",
+      "detail": "outro cliente → HTTP 404; titular → HTTP 200"
+    },
+    {
+      "check": "L3 baseline: falha reproduzida",
+      "status": "PASS",
+      "detail": "injeção → HTTP 200, 2 documento(s), alheio visível: true; busca legítima → 1 documento(s) próprio(s)"
+    },
+    {
+      "check": "L3 corrigido: falha rejeitada e fluxo legítimo preservado",
+      "status": "PASS",
+      "detail": "injeção → HTTP 400, 0 documento(s), alheio visível: false; busca legítima → 1 documento(s) próprio(s)"
+    },
+    {
+      "check": "L4 baseline: falha reproduzida",
+      "status": "PASS",
+      "detail": "gravou fora da raiz: true; 3 MB → HTTP 201; não-PDF → HTTP 201; PDF legítimo → HTTP 201"
+    },
+    {
+      "check": "L4 corrigido: falha rejeitada e fluxo legítimo preservado",
+      "status": "PASS",
+      "detail": "gravou fora da raiz: false; 3 MB → HTTP 413; não-PDF → HTTP 415; PDF legítimo → HTTP 201"
+    },
+    {
+      "check": "L5 baseline: falha reproduzida",
+      "status": "PASS",
+      "detail": "token muda a cada login: false; após logout → HTTP 200; após 9 h → HTTP 200; login legítimo → HTTP 200"
+    },
+    {
+      "check": "L5 corrigido: falha rejeitada e fluxo legítimo preservado",
+      "status": "PASS",
+      "detail": "token muda a cada login: true; após logout → HTTP 401; após 9 h → HTTP 401; login legítimo → HTTP 200"
+    },
+    {
+      "check": "L6 baseline: falha reproduzida",
+      "status": "PASS",
+      "detail": "token forjado com o marcador → HTTP 200; administrador legítimo → HTTP 200"
+    },
+    {
+      "check": "L6 corrigido: falha rejeitada e fluxo legítimo preservado",
+      "status": "PASS",
+      "detail": "token forjado com o marcador → HTTP 401; administrador legítimo → HTTP 200"
+    },
+    {
+      "check": "L1-cadeia baseline: falha reproduzida",
+      "status": "PASS",
+      "detail": "baseline: aprovação forjada → HTTP 200 (status APPROVED no banco do lab)"
+    },
+    {
+      "check": "L1-cadeia corrigido: falha rejeitada e fluxo legítimo preservado",
+      "status": "PASS",
+      "detail": "emissor: evidência recusada (assinante não é o aprovador); nenhum registro assinado"
+    }
+  ],
+  "limitations": [
+    "Catálogo escolhido (L1-L6); não demonstra ausência de outras vulnerabilidades.",
+    "Executado somente no laboratório próprio, local e isolado (edital 4.5); baseline não publicada.",
+    "Custo do scrypt reduzido nos testes (N=2^12) para velocidade; padrão de execução N=2^17."
+  ]
+}

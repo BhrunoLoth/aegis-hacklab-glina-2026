@@ -1,0 +1,48 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "d12-load-test",
+  "stage": "D12",
+  "scenario": "Carga controlada no laboratório corrigido (127.0.0.1): 600 requisições autenticadas, concorrência 30, sondagem de saúde a cada 25 ms",
+  "commit": "f9ca97a5e51c7ec6686c8a32d99a8ad71135881a",
+  "timestamp": "2026-12-03T19:50:30.148Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "respostas por status",
+      "status": "PASS",
+      "detail": "{\"200\":293,\"429\":307}"
+    },
+    {
+      "check": "latência das requisições (ms)",
+      "status": "PASS",
+      "detail": "p50 41.5 · p95 89.5 · máx 128"
+    },
+    {
+      "check": "saúde durante a carga",
+      "status": "PASS",
+      "detail": "12/12 sondagens respondidas (6× 200, 6× 429, 0× 5xx); p95 109.2 ms"
+    },
+    {
+      "check": "limitador acionado com Retry-After",
+      "status": "PASS",
+      "detail": "primeiro 429 na requisição 294"
+    },
+    {
+      "check": "recuperação após a janela",
+      "status": "PASS",
+      "detail": "GET /health → 200"
+    },
+    {
+      "check": "força bruta: limitação e alerta",
+      "status": "PASS",
+      "detail": "status 401,401,401,401,401,429,429; alerta ALERT_BRUTE_FORCE: true"
+    }
+  ],
+  "limitations": [
+    "Carga em loopback numa única máquina; não mede capacidade de produção nem resistência a DDoS.",
+    "O limitador é por IP em memória (janela fixa); todas as requisições do teste vêm do mesmo IP.",
+    "Latências dependem da máquina; os números são deste ambiente e desta execução."
+  ]
+}

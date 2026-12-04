@@ -1,0 +1,32 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep031-unit-tests",
+  "stage": "EP-03.1",
+  "scenario": "Suítes node:test com rules-v1.1 (inclui testes por classe de falha S1–S5, C1, C3)",
+  "commit": "53857bc9fc26e1a367f00088d0cb995026b7a559",
+  "timestamp": "2026-12-03T17:37:43.718Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "testes executados",
+      "status": "PASS",
+      "detail": "265"
+    },
+    {
+      "check": "testes aprovados",
+      "status": "PASS",
+      "detail": "265"
+    },
+    {
+      "check": "falhas",
+      "status": "PASS",
+      "detail": "0"
+    }
+  ],
+  "limitations": [
+    "rules-v1.1 não foi avaliada no conjunto reservado; resultados de testes sintéticos não medem eficácia real.",
+    "Sem testes em navegador (Chromium suspenso)."
+  ]
+}

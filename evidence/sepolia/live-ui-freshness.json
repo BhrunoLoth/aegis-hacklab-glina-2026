@@ -1,0 +1,33 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "sepolia-live-ui-freshness",
+  "stage": "SEPOLIA-DEPLOYMENT",
+  "scenario": "Consulta opcional de atualidade na interface, em Chromium real, contra o contrato publicado na Sepolia via provedor aprovado (clique do usuário)",
+  "commit": "73c41bb81e78c5048c39a4ef6f218efb23ecb784",
+  "timestamp": "2026-12-04T10:06:13.267Z",
+  "tools": {
+    "node": "24.16.0",
+    "browser": "chromium headless (Playwright)"
+  },
+  "results": [
+    {
+      "check": "resultado exibido",
+      "status": "PASS",
+      "detail": "Versão corrente observada no contrato · rede 11155111, bloco finalizado 12268785, versão corrente 5. Vale para essa rede e esse bloco; não é frescor absoluto."
+    },
+    {
+      "check": "métodos enviados ao provedor",
+      "status": "PASS",
+      "detail": "eth_chainId, eth_blockNumber, eth_getBlockByNumber, eth_getCode, eth_call; 8 requisições"
+    },
+    {
+      "check": "nenhum dado da entrada consultada enviado",
+      "status": "PASS",
+      "detail": "URL verificada ausente de todos os corpos (asserção do teste freshness.spec.ts)"
+    }
+  ],
+  "limitations": [
+    "Consulta única num instante; provedor único (PublicNode).",
+    "O provedor observa IP e horário, como informado na interface."
+  ]
+}

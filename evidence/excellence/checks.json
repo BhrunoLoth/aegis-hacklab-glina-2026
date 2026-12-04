@@ -1,0 +1,47 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "excellence-checks",
+  "stage": "EXCELLENCE",
+  "scenario": "Excellence: suíte completa, sandbox criptográfico (isolamento, adulteração, revogação, rollback), interface (SSR), carga controlada D12, build e integridade das regras",
+  "commit": "fd77e689f9227277baa214727fde38dc9f1e96d7",
+  "timestamp": "2026-12-03T19:53:43.636Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "suíte completa: testes executados",
+      "status": "PASS",
+      "detail": "282"
+    },
+    {
+      "check": "suíte completa: falhas",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "interface (SSR, sem navegador): testes aprovados",
+      "status": "PASS",
+      "detail": "14/14"
+    },
+    {
+      "check": "integridade rules-v1.0 (Git) e rules-v1.1 (árvore)",
+      "status": "PASS",
+      "detail": "2/2"
+    },
+    {
+      "check": "sandbox criptográfico (isolamento, 1 byte, aprovação, revogação, rollback)",
+      "status": "PASS",
+      "detail": "8/8"
+    },
+    {
+      "check": "build web",
+      "status": "PASS",
+      "detail": "build web ok: 583 módulos de entrada, saída em apps/web/dist"
+    }
+  ],
+  "limitations": [
+    "Sem teste em navegador (Chromium suspenso): responsividade, contraste real e leitor de tela não foram validados.",
+    "Renderização estática (SSR) não equivale a teste em navegador."
+  ]
+}

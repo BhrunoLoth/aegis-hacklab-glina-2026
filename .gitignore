@@ -1,0 +1,45 @@
+# Dependências e saídas de build
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.tsbuildinfo
+
+# Segredos e chaves (nunca versionar)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+keys/
+secrets/
+
+# Dados do laboratório (somente locais e descartáveis)
+*.sqlite
+*.sqlite3
+*.db
+lab-data/
+tmp/
+apps/lab/var/
+
+# Evidências brutas: só JSON sanitizado em evidence/ é versionado
+evidence/raw/
+
+# EVM
+contracts/node_modules/
+contracts/cache/
+contracts/artifacts/
+contracts/ignition/deployments/
+
+# Sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Binários de ferramentas locais baixados (verificados, nunca versionados)
+.tools/
+
+# Chaves de teste do cen�rio local (geradas por tools/issuer; nunca versionar)
+.keys/

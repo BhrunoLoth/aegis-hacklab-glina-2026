@@ -1,0 +1,32 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep032-unit-tests",
+  "stage": "EP-03.2",
+  "scenario": "Suítes node:test com rules-v1.2 (inclui testes de consistência de confiança R31 e conflitos entre dimensões)",
+  "commit": "8a660c86bd0915a450b83884dbf7aea79c192819",
+  "timestamp": "2026-12-03T20:53:22.450Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "testes executados",
+      "status": "PASS",
+      "detail": "300"
+    },
+    {
+      "check": "testes aprovados",
+      "status": "PASS",
+      "detail": "300"
+    },
+    {
+      "check": "falhas",
+      "status": "PASS",
+      "detail": "0"
+    }
+  ],
+  "limitations": [
+    "rules-v1.2 não foi avaliada no conjunto reservado; resultados de testes sintéticos não medem eficácia real.",
+    "Sem testes em navegador (Chromium suspenso)."
+  ]
+}

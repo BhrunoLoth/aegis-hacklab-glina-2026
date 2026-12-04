@@ -1,0 +1,34 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep01-unit-tests",
+  "stage": "EP-01",
+  "scenario": "Suítes node:test do núcleo, lab corrigido e verificações de repositório",
+  "commit": "b478b8ec6c551c65e24aca0ee47c1cad3bcf87ac",
+  "timestamp": "2026-12-03T09:00:18.370Z",
+  "tools": {
+    "node": "24.16.0",
+    "typescript": "6.0.3",
+    "viem": "2.58.8",
+    "zod": "4.6.7"
+  },
+  "results": [
+    {
+      "check": "testes executados",
+      "status": "PASS",
+      "detail": "187"
+    },
+    {
+      "check": "testes aprovados",
+      "status": "PASS",
+      "detail": "187"
+    },
+    {
+      "check": "falhas",
+      "status": "PASS",
+      "detail": "0"
+    }
+  ],
+  "limitations": [
+    "Casos sintéticos; não medem taxa de acerto em comunicações reais."
+  ]
+}

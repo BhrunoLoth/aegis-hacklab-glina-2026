@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "note": "Consulta opcional de atualidade em rede (Sepolia). Contrato AegisTrustRegistry publicado em 04/12/2026 (evidence/sepolia/deployment.json); connect-src limitado ao provedor aprovado.",
+  "chainId": 11155111,
+  "registryContract": "0xaa58feb4308c0939cd6a2a4a9cd8fc43ed2fbf4f",
+  "runtimeCodeHash": "0x6552cf505d0e5a4e2c2f7a8e48cf5cfbb2c0992c33181a0b85577eca1eb1f2fb",
+  "providers": [
+    "https://ethereum-sepolia-rpc.publicnode.com"
+  ]
+}

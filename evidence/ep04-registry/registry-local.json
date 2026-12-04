@@ -1,0 +1,112 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep04-trust-registry-local",
+  "stage": "EP-04",
+  "scenario": "AegisTrustRegistry (solc 0.8.30+commit.73712a01) em EVM LOCAL (EDR em processo, chainId 31337) e verificador de atualidade do núcleo; autoridade institucional de teste efêmera",
+  "commit": "84b8fe499eb753bb9b3cab780a86d925c7b3c50e",
+  "timestamp": "2026-12-04T03:24:07.419Z",
+  "tools": {
+    "node": "24.16.0",
+    "hardhat": "3.24.0",
+    "edr": "0.26.0",
+    "viem": "2.58.8",
+    "solc": "0.8.30+commit.73712a01"
+  },
+  "results": [
+    {
+      "check": "artefato: hashes do código",
+      "status": "PASS",
+      "detail": "fonte sha256 20e2486777a4a3ba…; criação keccak 0x135892033339d2cc…"
+    },
+    {
+      "check": "R01 publicação autorizada (publicador + assinatura institucional)",
+      "status": "PASS",
+      "detail": "status success; gás 124067"
+    },
+    {
+      "check": "R01b evento RegistryAnchored emitido com versão, digest e digest anterior",
+      "status": "PASS",
+      "detail": "versão 1"
+    },
+    {
+      "check": "R02 publicação por remetente não autorizado é rejeitada",
+      "status": "PASS",
+      "detail": "UnauthorizedPublisher"
+    },
+    {
+      "check": "R03 digest incorreto (sem assinatura institucional correspondente) é rejeitado",
+      "status": "PASS",
+      "detail": "InvalidInstitutionSignature"
+    },
+    {
+      "check": "R03b assinatura de outra chave ou de outro emissor é rejeitada",
+      "status": "PASS",
+      "detail": "InvalidInstitutionSignature / InvalidInstitutionSignature"
+    },
+    {
+      "check": "R03c assinatura maleável (s alto) é rejeitada",
+      "status": "PASS",
+      "detail": "InvalidInstitutionSignature"
+    },
+    {
+      "check": "R04 versão duplicada é rejeitada",
+      "status": "PASS",
+      "detail": "DuplicateVersion"
+    },
+    {
+      "check": "R05 versão regressiva é rejeitada (depois da v3, a v2 não entra)",
+      "status": "PASS",
+      "detail": "RegressiveVersion"
+    },
+    {
+      "check": "R06 consulta da versão corrente e do registro da versão",
+      "status": "PASS",
+      "detail": "corrente 3; bloco 9"
+    },
+    {
+      "check": "R07 após a revogação publicada na v4, a v3 aparece como superada e a v4 como corrente observada",
+      "status": "PASS",
+      "detail": "CONFIRMADA/VERSAO_SUPERADA; CONFIRMADA/VERSAO_CORRENTE_OBSERVADA; bloco 11"
+    },
+    {
+      "check": "R08 verificador: digest divergente, versão não ancorada e finalidade insuficiente",
+      "status": "PASS",
+      "detail": "DIGEST_DIVERGENTE; NAO_ENCONTRADA; AGUARDANDO_FINALIDADE"
+    },
+    {
+      "check": "R09 falhas: RPC indisponível, rede incorreta, contrato ou instituição inesperados, provedores divergentes e modo offline → atualidade não confirmada",
+      "status": "PASS",
+      "detail": "RPC_INDISPONIVEL; REDE_INCORRETA; CONTRATO_INESPERADO; CONTRATO_INESPERADO; PROVEDORES_DIVERGENTES; RPC_INDISPONIVEL"
+    },
+    {
+      "check": "R10 rotação do publicador exige assinatura institucional; publicador antigo perde acesso; replay e assinatura de terceiro rejeitados; evento PublisherRotated",
+      "status": "PASS",
+      "detail": "rotação gás 35717; replay InvalidRotation; terceiro InvalidInstitutionSignature; antigo UnauthorizedPublisher"
+    },
+    {
+      "check": "R11 o anchor.json real do registro de demonstração (assinado pela raiz) é aceito sem reassinatura e verificado como versão corrente",
+      "status": "PASS",
+      "detail": "v5; CONFIRMADA/VERSAO_CORRENTE_OBSERVADA"
+    },
+    {
+      "check": "R12 snapshot/revert restaura o estado do contrato",
+      "status": "PASS",
+      "detail": "versão corrente 5 após revert"
+    },
+    {
+      "check": "R13 nenhuma requisição externa (fetch)",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "gás medido (EVM local, referência para a estimativa em rede de teste)",
+      "status": "PASS",
+      "detail": "implantação 908464; publicação 124067; rotação 35717"
+    }
+  ],
+  "limitations": [
+    "Rede simulada local: não representa a Sepolia nem qualquer rede pública.",
+    "Comprometer a chave institucional compromete o registro (como no Trust Core); rotação da chave institucional exige novo contrato.",
+    "Validade e expiração continuam verificadas pelo Trust Core; o contrato só ancora compromissos."
+  ]
+}

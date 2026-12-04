@@ -1,0 +1,58 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep04-semantic-effects",
+  "stage": "EP-04A",
+  "scenario": "Modelo semântico do ERC-20 — não constitui execução EVM. Antes/depois calculados sobre estado fictício (unidades inteiras, 6 decimais)",
+  "commit": "32d4e9ddf6261e6435a2c2f734bb1d6f8d7f7c59",
+  "timestamp": "2026-12-04T00:28:06.661Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "transfer 1.500,000000",
+      "status": "PASS",
+      "detail": "APLICADO; saldo 0xaaaa… 5000000000 → 3500000000; saldo 0xcccc… 0 → 1500000000"
+    },
+    {
+      "check": "transfer acima do saldo",
+      "status": "PASS",
+      "detail": "REJEITADO; saldo 0xaaaa… 5000000000 → 5000000000; saldo 0xcccc… 0 → 0"
+    },
+    {
+      "check": "approve limitado 2.000,000000",
+      "status": "PASS",
+      "detail": "APLICADO; saldo 0xaaaa… 5000000000 → 5000000000; permissão 0xbbbb… 0 → 2000000000"
+    },
+    {
+      "check": "approve ilimitado",
+      "status": "PASS",
+      "detail": "APLICADO; saldo 0xaaaa… 5000000000 → 5000000000; permissão 0xbbbb… 0 → 2^256-1"
+    },
+    {
+      "check": "approve(0)",
+      "status": "PASS",
+      "detail": "APLICADO; saldo 0xaaaa… 5000000000 → 5000000000; permissão 0xbbbb… 10 → 0"
+    },
+    {
+      "check": "transferFrom com permissão ilimitada",
+      "status": "PASS",
+      "detail": "APLICADO; saldo 0xaaaa… 5000000000 → 0; saldo 0xcccc… 0 → 5000000000; permissão 0xbbbb… 2^256-1 → 2^256-1"
+    },
+    {
+      "check": "transferFrom acima da permissão",
+      "status": "PASS",
+      "detail": "REJEITADO; saldo 0xaaaa… 5000000000 → 5000000000; saldo 0xcccc… 0 → 0; permissão 0xbbbb… 10 → 10"
+    },
+    {
+      "check": "spender endereço zero",
+      "status": "PASS",
+      "detail": "INVALIDO; sem efeito"
+    }
+  ],
+  "limitations": [
+    "Modelo semântico do ERC-20 — não constitui execução EVM.",
+    "Token de referência com pressupostos explícitos; contratos reais podem divergir.",
+    "D10 permanece PARCIAL até execução EVM autorizada (EP-04C)."
+  ]
+}

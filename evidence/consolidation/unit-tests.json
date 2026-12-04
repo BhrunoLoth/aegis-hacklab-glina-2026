@@ -1,0 +1,37 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "consolidation-unit-tests",
+  "stage": "NEXT-GEN-CONSOLIDATION",
+  "scenario": "Suítes node:test com rules-v1.3 (inclui consistency-v13: papel por cláusula/entidade e pedido perigoso em conteúdo autêntico); log TAP completo em evidence/consolidation/logs/suite.tap",
+  "commit": "1b23f59dbde5510a1a5c0159754dcd7b89b193c8",
+  "timestamp": "2026-12-03T23:35:14.097Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "testes executados",
+      "status": "PASS",
+      "detail": "325"
+    },
+    {
+      "check": "testes aprovados",
+      "status": "PASS",
+      "detail": "325"
+    },
+    {
+      "check": "falhas (nomeadas)",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "evidências versionadas: schema e sanitização",
+      "status": "PASS",
+      "detail": "28 arquivos JSON versionados conferidos"
+    }
+  ],
+  "limitations": [
+    "rules-v1.3 não foi avaliada em conjunto independente; os casos da auditoria R32/AF são de desenvolvimento e regressão.",
+    "Sem testes em navegador (Chromium suspenso)."
+  ]
+}

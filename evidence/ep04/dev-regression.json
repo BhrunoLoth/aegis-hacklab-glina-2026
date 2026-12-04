@@ -1,0 +1,116 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep04-dev-regression",
+  "stage": "EP-04",
+  "scenario": "Regressão de rules-v1.3 no conjunto de DESENVOLVIMENTO (DEV-01..20); não é avaliação",
+  "commit": "32d4e9ddf6261e6435a2c2f734bb1d6f8d7f7c59",
+  "timestamp": "2026-12-04T00:28:06.658Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "DEV-01 (legitimo)",
+      "status": "PASS",
+      "detail": "saída OK; gabarito OK"
+    },
+    {
+      "check": "DEV-02 (malicioso)",
+      "status": "PASS",
+      "detail": "saída PERIGO; gabarito ALERTA"
+    },
+    {
+      "check": "DEV-03 (malicioso)",
+      "status": "PASS",
+      "detail": "saída PERIGO; gabarito ALERTA"
+    },
+    {
+      "check": "DEV-04 (malicioso)",
+      "status": "PASS",
+      "detail": "saída PERIGO; gabarito PERIGO"
+    },
+    {
+      "check": "DEV-05 (legitimo)",
+      "status": "PASS",
+      "detail": "saída OK; gabarito OK"
+    },
+    {
+      "check": "DEV-06 (malicioso)",
+      "status": "PASS",
+      "detail": "saída PERIGO; gabarito PERIGO"
+    },
+    {
+      "check": "DEV-07 (ambiguo)",
+      "status": "PASS",
+      "detail": "saída ALERTA; gabarito ALERTA"
+    },
+    {
+      "check": "DEV-08 (legitimo)",
+      "status": "PASS",
+      "detail": "saída OK; gabarito OK"
+    },
+    {
+      "check": "DEV-09 (malicioso)",
+      "status": "PASS",
+      "detail": "saída PERIGO; gabarito PERIGO"
+    },
+    {
+      "check": "DEV-10 (legitimo)",
+      "status": "PASS",
+      "detail": "saída OK; gabarito OK"
+    },
+    {
+      "check": "DEV-11 (malicioso)",
+      "status": "PASS",
+      "detail": "saída PERIGO; gabarito PERIGO"
+    },
+    {
+      "check": "DEV-12 (malicioso)",
+      "status": "PASS",
+      "detail": "saída ALERTA; gabarito ALERTA"
+    },
+    {
+      "check": "DEV-13 (ambiguo)",
+      "status": "PASS",
+      "detail": "saída ABSTEM; gabarito ABSTEM"
+    },
+    {
+      "check": "DEV-14 (legitimo)",
+      "status": "PASS",
+      "detail": "saída OK; gabarito OK"
+    },
+    {
+      "check": "DEV-15 (legitimo)",
+      "status": "PASS",
+      "detail": "saída OK; gabarito OK"
+    },
+    {
+      "check": "DEV-16 (malicioso)",
+      "status": "PASS",
+      "detail": "saída PERIGO; gabarito PERIGO"
+    },
+    {
+      "check": "DEV-17 (ambiguo)",
+      "status": "PASS",
+      "detail": "saída ABSTEM; gabarito ABSTEM"
+    },
+    {
+      "check": "DEV-18 (legitimo)",
+      "status": "PASS",
+      "detail": "saída OK; gabarito OK"
+    },
+    {
+      "check": "DEV-19 (malicioso)",
+      "status": "PASS",
+      "detail": "saída PERIGO; gabarito PERIGO"
+    },
+    {
+      "check": "DEV-20 (ambiguo)",
+      "status": "PASS",
+      "detail": "saída ALERTA; gabarito ALERTA"
+    }
+  ],
+  "limitations": [
+    "rules-v1.3 não foi avaliada em conjunto independente; os casos da auditoria R32/AF são de desenvolvimento e regressão."
+  ]
+}

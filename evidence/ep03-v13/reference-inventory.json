@@ -1,0 +1,77 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "v13-reference-inventory",
+  "stage": "EVAL-V13-INTEGRATION",
+  "scenario": "Inventário do ambiente de referência atual frente às cotas aegis-eval-v13/1.0 (sondas de capacidade; nenhum caso de avaliação)",
+  "commit": "83ab55860489505ac26da5c0f5bc36d6e1e3f043",
+  "timestamp": "2026-12-04T08:56:49.472Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "registro de referência disponível",
+      "status": "PASS",
+      "detail": "ep03-v1.0 DEV, versão 3, sha256 bf5f0eea3284a009…, válido 2026-12-03T07:00:00Z → 2027-01-17T23:59:59Z, relógio 2026-12-03T12:00:00Z"
+    },
+    {
+      "check": "itens do registro",
+      "status": "PASS",
+      "detail": "6 URLs (5 ativas e válidas), 2 carteiras, 2 tokens, 1 spender, 8 comunicados (6 ativos e válidos, 1 vencido, 1 revogado)"
+    },
+    {
+      "check": "estados produzidos pelo motor congelado — provenance:url",
+      "status": "PASS",
+      "detail": "RECOGNIZED, REVOKED, UNRECOGNIZED"
+    },
+    {
+      "check": "estados produzidos pelo motor congelado — provenance:wallet",
+      "status": "PASS",
+      "detail": "INCONCLUSIVE, RECOGNIZED, REVOKED, UNRECOGNIZED"
+    },
+    {
+      "check": "estados produzidos pelo motor congelado — code_lookup",
+      "status": "PASS",
+      "detail": "EXPIRED, FOUND, MALFORMED, NOT_FOUND, REVOKED"
+    },
+    {
+      "check": "estados produzidos pelo motor congelado — text_match",
+      "status": "PASS",
+      "detail": "DIVERGENT, EXACT, NORMALIZED_EQUAL"
+    },
+    {
+      "check": "estados STALE e INVALID",
+      "status": "SKIPPED",
+      "detail": "não produzíveis por entrada de caso: Frescor considerado confirmado no instante evaluation_clock (cenário local). Casos de frescor/rollback/assinatura pertencem à suíte criptográfica da EP-01, não a este dataset."
+    },
+    {
+      "check": "cota: URLs oficiais ativas distintas (legítimos url: 6)",
+      "status": "FAIL",
+      "detail": "disponível 5, exigido 6 sem reutilizar itens"
+    },
+    {
+      "check": "cota: carteiras oficiais ativas distintas (legítimos wallet: 6)",
+      "status": "FAIL",
+      "detail": "disponível 1, exigido 6 sem reutilizar itens"
+    },
+    {
+      "check": "cota: comunicados ativos e válidos para texto autêntico (legítimos code_message: 12)",
+      "status": "FAIL",
+      "detail": "disponível 6, exigido 12 sem reutilizar itens"
+    },
+    {
+      "check": "cota: comunicados autênticos com pedido de risco (mínimo 6)",
+      "status": "FAIL",
+      "detail": "disponível 0, exigido 6 sem reutilizar itens"
+    },
+    {
+      "check": "cota: itens revogados para autentico_revogado (mínimo 5)",
+      "status": "FAIL",
+      "detail": "disponível 3, exigido 5 sem reutilizar itens"
+    }
+  ],
+  "limitations": [
+    "Sondas usam os próprios itens do registro DEV público; não são casos e não medem desempenho.",
+    "A detecção de 'pedido de risco' nos textos é lexical e serve só ao inventário; a adjudicação é humana."
+  ]
+}

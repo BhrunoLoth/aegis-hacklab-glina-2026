@@ -1,0 +1,64 @@
+{
+  "schema": "aegis.sepolia-progress/v1",
+  "publisher": "0xE35e8994f7A93b726Bb34c579e5794a434621DB8",
+  "ops": [
+    {
+      "id": "deploy-registry",
+      "what": "Implantar AegisTrustRegistry (instituição = raiz de confiança de demonstração; publicador = carteira dedicada)",
+      "txHash": "0xa2bc66fa520edcc9e6f377e82cbd4476c5b8cac34778f0315c920c0025da8ade",
+      "status": "success",
+      "blockNumber": "12268751",
+      "gasUsed": "6032012",
+      "effectiveGasPrice": "407795",
+      "contract": "0xaa58feb4308c0939cd6a2a4a9cd8fc43ed2fbf4f",
+      "runtimeCodeKeccak256": "0x6552cf505d0e5a4e2c2f7a8e48cf5cfbb2c0992c33181a0b85577eca1eb1f2fb"
+    },
+    {
+      "id": "publish-v5",
+      "what": "Ancorar o registro de demonstração v5 (assinatura institucional já existente no anchor.json)",
+      "txHash": "0x821e65a5aa6fe2a4e7dd327301c597effa31b32bc20517869b1b8b40f5f225ae",
+      "status": "success",
+      "blockNumber": "12268754",
+      "gasUsed": "470047",
+      "effectiveGasPrice": "389992"
+    },
+    {
+      "id": "deploy-token",
+      "what": "Implantar AegisReferenceToken fictício (5.000 aBRL-REF para a carteira dedicada)",
+      "txHash": "0xe83045ed74d577cc3ad6360842699ac94cc33ef0df3be4c3de893d1b1c15b562",
+      "status": "success",
+      "blockNumber": "12268758",
+      "gasUsed": "2547502",
+      "effectiveGasPrice": "374925",
+      "contract": "0x0f7486a57d6968ef3de243a504661f99da49d20c",
+      "runtimeCodeKeccak256": "0x4bdde78819d679349f0c430099df373a7a570619ffdc926c0e47bbed715fcc01"
+    },
+    {
+      "id": "approve-unlimited",
+      "what": "approve ilimitado para spender fictício (autoriza, não movimenta)",
+      "txHash": "0xee650e60c50b31f11c79f38f279290ed6020a616d58b7a78ae64fedea0ecdd5c",
+      "status": "success",
+      "blockNumber": "12268761",
+      "gasUsed": "128186",
+      "effectiveGasPrice": "359041"
+    },
+    {
+      "id": "approve-zero",
+      "what": "approve(0): revogação da permissão",
+      "txHash": "0x9786c99ba2770699de1e4b9f55b8dc207407f763baed386ff5bb59774bda0bbb",
+      "status": "success",
+      "blockNumber": "12268764",
+      "gasUsed": "23906",
+      "effectiveGasPrice": "335636"
+    },
+    {
+      "id": "transfer",
+      "what": "transfer de 1.500 aBRL-REF para destinatário fictício",
+      "txHash": "0x19d5c58676a86e29fbe968bda1d9fae0786626f7cff293492bddac7fbeb5c5a7",
+      "status": "success",
+      "blockNumber": "12268767",
+      "gasUsed": "140495",
+      "effectiveGasPrice": "315928"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep03-protocol-examples",
+  "stage": "EP-03",
+  "scenario": "Seis exemplos fictícios de golpe do Protocolo do Investidor avaliados com o registro de demonstração",
+  "commit": "d07fbbfe262fc7c919c07a8306da539cdf259a7b",
+  "timestamp": "2026-12-03T11:48:17.376Z",
+  "tools": {
+    "node": "24.16.0",
+    "viem": "2.58.8"
+  },
+  "results": [
+    {
+      "check": "E1 (message)",
+      "status": "PASS",
+      "detail": "PERIGO; SE-URG-01, SE-CRED-01, SE-AUT-01, TEC-URL-MARCA-NAO-REGISTRADA"
+    },
+    {
+      "check": "E2 (message)",
+      "status": "PASS",
+      "detail": "PERIGO; SE-AUT-01, TEC-URL-SEMELHANTE"
+    },
+    {
+      "check": "E3 (wallet)",
+      "status": "PASS",
+      "detail": "PERIGO; TEC-CARTEIRA-SEMELHANTE, SE-FIN-01"
+    },
+    {
+      "check": "E4 (code_message)",
+      "status": "PASS",
+      "detail": "PERIGO; SE-CRED-01, TEC-URL-MARCA-NAO-REGISTRADA"
+    },
+    {
+      "check": "E5 (tx)",
+      "status": "PASS",
+      "detail": "PERIGO; SE-URG-01, SE-ESC-01, SE-GAN-01, SE-ASS-01"
+    },
+    {
+      "check": "E6 (message)",
+      "status": "PASS",
+      "detail": "PERIGO; SE-ESC-01, SE-SIG-01, SE-FIN-01, SE-GAN-01, SE-AUT-01"
+    }
+  ],
+  "limitations": [
+    "Exemplos escritos pelo mesmo autor das regras: ilustram o comportamento, não medem eficácia.",
+    "Sem teste com usuários; a meta de decisão em ~10 s não foi medida."
+  ]
+}

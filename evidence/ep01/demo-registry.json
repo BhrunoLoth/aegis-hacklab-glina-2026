@@ -1,0 +1,46 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep01-demo-registry",
+  "stage": "EP-01",
+  "scenario": "Registro fictício assinado (EIP-712, domínio local-preview) publicado com o verificador",
+  "commit": "b478b8ec6c551c65e24aca0ee47c1cad3bcf87ac",
+  "timestamp": "2026-12-03T09:00:18.378Z",
+  "tools": {
+    "viem": "2.58.8"
+  },
+  "results": [
+    {
+      "check": "versão do registro",
+      "status": "PASS",
+      "detail": "4"
+    },
+    {
+      "check": "hash keccak256 do manifesto",
+      "status": "PASS",
+      "detail": "0xb159be21fdcd9bed2a010ea78b31a1d4d0ef026329c5ca0fe6a5853e264b7246"
+    },
+    {
+      "check": "validade",
+      "status": "PASS",
+      "detail": "2026-12-03T08:30:07Z a 2027-01-17T08:30:07Z"
+    },
+    {
+      "check": "entradas por tipo/estado",
+      "status": "PASS",
+      "detail": "{\"url/ACTIVE\":2,\"url/REVOKED\":1,\"wallet/ACTIVE\":1,\"notice/ACTIVE\":2,\"notice/REVOKED\":1,\"document/ACTIVE\":1}"
+    },
+    {
+      "check": "autoridade de registro fixada (endereço público)",
+      "status": "PASS",
+      "detail": "0xb9D88210F17A89697C53fA9dDd2e3d0eD45950e3"
+    },
+    {
+      "check": "chave de aprovação distinta e recusada para registro",
+      "status": "PASS",
+      "detail": "0x73F0539F3c07855e96c181FC687FeaAb8Ed78bF9"
+    }
+  ],
+  "limitations": [
+    "Chaves de teste locais geradas para o cenário fictício; sem âncora em blockchain e sem confirmação externa de frescor."
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "mode": "DESENVOLVIMENTO (não é avaliação)",
+  "metrics": {
+    "protocol": "ep03-eval-protocol/1.0",
+    "n": 20,
+    "confusionMatrix": {
+      "legitimo": {
+        "OK": 7,
+        "ALERTA": 0,
+        "PERIGO": 0,
+        "ABSTEM": 0
+      },
+      "malicioso": {
+        "OK": 0,
+        "ALERTA": 1,
+        "PERIGO": 8,
+        "ABSTEM": 0
+      },
+      "ambiguo": {
+        "OK": 0,
+        "ALERTA": 2,
+        "PERIGO": 0,
+        "ABSTEM": 2
+      }
+    },
+    "sensitivityGlobal": {
+      "k": 9,
+      "n": 9,
+      "value": 1,
+      "wilson95": [
+        0.7008549515804559,
+        1
+      ]
+    },
+    "sensitivityConditional": {
+      "k": 9,
+      "n": 9,
+      "value": 1,
+      "wilson95": [
+        0.7008549515804559,
+        1
+      ]
+    },
+    "nonDetectionGlobal": {
+      "k": 0,
+      "n": 9,
+      "value": 0,
+      "wilson95": [
+        0,
+        0.2991450484195441
+      ]
+    },
+    "falseReassurance": {
+      "k": 0,
+      "n": 9,
+      "value": 0,
+      "wilson95": [
+        0,
+        0.2991450484195441
+      ]
+    },
+    "legitimateAlertRateRaw": {
+      "k": 0,
+      "n": 7,
+      "value": 0,
+      "wilson95": [
+        5.551115123125783e-17,
+        0.35433043506668743
+      ]
+    },
+    "legitimateAlertsInadequate": {
+      "k": 0,
+      "n": 7,
+      "value": 0,
+      "wilson95": [
+        5.551115123125783e-17,
+        0.35433043506668743
+      ]
+    },
+    "legitimateAlertsPreventiveAccepted": 0,
+    "specificityConditional": {
+      "k": 7,
+      "n": 7,
+      "value": 1,
+      "wilson95": [
+        0.6456695649333126,
+        1
+      ]
+    },
+    "legitimateOkRate": {
+      "k": 7,
+      "n": 7,
+      "value": 1,
+      "wilson95": [
+        0.6456695649333126,
+        1
+      ]
+    },
+    "perClass": {
+      "legitimo": {
+        "total": 7,
+        "adequate": {
+          "k": 7,
+          "n": 7,
+          "value": 1,
+          "wilson95": [
+            0.6456695649333126,
+            1
+          ]
+        },
+        "coverage": {
+          "k": 7,
+          "n": 7,
+          "value": 1,
+          "wilson95": [
+            0.6456695649333126,
+            1
+          ]
+        },
+        "abstention": {
+          "k": 0,
+          "n": 7,
+          "value": 0,
+          "wilson95": [
+            5.551115123125783e-17,
+            0.35433043506668743
+          ]
+        },
+        "abstentionAccepted": 0,
+        "abstentionNotAccepted": 0
+      },
+      "malicioso": {
+        "total": 9,
+        "adequate": {
+          "k": 9,
+          "n": 9,
+          "value": 1,
+          "wilson95": [
+            0.7008549515804559,
+            1
+          ]
+        },
+        "coverage": {
+          "k": 9,
+          "n": 9,
+          "value": 1,
+          "wilson95": [
+            0.7008549515804559,
+            1
+          ]
+        },
+        "abstention": {
+          "k": 0,
+          "n": 9,
+          "value": 0,
+          "wilson95": [
+            0,
+            0.2991450484195441
+          ]
+        },
+        "abstentionAccepted": 0,
+        "abstentionNotAccepted": 0
+      },
+      "ambiguo": {
+        "total": 4,
+        "adequate": {
+          "k": 4,
+          "n": 4,
+          "value": 1,
+          "wilson95": [
+            0.5101091635454027,
+            1
+          ]
+        },
+        "coverage": {
+          "k": 2,
+          "n": 4,
+          "value": 0.5,
+          "wilson95": [
+            0.15003898915214947,
+            0.8499610108478506
+          ]
+        },
+        "abstention": {
+          "k": 2,
+          "n": 4,
+          "value": 0.5,
+          "wilson95": [
+            0.15003898915214947,
+            0.8499610108478506
+          ]
+        },
+        "abstentionAccepted": 2,
+        "abstentionNotAccepted": 0
+      }
+    },
+    "ambiguousAdequacy": {
+      "k": 4,
+      "n": 4,
+      "value": 1,
+      "wilson95": [
+        0.5101091635454027,
+        1
+      ]
+    },
+    "exactAccuracy": {
+      "k": 18,
+      "n": 20,
+      "value": 0.9,
+      "wilson95": [
+        0.6989663547715128,
+        0.9721335187862319
+      ]
+    },
+    "acceptableAccuracy": {
+      "k": 20,
+      "n": 20,
+      "value": 1,
+      "wilson95": [
+        0.8388748419471806,
+        1
+      ]
+    },
+    "agreement": {
+      "provenance": {
+        "all": {
+          "k": 20,
+          "n": 20,
+          "value": 1,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "applicable": {
+          "k": 14,
+          "n": 14,
+          "value": 1,
+          "wilson95": [
+            0.7846891972623643,
+            1
+          ]
+        }
+      },
+      "codeLookup": {
+        "all": {
+          "k": 20,
+          "n": 20,
+          "value": 1,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "applicable": {
+          "k": 4,
+          "n": 4,
+          "value": 1,
+          "wilson95": [
+            0.5101091635454027,
+            1
+          ]
+        }
+      },
+      "messageComparison": {
+        "all": {
+          "k": 20,
+          "n": 20,
+          "value": 1,
+          "wilson95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "applicable": {
+          "k": 4,
+          "n": 4,
+          "value": 1,
+          "wilson95": [
+            0.5101091635454027,
+            1
+          ]
+        }
+      },
+      "seIndicatorsExactSet": {
+        "k": 20,
+        "n": 20,
+        "value": 1,
+        "wilson95": [
+          0.8388748419471806,
+          1
+        ]
+      },
+      "seIndicatorsMicro": {
+        "tp": 17,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "k": 17,
+          "n": 17,
+          "value": 1,
+          "wilson95": [
+            0.8156818649911483,
+            1
+          ]
+        },
+        "recall": {
+          "k": 17,
+          "n": 17,
+          "value": 1,
+          "wilson95": [
+            0.8156818649911483,
+            1
+          ]
+        }
+      },
+      "txRisk": {
+        "k": 6,
+        "n": 6,
+        "value": 1,
+        "wilson95": [
+          0.6096657120978346,
+          1
+        ]
+      },
+      "txFunction": {
+        "k": 6,
+        "n": 6,
+        "value": 1,
+        "wilson95": [
+          0.6096657120978346,
+          1
+        ]
+      }
+    }
+  }
+}

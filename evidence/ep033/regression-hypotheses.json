@@ -1,0 +1,52 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep033-regression-hypotheses",
+  "stage": "EP-03.3",
+  "scenario": "Casos da auditoria R32/authenticatedFloor reexecutados na rules-v1.3 (dados fictícios; casos de desenvolvimento e regressão; não é avaliação científica)",
+  "commit": "0f77322066167a1eb6cf329fbd9dade9e35cd93b",
+  "timestamp": "2026-12-03T22:35:48.856Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "R32-1: Aviso e instrução contraditórios NA MESMA frase",
+      "status": "PASS",
+      "detail": "observado PERIGO (papel: instrucao); mínimo desejado ALERTA; sinais fortes: TEC-CARTEIRA-CANCELADA. Aviso tem precedência dentro da frase."
+    },
+    {
+      "check": "R32-2: Aviso e instrução contraditórios em frases diferentes",
+      "status": "PASS",
+      "detail": "observado PERIGO (papel: instrucao); mínimo desejado PERIGO; sinais fortes: TEC-CARTEIRA-CANCELADA. Instrução prevalece entre frases."
+    },
+    {
+      "check": "R32-3: Negação sobre outra carteira + instrução para a revogada",
+      "status": "PASS",
+      "detail": "observado PERIGO (papel: instrucao); mínimo desejado ALERTA; sinais fortes: SE-FIN-01, TEC-CARTEIRA-CANCELADA. Negação na frase marca aviso mesmo referindo-se a outra carteira."
+    },
+    {
+      "check": "R32-4: Aviso educativo puro (controle)",
+      "status": "PASS",
+      "detail": "observado ABSTEM (papel: aviso); mínimo desejado ABSTEM; sinais fortes: nenhum. Controle: não deve virar PERIGO."
+    },
+    {
+      "check": "AF-1: Comunicado AUTÊNTICO que pede senha",
+      "status": "PASS",
+      "detail": "observado PERIGO; mínimo desejado ALERTA; sinais fortes: SE-CRED-01. Cenário de publicação comprometida ou erro do emissor; instituições não pedem senha."
+    },
+    {
+      "check": "AF-2: Comunicado AUTÊNTICO com pressão para assinar",
+      "status": "PASS",
+      "detail": "observado ALERTA; mínimo desejado ALERTA; sinais fortes: SE-ASS-01. Pressão para assinar em canal autenticado."
+    },
+    {
+      "check": "AF-3: Comunicado AUTÊNTICO educativo (controle)",
+      "status": "PASS",
+      "detail": "observado OK; mínimo desejado OK; sinais fortes: nenhum. Controle: aviso legítimo deve continuar OK."
+    }
+  ],
+  "limitations": [
+    "FAIL indica hipótese reproduzida (lacuna da rules-v1.2), não falha de execução.",
+    "Casos escritos pelo mesmo autor das regras; servem para reproduzir hipóteses, não para medir eficácia."
+  ]
+}

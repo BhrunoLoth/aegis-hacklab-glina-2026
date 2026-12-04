@@ -1,0 +1,62 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "sepolia-providers",
+  "stage": "SEPOLIA-READINESS",
+  "scenario": "Conferência somente leitura dos provedores RPC candidatos da Sepolia (nenhuma transação transmitida)",
+  "commit": "708a59bf418d92da2fc483b0725980b0ecda2b81",
+  "timestamp": "2026-12-04T09:12:40.836Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "ethereum-sepolia-rpc.publicnode.com: chainId",
+      "status": "PASS",
+      "detail": "11155111 (263 ms)"
+    },
+    {
+      "check": "ethereum-sepolia-rpc.publicnode.com: bloco atual e bloco finalizado",
+      "status": "PASS",
+      "detail": "atual 12268615; finalizado 12268563; distância 52 blocos"
+    },
+    {
+      "check": "ethereum-sepolia-rpc.publicnode.com: preço do gás",
+      "status": "PASS",
+      "detail": "0.000 gwei"
+    },
+    {
+      "check": "ethereum-sepolia-rpc.publicnode.com: saldo da carteira dedicada",
+      "status": "PASS",
+      "detail": "50000000000000000 wei"
+    },
+    {
+      "check": "ethereum-sepolia-rpc.publicnode.com: eth_call disponível",
+      "status": "PASS",
+      "detail": "ok"
+    },
+    {
+      "check": "ethereum-sepolia-rpc.publicnode.com: CORS para o navegador",
+      "status": "PASS",
+      "detail": "resposta: allow-origin=*; preflight: HTTP 204; allow-origin=*; allow-headers=content-type"
+    },
+    {
+      "check": "ethereum-sepolia-rpc.publicnode.com: limites anunciados",
+      "status": "PASS",
+      "detail": "nenhum cabeçalho de limite anunciado (conferir termos do provedor)"
+    },
+    {
+      "check": "eth-sepolia.g.alchemy.com/v2/…: disponibilidade",
+      "status": "FAIL",
+      "detail": "HTTP 429 sem JSON-RPC (limite de requisições: chave compartilhada esgotada)"
+    },
+    {
+      "check": "1rpc.io/…: disponibilidade",
+      "status": "FAIL",
+      "detail": "The operation was aborted due to timeout"
+    }
+  ],
+  "limitations": [
+    "Instantâneo único: disponibilidade e limites variam.",
+    "Termos de uso conferidos separadamente (documentação do provedor), não por esta consulta."
+  ]
+}

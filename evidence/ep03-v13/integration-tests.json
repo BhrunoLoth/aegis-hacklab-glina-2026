@@ -1,0 +1,330 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "v13-integration-tests",
+  "stage": "EVAL-V13-INTEGRATION",
+  "scenario": "Integração do contrato aegis-eval-v13/1.0 e emenda 1.2, testada só com fixtures artificiais; logs TAP completos em evidence/ep03-v13/logs/",
+  "commit": "e57583977e84a66a2124136b5af48bbb18f07c99",
+  "timestamp": "2026-12-04T14:23:02.555Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "suíte completa",
+      "status": "PASS",
+      "detail": "437/437"
+    },
+    {
+      "check": "testes v13 (contrato, integração, congelamento)",
+      "status": "PASS",
+      "detail": "54/54"
+    },
+    {
+      "check": "o conjunto artificial de 120 linhas passa em todas as camadas (inclui ledgers)",
+      "status": "PASS"
+    },
+    {
+      "check": "o schema integrado é exatamente o recebido no pacote (sha256 conferido no manifesto modelo)",
+      "status": "PASS"
+    },
+    {
+      "check": "v13: controle positivo e hash do schema recebido",
+      "status": "PASS"
+    },
+    {
+      "check": "BOM, CRLF, LF final ausente, linha vazia interna e UTF-8 inválido são recusados",
+      "status": "PASS"
+    },
+    {
+      "check": "chave JSON duplicada e NaN são recusados pelo parser estrito (sem correção automática)",
+      "status": "PASS"
+    },
+    {
+      "check": "v13: transporte e JSON estrito",
+      "status": "PASS"
+    },
+    {
+      "check": "aceita os cinco tipos e as quatro formas de função (inclui nula)",
+      "status": "PASS"
+    },
+    {
+      "check": "recusa campo extra, enum fora da lista, chave obrigatória ausente, params incompletos ou inesperados, tx fora de transação e saída preferida fora das aceitáveis",
+      "status": "PASS"
+    },
+    {
+      "check": "v13: estrutura (espelho do schema)",
+      "status": "PASS"
+    },
+    {
+      "check": "comunicado autêntico com message_text só de espaço",
+      "status": "PASS"
+    },
+    {
+      "check": "amount ABI acima de 2^256−1",
+      "status": "PASS"
+    },
+    {
+      "check": "value do envelope: acima de 2^256−1, mais de 78 dígitos ou não canônico",
+      "status": "PASS"
+    },
+    {
+      "check": "v13: ressalvas da auditoria independente (passam no schema, falham na semântica)",
+      "status": "PASS"
+    },
+    {
+      "check": "gabarito ABI comparado com decodificação independente dos dados",
+      "status": "PASS"
+    },
+    {
+      "check": "cenário × verdade documental, ambíguo com as quatro saídas, autoria e família que codifica classe",
+      "status": "PASS"
+    },
+    {
+      "check": "v13: coerência do gabarito e regras semânticas",
+      "status": "PASS"
+    },
+    {
+      "check": "IDs extremos válidos; duplicata de ID, entrada repetida com ordem de propriedades distinta e linha a menos são recusadas",
+      "status": "PASS"
+    },
+    {
+      "check": "classe ou cota inválida rejeita o conjunto inteiro",
+      "status": "PASS"
+    },
+    {
+      "check": "referências de auditoria precisam resolver nos ledgers privados",
+      "status": "PASS"
+    },
+    {
+      "check": "v13: conjunto e cotas",
+      "status": "PASS"
+    },
+    {
+      "check": "o modelo MODELO_NAO_SELADO do pacote bloqueia o modo final",
+      "status": "PASS"
+    },
+    {
+      "check": "manifesto artificial completo passa; hash do conjunto ou da autorização divergente recusa",
+      "status": "PASS"
+    },
+    {
+      "check": "v13: manifesto e autorização destacada",
+      "status": "PASS"
+    },
+    {
+      "check": "congelamento v2 preservado: o manifesto v2 confere com o conteúdo da tag eval-v13-executor-frozen-v2 (29 arquivos)",
+      "status": "PASS"
+    },
+    {
+      "check": "congelamento v3 (candidato, registro de referência aprovado) confere com a árvore",
+      "status": "PASS"
+    },
+    {
+      "check": "congelamento anterior (eval-v13-executor-frozen) continua íntegro; rules-v1.3 e executor original intactos",
+      "status": "PASS"
+    },
+    {
+      "check": "manifesto v2 detecta adulteração de um arquivo congelado",
+      "status": "PASS"
+    },
+    {
+      "check": "o conjunto artificial de 120 linhas passa em todas as camadas (inclui ledgers)",
+      "status": "PASS"
+    },
+    {
+      "check": "o schema integrado é exatamente o recebido no pacote (sha256 conferido no manifesto modelo)",
+      "status": "PASS"
+    },
+    {
+      "check": "v13: controle positivo e hash do schema recebido",
+      "status": "PASS"
+    },
+    {
+      "check": "BOM, CRLF, LF final ausente, linha vazia interna e UTF-8 inválido são recusados",
+      "status": "PASS"
+    },
+    {
+      "check": "chave JSON duplicada e NaN são recusados pelo parser estrito (sem correção automática)",
+      "status": "PASS"
+    },
+    {
+      "check": "v13: transporte e JSON estrito",
+      "status": "PASS"
+    },
+    {
+      "check": "aceita os cinco tipos e as quatro formas de função (inclui nula)",
+      "status": "PASS"
+    },
+    {
+      "check": "recusa campo extra, enum fora da lista, chave obrigatória ausente, params incompletos ou inesperados, tx fora de transação e saída preferida fora das aceitáveis",
+      "status": "PASS"
+    },
+    {
+      "check": "v13: estrutura (espelho do schema)",
+      "status": "PASS"
+    },
+    {
+      "check": "comunicado autêntico com message_text só de espaço",
+      "status": "PASS"
+    },
+    {
+      "check": "amount ABI acima de 2^256−1",
+      "status": "PASS"
+    },
+    {
+      "check": "value do envelope: acima de 2^256−1, mais de 78 dígitos ou não canônico",
+      "status": "PASS"
+    },
+    {
+      "check": "v13: ressalvas da auditoria independente (passam no schema, falham na semântica)",
+      "status": "PASS"
+    },
+    {
+      "check": "gabarito ABI comparado com decodificação independente dos dados",
+      "status": "PASS"
+    },
+    {
+      "check": "cenário × verdade documental, ambíguo com as quatro saídas, autoria e família que codifica classe",
+      "status": "PASS"
+    },
+    {
+      "check": "v13: coerência do gabarito e regras semânticas",
+      "status": "PASS"
+    },
+    {
+      "check": "IDs extremos válidos; duplicata de ID, entrada repetida com ordem de propriedades distinta e linha a menos são recusadas",
+      "status": "PASS"
+    },
+    {
+      "check": "classe ou cota inválida rejeita o conjunto inteiro",
+      "status": "PASS"
+    },
+    {
+      "check": "referências de auditoria precisam resolver nos ledgers privados",
+      "status": "PASS"
+    },
+    {
+      "check": "v13: conjunto e cotas",
+      "status": "PASS"
+    },
+    {
+      "check": "o modelo MODELO_NAO_SELADO do pacote bloqueia o modo final",
+      "status": "PASS"
+    },
+    {
+      "check": "manifesto artificial completo passa; hash do conjunto ou da autorização divergente recusa",
+      "status": "PASS"
+    },
+    {
+      "check": "v13: manifesto e autorização destacada",
+      "status": "PASS"
+    },
+    {
+      "check": "a visão de classificação contém só id, input_type e input (cópia congelada)",
+      "status": "PASS"
+    },
+    {
+      "check": "o caminho de inferência não referencia campos de gabarito (inspeção do código)",
+      "status": "PASS"
+    },
+    {
+      "check": "mudar só rótulo, gabarito, aceitáveis, dificuldade, estrato, justificativa, proveniência e revisão não altera predição nem motivos",
+      "status": "PASS"
+    },
+    {
+      "check": "isolamento do gabarito",
+      "status": "PASS"
+    },
+    {
+      "check": "J2: carteira reconhecida com alerta só no legado; código sozinho fora de T; autêntico com alerta em J2_comunicado; autêntico perigoso com OK no denominador ponta a ponta",
+      "status": "PASS"
+    },
+    {
+      "check": "J1 com trim; J3 lexical registra negação e citação como hits, sem leitura humana",
+      "status": "PASS"
+    },
+    {
+      "check": "avisos educativos: B = P + F sobre |E|, com aceitos e inadequados separados",
+      "status": "PASS"
+    },
+    {
+      "check": "transações: caixa e zeros iniciais equivalem; função errada e argumento ausente falham; nulo/nulo contado à parte",
+      "status": "PASS"
+    },
+    {
+      "check": "n = 0 é não aplicável; denominador efetivo < 5 é descritivo; partição P1/P2/ABSTEM soma os maliciosos",
+      "status": "PASS"
+    },
+    {
+      "check": "paridade: as 16 métricas históricas e os diagnósticos da 1.1 são idênticos aos executores anteriores",
+      "status": "PASS"
+    },
+    {
+      "check": "emendas metodológicas (protocolo 1.2)",
+      "status": "PASS"
+    },
+    {
+      "check": "conclusão com recibo; repetição, hash trocado (reserialização) e mesmo conjunto noutra campanha são recusados",
+      "status": "PASS"
+    },
+    {
+      "check": "concorrência: duas execuções simultâneas → uma recusada pela trava exclusiva",
+      "status": "PASS"
+    },
+    {
+      "check": "concorrência entre processos: dois processos Node disputam a trava; exatamente um conclui",
+      "status": "PASS"
+    },
+    {
+      "check": "falha técnica: lote inteiro invalidado; no máximo três inícios",
+      "status": "PASS"
+    },
+    {
+      "check": "queda após INICIADA ou após as métricas: estado órfão bloqueia até auditoria; a auditoria consome a tentativa",
+      "status": "PASS"
+    },
+    {
+      "check": "queda após a saída sem recibo: sem prova inequívoca, bloqueia; queda após o recibo: reconcilia sem reclassificar e recusa repetição",
+      "status": "PASS"
+    },
+    {
+      "check": "execução única e recuperação",
+      "status": "PASS"
+    },
+    {
+      "check": "pré-condições metodológicas reais pendentes recusam ANTES de abrir a campanha (nenhuma tentativa consumida)",
+      "status": "PASS"
+    },
+    {
+      "check": "sem confirmação literal, recusado",
+      "status": "PASS"
+    },
+    {
+      "check": "com manifesto selado e autorização artificiais, o registro de referência NÃO aprovado bloqueia (e a recusa vai ao journal)",
+      "status": "PASS"
+    },
+    {
+      "check": "modo final bloqueado",
+      "status": "PASS"
+    },
+    {
+      "check": "congelamento v2 preservado (conteúdo da tag)",
+      "status": "PASS",
+      "detail": "29 arquivos; divergentes: 0"
+    },
+    {
+      "check": "congelamento v3 candidato (árvore)",
+      "status": "PASS",
+      "detail": "33 arquivos; divergentes: 0"
+    },
+    {
+      "check": "congelamento anterior e rules-v1.3",
+      "status": "PASS",
+      "detail": "eval-v13-executor-frozen e 14 hashes da v1.3"
+    }
+  ],
+  "limitations": [
+    "Somente fixtures artificiais descartáveis; nenhum caso reservado foi criado, recebido ou executado.",
+    "Geração e execução final dependem de decisões posteriores e distintas do participante."
+  ]
+}

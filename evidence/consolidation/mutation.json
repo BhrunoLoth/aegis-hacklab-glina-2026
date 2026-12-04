@@ -1,0 +1,228 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "consolidation-mutation",
+  "stage": "NEXT-GEN-CONSOLIDATION",
+  "scenario": "Mutação de controles: verificador, WriteAuthorization, Transaction Guard, Human Shield e síntese (execução com rules-v1.3)",
+  "commit": "cc7cabd823256a1540200019c3e6a549278f83e1",
+  "timestamp": "2026-12-03T23:34:32.984Z",
+  "tools": {
+    "node": "24.16.0",
+    "runner": "node:test"
+  },
+  "results": [
+    {
+      "check": "mutação detectada: ignorar autoridade fixada",
+      "status": "PASS",
+      "detail": "5 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: ignorar separação de chaves",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: ignorar hash do manifesto",
+      "status": "PASS",
+      "detail": "4 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: ignorar rollback por checkpoint",
+      "status": "PASS",
+      "detail": "3 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: ignorar conflito de mesma versão",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: ignorar expiração do registro",
+      "status": "PASS",
+      "detail": "2 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: ignorar emissão no futuro",
+      "status": "PASS",
+      "detail": "2 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: ignorar ids duplicados",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: ignorar limite de bytes",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: correspondência frouxa no lugar de igualdade exata",
+      "status": "PASS",
+      "detail": "25 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: ignorar coerência das entradas",
+      "status": "PASS",
+      "detail": "3 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: ignorar divergência de texto do comunicado",
+      "status": "PASS",
+      "detail": "3 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: ignorar finalidade da carteira",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: WriteAuthorization: ignorar assinante",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: WriteAuthorization: ignorar digest recalculado",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: WriteAuthorization: ignorar expiração",
+      "status": "PASS",
+      "detail": "2 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: revogação não prevalece",
+      "status": "PASS",
+      "detail": "3 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: Tx: approve ilimitado sempre baixo",
+      "status": "PASS",
+      "detail": "2 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: Tx: ignorar teto do spender",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: Tx: contrato desconhecido aceito",
+      "status": "PASS",
+      "detail": "5 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: Shield: ignorar negação em avisos de segurança",
+      "status": "PASS",
+      "detail": "4 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.1 S1: envenenamento ignorado no Transaction Guard",
+      "status": "PASS",
+      "detail": "3 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.1 S2: terceiro → próprio remetente volta a PERIGO",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.1 S3: carteira não registrada em mensagem sem alerta",
+      "status": "PASS",
+      "detail": "3 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.1 S4: vocabulário de OTP/código por SMS removido",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.1 S5: pedido de assinatura em operação indeterminada ignorado",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.1 C1: equivalência de apresentação desligada",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.2 R31: piso de conteúdo autêntico desligado",
+      "status": "PASS",
+      "detail": "3 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.2 R31: mensagem idêntica ao comunicado volta a tranquilizar",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.2: carteira reconhecida neutraliza pressão no contexto",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.2: aviso educativo tratado como instrução",
+      "status": "PASS",
+      "detail": "8 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.2: carteira cancelada sem contexto vira menção irrelevante",
+      "status": "PASS",
+      "detail": "3 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.3 P1: negação de outra entidade volta a neutralizar (sem divisão por cláusula)",
+      "status": "PASS",
+      "detail": "3 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.3 P1: verbo negado conta como instrução",
+      "status": "PASS",
+      "detail": "3 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.3 P1: contradição tratada como aviso",
+      "status": "PASS",
+      "detail": "2 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.3 P2: segredo em comunicado autêntico ignorado",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.3 P2: pressão para assinar em comunicado autêntico ignorada",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.3 P2: login em canal oficial tratado como compartilhamento",
+      "status": "PASS",
+      "detail": "2 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: v1.1 C3: descrição de golpe de terceiros não reconhecida",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: Shield: ignorar exigência de verbo de pedido",
+      "status": "PASS",
+      "detail": "2 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: Síntese: comunicado revogado vira OK",
+      "status": "PASS",
+      "detail": "1 teste(s) falharam com o controle desligado"
+    },
+    {
+      "check": "mutação detectada: Síntese: indício alto em mensagem ignorado",
+      "status": "PASS",
+      "detail": "4 teste(s) falharam com o controle desligado"
+    }
+  ],
+  "limitations": [
+    "Mutações escolhidas manualmente para controles críticos; não é cobertura exaustiva de mutação.",
+    "rules-v1.3 não foi avaliada em conjunto independente; os casos da auditoria R32/AF são de desenvolvimento e regressão."
+  ]
+}

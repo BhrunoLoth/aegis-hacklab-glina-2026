@@ -1,0 +1,106 @@
+{
+  "schema": "aegis.sepolia-deployment/v1",
+  "network": {
+    "name": "sepolia",
+    "chainId": 11155111
+  },
+  "label": "Rede de teste pública Sepolia: ativos e contas fictícios; ETH de teste sem valor",
+  "commit": "73c41bb81e78c5048c39a4ef6f218efb23ecb784",
+  "timestamp": "2026-12-04T10:03:34.564Z",
+  "publisher": "0xE35e8994f7A93b726Bb34c579e5794a434621DB8",
+  "institution": "0xb9D88210F17A89697C53fA9dDd2e3d0eD45950e3",
+  "anchored": {
+    "registryVersion": 5,
+    "manifestHash": "0xf583a27084bcbeb9bf68710e6d11b74a9c4802036e989e93d2ca7eba563a08a7"
+  },
+  "compiler": "0.8.30+commit.73712a01",
+  "creationKeccak": {
+    "registry": "0x135892033339d2ccbfc92cdf22893b1fc90c197a05fe71a5c4a3230fb9c695c0",
+    "referenceToken": "0x98cf9490573637d2a5ab92fc2a6a62a120af020bc69408360313195a05ff8cd1"
+  },
+  "finalityPolicy": "3 confirmações para cada envio; atualidade conferida no bloco 'finalized'",
+  "finalizedBlockAtVerification": "12268785",
+  "providers": [
+    "ethereum-sepolia-rpc.publicnode.com"
+  ],
+  "operations": [
+    {
+      "id": "deploy-registry",
+      "what": "Implantar AegisTrustRegistry (instituição = raiz de confiança de demonstração; publicador = carteira dedicada)",
+      "txHash": "0xa2bc66fa520edcc9e6f377e82cbd4476c5b8cac34778f0315c920c0025da8ade",
+      "status": "success",
+      "blockNumber": "12268751",
+      "gasUsed": "6032012",
+      "effectiveGasPrice": "407795",
+      "contract": "0xaa58feb4308c0939cd6a2a4a9cd8fc43ed2fbf4f",
+      "runtimeCodeKeccak256": "0x6552cf505d0e5a4e2c2f7a8e48cf5cfbb2c0992c33181a0b85577eca1eb1f2fb"
+    },
+    {
+      "id": "publish-v5",
+      "what": "Ancorar o registro de demonstração v5 (assinatura institucional já existente no anchor.json)",
+      "txHash": "0x821e65a5aa6fe2a4e7dd327301c597effa31b32bc20517869b1b8b40f5f225ae",
+      "status": "success",
+      "blockNumber": "12268754",
+      "gasUsed": "470047",
+      "effectiveGasPrice": "389992"
+    },
+    {
+      "id": "deploy-token",
+      "what": "Implantar AegisReferenceToken fictício (5.000 aBRL-REF para a carteira dedicada)",
+      "txHash": "0xe83045ed74d577cc3ad6360842699ac94cc33ef0df3be4c3de893d1b1c15b562",
+      "status": "success",
+      "blockNumber": "12268758",
+      "gasUsed": "2547502",
+      "effectiveGasPrice": "374925",
+      "contract": "0x0f7486a57d6968ef3de243a504661f99da49d20c",
+      "runtimeCodeKeccak256": "0x4bdde78819d679349f0c430099df373a7a570619ffdc926c0e47bbed715fcc01"
+    },
+    {
+      "id": "approve-unlimited",
+      "what": "approve ilimitado para spender fictício (autoriza, não movimenta)",
+      "txHash": "0xee650e60c50b31f11c79f38f279290ed6020a616d58b7a78ae64fedea0ecdd5c",
+      "status": "success",
+      "blockNumber": "12268761",
+      "gasUsed": "128186",
+      "effectiveGasPrice": "359041"
+    },
+    {
+      "id": "approve-zero",
+      "what": "approve(0): revogação da permissão",
+      "txHash": "0x9786c99ba2770699de1e4b9f55b8dc207407f763baed386ff5bb59774bda0bbb",
+      "status": "success",
+      "blockNumber": "12268764",
+      "gasUsed": "23906",
+      "effectiveGasPrice": "335636"
+    },
+    {
+      "id": "transfer",
+      "what": "transfer de 1.500 aBRL-REF para destinatário fictício",
+      "txHash": "0x19d5c58676a86e29fbe968bda1d9fae0786626f7cff293492bddac7fbeb5c5a7",
+      "status": "success",
+      "blockNumber": "12268767",
+      "gasUsed": "140495",
+      "effectiveGasPrice": "315928"
+    }
+  ],
+  "freshness": {
+    "label": "Atualidade consultada no contrato AegisTrustRegistry: vale para a rede, o bloco e a política informados; não é frescor absoluto.",
+    "signedRegistry": "VALIDO",
+    "anchor": "CONFIRMADA",
+    "freshness": "VERSAO_CORRENTE_OBSERVADA",
+    "reasons": [],
+    "observed": {
+      "chainId": "11155111",
+      "contract": "0xaa58feb4308C0939cD6a2A4a9cD8FC43ED2fbF4f",
+      "block": "12268785",
+      "finality": {
+        "mode": "finalized"
+      },
+      "currentVersion": 5,
+      "currentDigest": "0xf583a27084bcbeb9bf68710e6d11b74a9c4802036e989e93d2ca7eba563a08a7",
+      "providers": [
+        "ethereum-sepolia-rpc.publicnode.com"
+      ]
+    }
+  }
+}

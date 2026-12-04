@@ -1,0 +1,2692 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-03T08:57:01.457Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "aegis-generate-sbom",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "aegis-d10",
+      "version": "0.0.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@adraffy/ens-normalize",
+      "name": "@adraffy/ens-normalize",
+      "version": "1.11.1",
+      "purl": "pkg:npm/%40adraffy/ens-normalize@1.11.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9e1081577aae1207acb9fedceca61fa5eaea492d784fc6d8baf27c3dc2c9a7ace7919a4573402e5b8a81b6bf1e295c8f3deffc452afbb2094258f53979ac7029"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@adraffy/ens-normalize"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/aix-ppc64",
+      "name": "@esbuild/aix-ppc64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/aix-ppc64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5c4c5c3be76f2cabd5b4d4e26d24c17a3d4d0806da1a15a7f56c3564fc7cd2ab1a8613c57bff238163f421c84d7b41771f0914ee7f1e8e11fc6e3a27aa1b7c99"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/aix-ppc64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/android-arm",
+      "name": "@esbuild/android-arm",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/android-arm@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9175e888f55519072721818e79aa2fc0e511a678830694aae00d37aa443e04c42ab461ba1d86a9df19def42d4ed72a384d1deac65097e48aaa997e9f168d8baa"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/android-arm"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/android-arm64",
+      "name": "@esbuild/android-arm64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/android-arm64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e587ca79e23ca967c16485febb6c590b76656f73acfe02d2dac6c428cf88e1939cb169874b658bcac09c4190c0151b250d45393a2ab8e207fa3d8375bc6c06e4"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/android-arm64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/android-x64",
+      "name": "@esbuild/android-x64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/android-x64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3b7f3b8ad7bb4b353209ccb72505f83f86cbb4403b6cb2e4c7e7acbdee491e7c987cd4f1715a57668f6385d07495328de38833b442d3754ee74bc36bd7a16cd5"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/android-x64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/darwin-arm64",
+      "name": "@esbuild/darwin-arm64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/darwin-arm64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9f82aa90e42badac4725c82333546fc1b8a07d028828956933bc69f8ab318b2512ad17485e7b7bdd586b3c0c747d5e388607e62152a3c4c37d275b798f249593"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/darwin-arm64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/darwin-x64",
+      "name": "@esbuild/darwin-x64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/darwin-x64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "baaeacb885983f7eeacc675d04a3f0e501103e2e8788b1ac3bb5269297f2698350dc3fab37ac3a59fc07fa7baa7065d6bdac06c31384ae83b86069c587de5acf"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/darwin-x64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/freebsd-arm64",
+      "name": "@esbuild/freebsd-arm64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/freebsd-arm64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9fe234053491228cbe77a44f2a7115c2a979530049a25cadbd8e2600e204268aca96a80f208f22c7ab25555adf6794e78fb825219be5a3295b07f1093cc5845f"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/freebsd-arm64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/freebsd-x64",
+      "name": "@esbuild/freebsd-x64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/freebsd-x64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "efc5c94c992f3ecd24cf6c3ad77d353c98d797883bab726a898319fccff2548ef710706b0914e0921bbda2a1bbbcfaaaf9aff269d116f1a0fe6a02a5939c6b9a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/freebsd-x64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/linux-arm",
+      "name": "@esbuild/linux-arm",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/linux-arm@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5e50e7bb6ab9ca8a9e9acfb16b2eb0480720f430c3ecaf512ca64404e3199b7724369241bce5f6d2d49f6f2f0a7ebae120d0f2bfd57661564a63f4a9a06248f3"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/linux-arm"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/linux-arm64",
+      "name": "@esbuild/linux-arm64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/linux-arm64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a56e000b43f78adf1cedda3d315338a79d45cc7cdd33f4d9adeaeeae045c1c9d964dad55435088ab5f319dc7e9049c38a23922659aca5b6c8805604ff768fa52"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/linux-arm64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/linux-ia32",
+      "name": "@esbuild/linux-ia32",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/linux-ia32@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0986e78fbf07b08780f8386050a80509fbcdb131c584c32b8a752b319a435c95ca37c4f75d589367ffb0b47795c44598f1ec12cd314dfa74664b03b6b5968b51"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/linux-ia32"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/linux-loong64",
+      "name": "@esbuild/linux-loong64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/linux-loong64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6eec2477c9eca61e11f9a8d1bf0d2a3391e36bf4d7428c37a6dcd63b611b1bf72a70890796846b76506d425b21c98193345bdf91f279b693cb5646380edb0f7d"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/linux-loong64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/linux-mips64el",
+      "name": "@esbuild/linux-mips64el",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/linux-mips64el@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "655ca46c3ca4ef9d7d57088d6fd2dc8fd9bc5cceafe55f6e28fbeb10c92411e7557b07fed22b6485a869e070e98044578702d1a56172a6c19b1bf27cb3442324"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/linux-mips64el"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/linux-ppc64",
+      "name": "@esbuild/linux-ppc64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/linux-ppc64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0805e5f83b5df5452e25df2928a77087a30b9b7314322a8c3e6859ded4d25cfa9fc90def0e5e91e6165d67f918a232b8a1f5ed75f4afd6d16af17cd6c7785e35"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/linux-ppc64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/linux-riscv64",
+      "name": "@esbuild/linux-riscv64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/linux-riscv64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "19e5c27a3e0842d53507e4250d5f16fd146f6f32373bf4adb2cfbf6c25efe25665b3958646dbb66bedc9900de2e2a21494c5e970779b5a917c024261013a30b8"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/linux-riscv64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/linux-s390x",
+      "name": "@esbuild/linux-s390x",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/linux-s390x@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "dc7d707936193f1b7f58e841caccd06726d2f70e652b3527d450ccb2010285b1d64301d841045f071802719bcf8631df2b22632227afbcc98451ac09add63d0e"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/linux-s390x"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/linux-x64",
+      "name": "@esbuild/linux-x64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/linux-x64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e314d9af5154992a105b85c85a68addedcd0ad44d933e3773f45d5f3144e298179d177c8ef178ef74fb56d9bcdc3122e7d0f610d0551247e588603d517c03f1d"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/linux-x64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/netbsd-arm64",
+      "name": "@esbuild/netbsd-arm64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/netbsd-arm64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b120134633de0c1837a5d807a107e8601a1bd752a4d4519af65ba2e51207642a029096bd40a96f977fef2b3daeb02998623b3bca6251ff6367b2a7be1e3b799f"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/netbsd-arm64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/netbsd-x64",
+      "name": "@esbuild/netbsd-x64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/netbsd-x64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "96a9f3095fa633480800368a8a188283a89f81f5362f7879137deb35004dd58e0c6951a7cebcb39afbdfed41f1a6ba50744f21a6a2e8949f5197e4a42110e9cb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/netbsd-x64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/openbsd-arm64",
+      "name": "@esbuild/openbsd-arm64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/openbsd-arm64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "00bdaa2482c7ee5363ac3982403bddc4c7c0508bfc28c3593afaf0010f22f3ffe7b4bf457e584ec8c27c39948c05bf3f0165dedffe6fe52db4cb7cc2a1958aa1"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/openbsd-arm64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/openbsd-x64",
+      "name": "@esbuild/openbsd-x64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/openbsd-x64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "42d8ae3f2b5c851c82e2bc142a17b125d40abc3b99ea15a5a22de282a3d03542424b5feff4488edd44ce5d1e80dc5a0ca387e700a6d625da9a23084ece1f2a13"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/openbsd-x64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/openharmony-arm64",
+      "name": "@esbuild/openharmony-arm64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/openharmony-arm64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5a48580e6a538cbbc6952700d6bc234549a197893ca174777086eda969842e053f7457871e51259710ef75670d255f6b6f309ec41e6fcfc82d35ec162e0093ed"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/openharmony-arm64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/sunos-x64",
+      "name": "@esbuild/sunos-x64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/sunos-x64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "18f3129133ad327bf653617c8317b8228eaa995b3e60aca9f37d84b6aab1af48459e0997437af3c32b5e966dc6227ed3e15be245495fdec3a004e89376f69fee"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/sunos-x64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/win32-arm64",
+      "name": "@esbuild/win32-arm64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/win32-arm64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3c886112413db8f06579106b404269527ecc06789b6736c6cd858f998df1f98a1583ff79cdb8c1e02c4f3ce43c979b5860ce2631a0ad845f3fd4321f05043259"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/win32-arm64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/win32-ia32",
+      "name": "@esbuild/win32-ia32",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/win32-ia32@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "62625b7d396f53b49d9fd041fb83d1112e2807aa71812dfb30038d8fe841aff7295d2d5a04f297c4d9c36eef900963e3d28f5d832c5eabbf60e9ce4ff0a7ae60"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/win32-ia32"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@esbuild/win32-x64",
+      "name": "@esbuild/win32-x64",
+      "version": "0.28.2",
+      "purl": "pkg:npm/%40esbuild/win32-x64@0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e5e6e9c6bde758cceb2ffae7508ef9e4992e79ed1b1cbfc6ab459317d96f729bfbdf0029e5ebbc31f0548162bd6e15af6638fbc97f1eb5fffcb48f0d7b2ebde6"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@esbuild/win32-x64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@noble/ciphers",
+      "name": "@noble/ciphers",
+      "version": "1.3.0",
+      "purl": "pkg:npm/%40noble/ciphers@1.3.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d88d209c854fb5f9ccc3d79ef61d5d246eeda7cd7ef0e6f73896f732fdfbaf1e4be34fdbd22edd8e3095bc6395a9cf40108432bf2bb58baca929d170f11f2043"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@noble/ciphers"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@noble/curves",
+      "name": "@noble/curves",
+      "version": "1.9.0",
+      "purl": "pkg:npm/%40noble/curves@1.9.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ed80e55e234c74ed5865e1fab7f92fa291c76c8673971ac257d58ba8263a4217173a85e2342303a89220959f588f1e7ec3b0f3df44c84c5ae54e39d183bb0a12"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@noble/curves"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@noble/hashes",
+      "name": "@noble/hashes",
+      "version": "1.8.0",
+      "purl": "pkg:npm/%40noble/hashes@1.8.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8c2b3d95d77b370ce98170c87fa3f7f8dac787dfec0fa0907711f28d023e87feab0cda3cf32a41c71cf8e540ee647cfdaf7b4dcfb37f5489d256855db57108e0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@noble/hashes"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/edr",
+      "name": "@nomicfoundation/edr",
+      "version": "0.26.0",
+      "purl": "pkg:npm/%40nomicfoundation/edr@0.26.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "291b17b807a33f090e61fba84d8a4427322fce36eac17ac7704cd424229ed88e2acf7b99dbff6b634976e6b03ec8b7f8a063022a55dfb8e44a9b36475ac3d902"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/edr"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/edr-darwin-arm64",
+      "name": "@nomicfoundation/edr-darwin-arm64",
+      "version": "0.26.0",
+      "purl": "pkg:npm/%40nomicfoundation/edr-darwin-arm64@0.26.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1602b406652d5975fa2b5e88e358604bab37317c45c4c4566486cfd6259b2b360d48fda4e6e9186ad2e251665e7c205f9b692b2813219b444a13305cebea7e8f"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/edr-darwin-arm64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/edr-darwin-x64",
+      "name": "@nomicfoundation/edr-darwin-x64",
+      "version": "0.26.0",
+      "purl": "pkg:npm/%40nomicfoundation/edr-darwin-x64@0.26.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d7d251ebd44dfdecb9002546feaf3cbc0d88191112de9a953704e370fefc12473ffc0b717c1bb10f591344ab98bf98a47c01a18462a3cda91c08db7971743b96"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/edr-darwin-x64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/edr-linux-arm64-gnu",
+      "name": "@nomicfoundation/edr-linux-arm64-gnu",
+      "version": "0.26.0",
+      "purl": "pkg:npm/%40nomicfoundation/edr-linux-arm64-gnu@0.26.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a1002e2ac7d0133ad0ee946f091bebde76f9c532ffcf738393f4fd27aaabe86bc2b025fd2a3e4ebe9c9098261318992d5a1392796760dd5e771032d4e94f41cc"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/edr-linux-arm64-gnu"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/edr-linux-arm64-musl",
+      "name": "@nomicfoundation/edr-linux-arm64-musl",
+      "version": "0.26.0",
+      "purl": "pkg:npm/%40nomicfoundation/edr-linux-arm64-musl@0.26.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0f1e52c4ce11dd459a4913591234b643f0f30d24e18f7ded5a0dc8a6524f46c8ae38d2aa50aea9b870735cb167389a948d8cc8dcfeae472e315b35bc06305f73"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/edr-linux-arm64-musl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/edr-linux-x64-gnu",
+      "name": "@nomicfoundation/edr-linux-x64-gnu",
+      "version": "0.26.0",
+      "purl": "pkg:npm/%40nomicfoundation/edr-linux-x64-gnu@0.26.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f4c877362abf0b355039e6c1ebbcfe75516d96b41382076f4c3d15d61829ca30b54932835ead3a2732289256c26c3a0f5d7cd7b5e59af225219f08de078f423b"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/edr-linux-x64-gnu"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/edr-linux-x64-musl",
+      "name": "@nomicfoundation/edr-linux-x64-musl",
+      "version": "0.26.0",
+      "purl": "pkg:npm/%40nomicfoundation/edr-linux-x64-musl@0.26.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fc85fa0edf1844ea74957f1445c2e45ab8717532cc8bc799653769d4041fea11705b543bd9ea4a0abcfcea9b1c7f2855ad7df771c6168837b53e5c51150023e1"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/edr-linux-x64-musl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/edr-win32-x64-msvc",
+      "name": "@nomicfoundation/edr-win32-x64-msvc",
+      "version": "0.26.0",
+      "purl": "pkg:npm/%40nomicfoundation/edr-win32-x64-msvc@0.26.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "16a9e9a9fdb3e062b25c35aa25f0d8518c83b1692e2c227471d27bb7ddce4f70393e8a0d8b1b6923cba6f4733cc8792ac4f79e97d46ecbcbef70870111782823"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/edr-win32-x64-msvc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/hardhat-errors",
+      "name": "@nomicfoundation/hardhat-errors",
+      "version": "3.1.6",
+      "purl": "pkg:npm/%40nomicfoundation/hardhat-errors@3.1.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b69d210995aca391014b765e8a00ad12761e4f5f1a5feff8e9e39acbc85e20f47e962b0c1268b528a8f7cb89a63306435813612fb84ba907b0dc9db8dfcc49ab"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/hardhat-errors"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/hardhat-utils",
+      "name": "@nomicfoundation/hardhat-utils",
+      "version": "5.3.0",
+      "purl": "pkg:npm/%40nomicfoundation/hardhat-utils@5.3.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1419e49441918f218805c5f381a8b8abb1fa49d90c94c25e9cc3ccd622404dad265368062ff92da27d2a9c9c89dde95709463638c4fe71565b7a56cd4e33982a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/hardhat-utils"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/hardhat-vendored",
+      "name": "@nomicfoundation/hardhat-vendored",
+      "version": "3.0.4",
+      "purl": "pkg:npm/%40nomicfoundation/hardhat-vendored@3.0.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "44ef0eb63d45bd1bf12665f3931875bd3c0affe72a4953d82ea63a46b5a49b31c411cc67030005b0161d5bbc724c4c96fe955b49235dda0b376a819d1996a834"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/hardhat-vendored"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/hardhat-zod-utils",
+      "name": "@nomicfoundation/hardhat-zod-utils",
+      "version": "3.0.9",
+      "purl": "pkg:npm/%40nomicfoundation/hardhat-zod-utils@3.0.9",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2929535b1ea6bce1abd3a695b3744aa0d13e51576412c2ea30da5a939020fba66a92506cf9238f25e2e38f2b9772778191fed1c296bca9075348a0c9c770edf9"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/hardhat-zod-utils"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/solidity-analyzer",
+      "name": "@nomicfoundation/solidity-analyzer",
+      "version": "0.1.2",
+      "purl": "pkg:npm/%40nomicfoundation/solidity-analyzer@0.1.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ab89f7dbf14d288850df34061b0e42bcf17a193bc30a963021fedb118fdd65365b81f0ec1f28c9c144715097f7550bae263f9f0c8165e3e2a40556f0e047fa8c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/solidity-analyzer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/solidity-analyzer-darwin-arm64",
+      "name": "@nomicfoundation/solidity-analyzer-darwin-arm64",
+      "version": "0.1.2",
+      "purl": "pkg:npm/%40nomicfoundation/solidity-analyzer-darwin-arm64@0.1.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "25aa9c58f0d910d0af9befa51451a3ac377c9b1b5ff82b4b7763225ef30d4c10f7ddd0a89ed4d9f535844f0345c20ec94c94f943d1c479c1fb140f874d2b0853"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/solidity-analyzer-darwin-arm64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/solidity-analyzer-darwin-x64",
+      "name": "@nomicfoundation/solidity-analyzer-darwin-x64",
+      "version": "0.1.2",
+      "purl": "pkg:npm/%40nomicfoundation/solidity-analyzer-darwin-x64@0.1.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7d9366573b6b4970b4ddef5138d053f828a4b12798731235c25ceacabd0bee1b1094ad5fcd5f9fd3883626d43573f15eef8670755e9a40175de94c25d74e76b3"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/solidity-analyzer-darwin-x64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/solidity-analyzer-linux-arm64-gnu",
+      "name": "@nomicfoundation/solidity-analyzer-linux-arm64-gnu",
+      "version": "0.1.2",
+      "purl": "pkg:npm/%40nomicfoundation/solidity-analyzer-linux-arm64-gnu@0.1.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ddde78a1cfbd65506e07a9dba7cc07ca5938c61d0dd0673e6e4fbfb8969efab5206ce0704127ee1886c066dd70057b394449129b29c419cab1e83bada0ad2d3c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/solidity-analyzer-linux-arm64-gnu"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/solidity-analyzer-linux-arm64-musl",
+      "name": "@nomicfoundation/solidity-analyzer-linux-arm64-musl",
+      "version": "0.1.2",
+      "purl": "pkg:npm/%40nomicfoundation/solidity-analyzer-linux-arm64-musl@0.1.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "88325f476a9fe79be0b20ec1b496bb88f88502c61fd9dd13bffd01faf86d9c8d7afb07d07936cfeed7a8a246c6bc0a34789a3b68b2e6d317d2fc64e4bc722e70"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/solidity-analyzer-linux-arm64-musl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/solidity-analyzer-linux-x64-gnu",
+      "name": "@nomicfoundation/solidity-analyzer-linux-x64-gnu",
+      "version": "0.1.2",
+      "purl": "pkg:npm/%40nomicfoundation/solidity-analyzer-linux-x64-gnu@0.1.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f5d947300b79ff67295b2b89f5f40d3945c507fbe04853918358e98d7d4c87d849fcc7d95e50dd1d0f83a450acdf6664e69c5105bd3bc86bd21e4f7f7deccbfa"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/solidity-analyzer-linux-x64-gnu"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/solidity-analyzer-linux-x64-musl",
+      "name": "@nomicfoundation/solidity-analyzer-linux-x64-musl",
+      "version": "0.1.2",
+      "purl": "pkg:npm/%40nomicfoundation/solidity-analyzer-linux-x64-musl@0.1.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1b3cd579e2686f795fad2943290c366d127cac17fa98461a598fa05b42674c31c8340d2cda03d1e249b944b223d7179964e633e33470f8011e6202d1a81d8d5e"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/solidity-analyzer-linux-x64-musl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@nomicfoundation/solidity-analyzer-win32-x64-msvc",
+      "name": "@nomicfoundation/solidity-analyzer-win32-x64-msvc",
+      "version": "0.1.2",
+      "purl": "pkg:npm/%40nomicfoundation/solidity-analyzer-win32-x64-msvc@0.1.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "15d8e58b80c27051dbe1982ccf4b842576762bb5443bec39295bfb1e64fb58ed7488e0dd53d72c0b66b3e23ae112c46d891f467ddef81651b4358970d4131dc8"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@nomicfoundation/solidity-analyzer-win32-x64-msvc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@scure/base",
+      "name": "@scure/base",
+      "version": "1.2.6",
+      "purl": "pkg:npm/%40scure/base@1.2.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "83f9e6e458146bffcc0a3d60574f734c94da33a281007a8b37dd3b61542a7fbcc2e3df8370ee01d6ca38657d3b11fd744f0afa9eea98107f461208055c0e059a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@scure/base"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@scure/bip32",
+      "name": "@scure/bip32",
+      "version": "1.7.0",
+      "purl": "pkg:npm/%40scure/bip32@1.7.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1381455ff3777f807cd00296a7974fea8c3e7e50f52d0668ff0f149cb19864eebbe234ba62761e7a9c9c38e92cbfebcb3d2a60377e7080a832fb26df4dbd9233"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@scure/bip32"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@scure/bip39",
+      "name": "@scure/bip39",
+      "version": "1.6.0",
+      "purl": "pkg:npm/%40scure/bip39@1.6.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fa517405b2e224dc1595ebf878a7a5c355962da88a5f0eec4a5f13e85bc195691d5fef78686278a3c5e351d9728530a377c73e077293dc97d2f0fd1b2d1354e8"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@scure/bip39"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@sentry/core",
+      "name": "@sentry/core",
+      "version": "9.47.2",
+      "purl": "pkg:npm/%40sentry/core@9.47.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "59810fd991e44d030fec68397ebceb432d78ef94e72b942ff3082f1e24e535ead868404236901e5a3525b5381f090f076efd62ab88a771aecaaa69b2bfd80b9d"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@sentry/core"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@streamparser/json",
+      "name": "@streamparser/json",
+      "version": "0.0.26",
+      "purl": "pkg:npm/%40streamparser/json@0.0.26",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e3ae7decb34523e3057549f35f64095b099d4d176ad17543faf54d253b4657322b9c2ba11bda45a35380cdb341a9c8bc509824fd7e4a259e8b715fb2ecf4ee0d"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@streamparser/json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/@streamparser/json-node",
+      "name": "@streamparser/json-node",
+      "version": "0.0.26",
+      "purl": "pkg:npm/%40streamparser/json-node@0.0.26",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f4ec47de8c882dbc621f135f86f7d5a725a06a22c3c6b7962e4eadeb1752671265cca7225d178c37ac38e3afa5bbe720769271265c0da327c12cfb53ac250980"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/@streamparser/json-node"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/abitype",
+      "name": "abitype",
+      "version": "1.2.3",
+      "purl": "pkg:npm/abitype@1.2.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "39f7abe50527b9475316c051c0044ca1628e1f5343e5e870621277389fc140ef92b64c108c7c345f2561e2f0edb731c1ed038584f1dafe8e35dcf27cda053f4e"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/abitype"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/adm-zip",
+      "name": "adm-zip",
+      "version": "0.6.1",
+      "purl": "pkg:npm/adm-zip@0.6.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5f0ae36bc9f1f5ee68d8dd66cb80ec28278aa5dae7002cabd70b5b3f1043806ccaccac84f6446d04503c99695d23e455943ec205935663fc10dbec9dc0e47a91"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/adm-zip"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/ansi-colors",
+      "name": "ansi-colors",
+      "version": "4.1.3",
+      "purl": "pkg:npm/ansi-colors@4.1.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ffac3f0b6d4f9b503b6998ad948e4d8bfd89e8515037c8b50afcf79070010006f0f77bff365bca7553aacfb0825b3ff78affc9a6545210467cdd720e375e68bf"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/ansi-colors"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/ansi-regex",
+      "name": "ansi-regex",
+      "version": "5.0.1",
+      "purl": "pkg:npm/ansi-regex@5.0.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "aae2505e54d25062f62c7f52517a3c570b18e2ca1a9e1828e8b3529bce04d4b05c13cb373b4c29762473c91f73fd9649325316bf7eea38e6fda5d26531410a15"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/ansi-regex"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/chokidar",
+      "name": "chokidar",
+      "version": "5.0.0",
+      "purl": "pkg:npm/chokidar@5.0.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4d0326737c3ee40c63a4bf22222c1e6c5ef77510c5e1f04889e02a1a7f5118259a115c10e856f67067b7d589ecd11448ce28b982827563bc5b330a354f132997"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/chokidar"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/enquirer",
+      "name": "enquirer",
+      "version": "2.4.1",
+      "purl": "pkg:npm/enquirer@2.4.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ad1a8983fea0779dfc547bd1dcf4ab75105bff5572d987f31eacef6e11884290d12886b816057fe786f9435c584b138ec0abe35f0792dba13443e9c0330a76a5"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/enquirer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/env-paths",
+      "name": "env-paths",
+      "version": "4.0.0",
+      "purl": "pkg:npm/env-paths@4.0.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a713fc78bd92c30693462fca1d8c0b6178a70ecee02f78f115c0589847587d99995db6950ef769a5dd17054f2a573d37ac37ca64c5e0d6898709bb098d9accb3"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/env-paths"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/esbuild",
+      "name": "esbuild",
+      "version": "0.28.2",
+      "purl": "pkg:npm/esbuild@0.28.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1ca54b4bc76f208fb1a0a5bd926ab16d12ab9d61177c926bfc56618499a2a880747b4e7740d605a8e068b9330efe4e6c203e0cbc28940afbfc6fd338877db020"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/esbuild"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/ethereum-cryptography",
+      "name": "ethereum-cryptography",
+      "version": "3.2.0",
+      "purl": "pkg:npm/ethereum-cryptography@3.2.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "52baf9615b1a947f89a34b1891392fd4cc88f5b2d86705bc04435909e1354186931c44c4631d0dbff495b16912aa962bcf07a0e9df0a318d704e31ffd66fc122"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/ethereum-cryptography"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/eventemitter3",
+      "name": "eventemitter3",
+      "version": "5.0.1",
+      "purl": "pkg:npm/eventemitter3@5.0.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "196901be389264af3b10bad839211251879521cf66bcb2dffe75da94c392e5d62b819abda3939591b64054cd3a095c58b02c07f410d914f9504e53c0d63e1a84"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/eventemitter3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/fast-equals",
+      "name": "fast-equals",
+      "version": "6.4.3",
+      "purl": "pkg:npm/fast-equals@6.4.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "767f180641a22a01694b2072c1e6f3a7b80e1bf8133934f1b85553c9a4ccf10b43c148a64ffbc1e4220e85760eeda6ef117439c940089ddefd553ed714d72973"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/fast-equals"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/fsevents",
+      "name": "fsevents",
+      "version": "2.3.3",
+      "purl": "pkg:npm/fsevents@2.3.3",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e71a037d7f9f2fb7da0139da82658fa5b16dc21fd1efb5a630caaa1c64bae42defbc1d181eb805f81d58999df8e35b4c8f99fade4d36d765cda09c339617df43"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/fsevents"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/hardhat",
+      "name": "hardhat",
+      "version": "3.24.0",
+      "purl": "pkg:npm/hardhat@3.24.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2d6ccd2bf965b29a686b07a94efa9e4fcaeb7058694614747132b7c5f9c4a6d28e8aa6a7b23d6d086fff93cd2ac7d1765a14ca088e9c2ce690b5275b67b96fc1"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/hardhat"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/is-safe-filename",
+      "name": "is-safe-filename",
+      "version": "0.1.1",
+      "purl": "pkg:npm/is-safe-filename@0.1.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e12ad1ec0767635d4b1df0ca4d9635bba19add1bb165d97760a5964a13b98b2b86e61f104b8183dad39bd38a5e049e48ee95db47e08604d1214dcc0af85ccdde"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/is-safe-filename"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/isows",
+      "name": "isows",
+      "version": "1.0.7",
+      "purl": "pkg:npm/isows@1.0.7",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2357d27c30992f93f4bf7dec56a7930d2a5cb2d020fcdfb01791d2d37de6a20395229e01fa81c2ee8382b00ddac406c14864c9f10b9b6cd9a721137f87c53b86"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/isows"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/json-stream-stringify",
+      "name": "json-stream-stringify",
+      "version": "3.1.7",
+      "purl": "pkg:npm/json-stream-stringify@3.1.7",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1783167ad2ed638d9831a00ac39715e1ee3bccc0f968e4feb638d05a35f5f000ad76443963fbeb71f6dc435d3b461f8c5e3382231e0a856d303e63af1bc890e7"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/json-stream-stringify"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/micro-eth-signer",
+      "name": "micro-eth-signer",
+      "version": "0.19.0",
+      "purl": "pkg:npm/micro-eth-signer@0.19.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "be08a3f2af3c64c713bd60e73b2efa86d6a7790a9a82f53b1588efb71502790253da24e36021cccf0e3a02bc9b28935920243c5bca9416123d09758278f77db9"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/micro-eth-signer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/micro-eth-signer/node_modules/@noble/ciphers",
+      "name": "@noble/ciphers",
+      "version": "2.2.0",
+      "purl": "pkg:npm/%40noble/ciphers@2.2.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "67aa63219ffc2097021b36f64bfd0fc7927cd728a3f39c404ae935b5e2cd7a0ef96df4f4ecc5776bf3b632d9f5236b1ee37937964544705691d7437872041c64"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/micro-eth-signer/node_modules/@noble/ciphers"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/micro-eth-signer/node_modules/@noble/curves",
+      "name": "@noble/curves",
+      "version": "2.2.0",
+      "purl": "pkg:npm/%40noble/curves@2.2.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4ff0681e01578ab6f410d48f06abb35f4adc8d778ce8ba3cf766b68e560992a93cdcba99c7497539fec3ce5289ea3929bccae41d29c07206f925e80bf1278891"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/micro-eth-signer/node_modules/@noble/curves"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/micro-eth-signer/node_modules/@noble/hashes",
+      "name": "@noble/hashes",
+      "version": "2.2.0",
+      "purl": "pkg:npm/%40noble/hashes@2.2.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "218a831a24d769be859e20209d2759c2059ba26c69cbd16d62f2cab3bc0252cd9af119084c6f831463b50ccf5cafe137fd18000d1a458eb295689d73eac8ed12"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/micro-eth-signer/node_modules/@noble/hashes"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/micro-packed",
+      "name": "micro-packed",
+      "version": "0.9.0",
+      "purl": "pkg:npm/micro-packed@0.9.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "80575a593c445cec2d48e729c6e94ee00b9756da771d6211981f1eabcfb79b5664bb4b9b82f6b4506a62d3762172fb1325ab079e01bd8132142b990734a75eb2"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/micro-packed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/micro-packed/node_modules/@scure/base",
+      "name": "@scure/base",
+      "version": "2.2.0",
+      "purl": "pkg:npm/%40scure/base@2.2.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6fc5c4ba92626de8225d5fad0d4b1e23ca0b41cf1e8b777fe0991bd91a5b1e1dcc7c4d39e28bf7b88cf6761164077148f22c18904874806080a64ad882090f36"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/micro-packed/node_modules/@scure/base"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/ox",
+      "name": "ox",
+      "version": "0.14.67",
+      "purl": "pkg:npm/ox@0.14.67",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "eafe9497082c9a2c93ba3669d1a543b8df2e20102d97f41969d0400c5459db3a75f8233d4ea0f377eacf289e4f62f58f942bf3f09be83bd753af8dbed4f84184"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/ox"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/ox/node_modules/@noble/curves",
+      "name": "@noble/curves",
+      "version": "1.9.1",
+      "purl": "pkg:npm/%40noble/curves@1.9.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "935d72671660fadfa05af05b22cc16d32a0996ef1c1ce0bb761ba7c0ece8587fe65c6062632478618ea10042bfdc452ce14a41f256b545f751a5e1ac147916b0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/ox/node_modules/@noble/curves"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/p-map",
+      "name": "p-map",
+      "version": "7.1.1",
+      "purl": "pkg:npm/p-map@7.1.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e8b8778d03cbb6162e8d2ae5c3a71c5970466539284c2cf6ec777dda0efd2c7fe48c06e0a04bb4b78e3670208d6de80f489b00d25c035fccf46dc2ad929037da"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/p-map"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/readdirp",
+      "name": "readdirp",
+      "version": "5.1.1",
+      "purl": "pkg:npm/readdirp@5.1.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2a4a3e6395d0e9f33e09edddab79bd606c6769c619625f5c035c198da17755baf2d8bde2d6a560f3e08080d3ec5d102b3cc50c09a391ee86bd36a9ed738dc928"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/readdirp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/resolve.exports",
+      "name": "resolve.exports",
+      "version": "2.0.4",
+      "purl": "pkg:npm/resolve.exports@2.0.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "cdea6e18bd2e95ffa7b7e5da16b94a79a89325ec8f14f2cb63adbe9dcab5fd54c705db771ec7d7387eb4a6b899ead9d7428cdd19c0de205e495536a7bc871859"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/resolve.exports"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/rfdc",
+      "name": "rfdc",
+      "version": "1.4.1",
+      "purl": "pkg:npm/rfdc@1.4.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ab56f737942445459497b8b2ca569a8f790ea484f43768bd32a2044173fbdc656c37d730ddf771f17eb77049968491a2d8f3c2176dc88e9ee4b66777f6b6b020"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/rfdc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/semver",
+      "name": "semver",
+      "version": "7.8.6",
+      "purl": "pkg:npm/semver@7.8.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f65a52494e0c972de6aedaeec0bb3578b2bafa0cdbcea78117044d8c88c4fbd2ee0e959d61cb6b4254377a3d489608bb8249e9b134673e82cff03a421ea1c827"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/semver"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/strip-ansi",
+      "name": "strip-ansi",
+      "version": "6.0.1",
+      "purl": "pkg:npm/strip-ansi@6.0.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "637f153d21dcaa416b0a916743dbee4979aabaebf9a1738aa46793e9a1abaf7a3719cf409556ba2417d448e0a76f1186645fbfd28a08ecaacfb944b3b54754e4"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/strip-ansi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/tsx",
+      "name": "tsx",
+      "version": "4.23.15",
+      "purl": "pkg:npm/tsx@4.23.15",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6227b1d4ebe7f33db13e9396724222cac575492c91318f4190b17efaad322a20f10aa461a2c29f320de36a72a488b07067973f62bca5a0ac0665cac49adc312b"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/tsx"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/undici",
+      "name": "undici",
+      "version": "7.30.3",
+      "purl": "pkg:npm/undici@7.30.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6656fe41dcc45b7fa3dd8b791b2032702ee714786b19069984ad02eb9596b254ef121d75b0ddc6e4490191ba05b7e75c359106485b8add7a034aae98aa65e8e5"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/undici"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/viem",
+      "name": "viem",
+      "version": "2.58.8",
+      "purl": "pkg:npm/viem@2.58.8",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "91004ff63da090bd63f9e088577aacf9c7d2d8dbe5b65357d81709d82d6a2a50888cfea26eabc895948937c389f8247c8ffa49a545281bdef5efdba939b730de"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/viem"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/viem/node_modules/@noble/curves",
+      "name": "@noble/curves",
+      "version": "1.9.1",
+      "purl": "pkg:npm/%40noble/curves@1.9.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "935d72671660fadfa05af05b22cc16d32a0996ef1c1ce0bb761ba7c0ece8587fe65c6062632478618ea10042bfdc452ce14a41f256b545f751a5e1ac147916b0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/viem/node_modules/@noble/curves"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/ws",
+      "name": "ws",
+      "version": "8.23.1",
+      "purl": "pkg:npm/ws@8.23.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d6bcd60d237434e8b7b69c201ec404c63591a0a506b630a427681945a691b738582dba0ccad388f698fd3d4ef20a0637edabaa75de0ec8ba1f6436e47ae6663c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/ws"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "node_modules/zod",
+      "name": "zod",
+      "version": "3.25.76",
+      "purl": "pkg:npm/zod@3.25.76",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "83352dfeab7cd675ec14628815c0b76277c4031e4d92e9c27e70e5bee0524854b4d9b717bb82e679ad001485306cb5b158fc7777da7c4b94286ae8ca70d43171"
+        }
+      ],
+      "properties": [
+        {
+          "name": "aegis:dev",
+          "value": "true"
+        },
+        {
+          "name": "aegis:lockPath",
+          "value": "node_modules/zod"
+        }
+      ]
+    }
+  ]
+}

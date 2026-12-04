@@ -1,0 +1,25 @@
+{
+  "name": "@aegis/contracts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Projeto EVM isolado (fora dos workspaces). Uso exclusivamente local (ADR-0003): solc e EDR nunca entram na aplicação distribuída.",
+  "engines": {
+    "node": ">=24.16.0 <25"
+  },
+  "scripts": {
+    "smoke:evm": "node scripts/evm-smoke.ts",
+    "build": "hardhat build",
+    "evm:execution": "node scripts/evm-execution.ts",
+    "registry:test": "node scripts/registry-tests.ts",
+    "sepolia:plan": "node scripts/sepolia.ts --plan",
+    "sepolia:new-wallet": "node scripts/sepolia.ts --new-wallet"
+  },
+  "overrides": {
+    "ws": "8.23.1"
+  },
+  "devDependencies": {
+    "hardhat": "3.24.0",
+    "viem": "2.58.8"
+  }
+}

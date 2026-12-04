@@ -1,0 +1,853 @@
+{
+  "schema": "aegis.evm-observations/v1",
+  "label": "Execução EVM local registrada (EDR em processo) — não é execução ao vivo nem estado atual de blockchain pública",
+  "commit": "84b8fe499eb753bb9b3cab780a86d925c7b3c50e",
+  "timestamp": "2026-12-04T03:23:53.624Z",
+  "engine": {
+    "runtime": "EDR em processo (Hardhat 3, rede simulada)",
+    "hardhat": "3.24.0",
+    "edr": "0.26.0",
+    "viem": "2.58.8",
+    "chainId": 31337
+  },
+  "compiler": {
+    "version": "0.8.30",
+    "longVersion": "0.8.30+commit.73712a01",
+    "settings": {
+      "evmVersion": "cancun",
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      },
+      "remappings": []
+    },
+    "binary": "solc-windows-amd64-v0.8.30+commit.73712a01.exe",
+    "binarySha256": "ccbd3ed44d5fbd26fe039702d403421f1212d2e8752e3cbe3bfd074986911586",
+    "officialListSha256": "ccbd3ed44d5fbd26fe039702d403421f1212d2e8752e3cbe3bfd074986911586"
+  },
+  "contract": {
+    "name": "AegisReferenceToken",
+    "source": "contracts/src/AegisReferenceToken.sol",
+    "sourceSha256": "60383d5867b73a50a71bd12a6ccbf9f80bb6a152318f156cae6e1a249ffc58d7",
+    "creationBytecodeKeccak256": "0x98cf9490573637d2a5ab92fc2a6a62a120af020bc69408360313195a05ff8cd1",
+    "runtimeBytecodeKeccak256": "0x4bdde78819d679349f0c430099df373a7a570619ffdc926c0e47bbed715fcc01",
+    "runtimeMatchesArtifact": true,
+    "immutablesNote": "comparação com posições de immutables (totalSupply) zeradas, conforme immutableReferences do compilador",
+    "address": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+    "deployTxHash": "0xcafab1487e55a9b1e10fe8808fe4ec4f0fe8a5cb02f348195d8ab1d103fb10d0"
+  },
+  "accounts": {
+    "note": "Contas de teste PÚBLICAS do simulador Hardhat (nunca usar fora do simulador)",
+    "investidor": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+    "spender": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+    "destinatario": "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
+    "terceiro": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65"
+  },
+  "initialState": {
+    "balances": {
+      "investidor": "5000000000",
+      "spender": "0",
+      "destinatario": "0",
+      "terceiro": "0"
+    },
+    "allowances": {
+      "investidor→spender": "0"
+    }
+  },
+  "isolation": "evm_snapshot antes de cada caso e evm_revert depois; estado inicial conferido após cada restauração",
+  "cases": [
+    {
+      "id": "C01",
+      "title": "transfer de 1.500 aBRL-REF",
+      "call": {
+        "fn": "transfer",
+        "from": "investidor",
+        "to": "destinatario",
+        "amount": "1500000000"
+      },
+      "setup": [],
+      "receipt": {
+        "txHash": "0x969fe850a24c94c87b8042b6ab1692427756e15c56d6fcadea4d550f19225825",
+        "status": "success",
+        "blockNumber": "2",
+        "gasUsed": "51491",
+        "revertError": null
+      },
+      "before": {
+        "balances": {
+          "investidor": "5000000000",
+          "destinatario": "0"
+        },
+        "allowances": {}
+      },
+      "after": {
+        "balances": {
+          "investidor": "3500000000",
+          "destinatario": "1500000000"
+        },
+        "allowances": {}
+      },
+      "model": {
+        "status": "APLICADO",
+        "after": {
+          "balances": {
+            "investidor": "3500000000",
+            "destinatario": "1500000000"
+          },
+          "allowances": {}
+        }
+      },
+      "agrees": true,
+      "divergences": [],
+      "restoredToInitialState": true
+    },
+    {
+      "id": "C02",
+      "title": "transfer acima do saldo (5.000,000001)",
+      "call": {
+        "fn": "transfer",
+        "from": "investidor",
+        "to": "destinatario",
+        "amount": "5000000001"
+      },
+      "setup": [],
+      "receipt": {
+        "txHash": "0xa68056f2c8fa1e75e813484b4ce7f66d36179c14add0488cedbfa6d0ce0c1677",
+        "status": "reverted",
+        "blockNumber": "2",
+        "gasUsed": "24415",
+        "revertError": "InsufficientBalance"
+      },
+      "before": {
+        "balances": {
+          "investidor": "5000000000",
+          "destinatario": "0"
+        },
+        "allowances": {}
+      },
+      "after": {
+        "balances": {
+          "investidor": "5000000000",
+          "destinatario": "0"
+        },
+        "allowances": {}
+      },
+      "model": {
+        "status": "REJEITADO",
+        "after": {
+          "balances": {
+            "investidor": "5000000000",
+            "destinatario": "0"
+          },
+          "allowances": {}
+        }
+      },
+      "agrees": true,
+      "divergences": [],
+      "restoredToInitialState": true
+    },
+    {
+      "id": "C03",
+      "title": "transfer do saldo exato (fronteira)",
+      "call": {
+        "fn": "transfer",
+        "from": "investidor",
+        "to": "destinatario",
+        "amount": "5000000000"
+      },
+      "setup": [],
+      "receipt": {
+        "txHash": "0xaa0c08f81b3a84501381898cba38a1e0f6007f67090024346679ed33b93a2e4c",
+        "status": "success",
+        "blockNumber": "2",
+        "gasUsed": "46703",
+        "revertError": null
+      },
+      "before": {
+        "balances": {
+          "investidor": "5000000000",
+          "destinatario": "0"
+        },
+        "allowances": {}
+      },
+      "after": {
+        "balances": {
+          "investidor": "0",
+          "destinatario": "5000000000"
+        },
+        "allowances": {}
+      },
+      "model": {
+        "status": "APLICADO",
+        "after": {
+          "balances": {
+            "investidor": "0",
+            "destinatario": "5000000000"
+          },
+          "allowances": {}
+        }
+      },
+      "agrees": true,
+      "divergences": [],
+      "restoredToInitialState": true
+    },
+    {
+      "id": "C04",
+      "title": "transfer de valor zero (fronteira)",
+      "call": {
+        "fn": "transfer",
+        "from": "investidor",
+        "to": "destinatario",
+        "amount": "0"
+      },
+      "setup": [],
+      "receipt": {
+        "txHash": "0x7e71d1d0acd185ba90d0b5801917e28d26cc108cc7d8ae16aa51e7a67305fc52",
+        "status": "success",
+        "blockNumber": "2",
+        "gasUsed": "28755",
+        "revertError": null
+      },
+      "before": {
+        "balances": {
+          "investidor": "5000000000",
+          "destinatario": "0"
+        },
+        "allowances": {}
+      },
+      "after": {
+        "balances": {
+          "investidor": "5000000000",
+          "destinatario": "0"
+        },
+        "allowances": {}
+      },
+      "model": {
+        "status": "APLICADO",
+        "after": {
+          "balances": {
+            "investidor": "5000000000",
+            "destinatario": "0"
+          },
+          "allowances": {}
+        }
+      },
+      "agrees": true,
+      "divergences": [],
+      "restoredToInitialState": true
+    },
+    {
+      "id": "C05",
+      "title": "transfer para o endereço zero (parâmetro inválido)",
+      "call": {
+        "fn": "transfer",
+        "from": "investidor",
+        "to": "endereco_zero",
+        "amount": "1"
+      },
+      "setup": [],
+      "receipt": {
+        "txHash": "0xc8a3b2e2881f917ecf5671832fd43b768a48900f4f6a8cea1c1db18c7fe9c012",
+        "status": "reverted",
+        "blockNumber": "2",
+        "gasUsed": "21830",
+        "revertError": "ZeroAddress"
+      },
+      "before": {
+        "balances": {
+          "investidor": "5000000000"
+        },
+        "allowances": {}
+      },
+      "after": {
+        "balances": {
+          "investidor": "5000000000"
+        },
+        "allowances": {}
+      },
+      "model": {
+        "status": "INVALIDO",
+        "after": {
+          "balances": {
+            "investidor": "5000000000"
+          },
+          "allowances": {}
+        }
+      },
+      "agrees": true,
+      "divergences": [],
+      "restoredToInitialState": true
+    },
+    {
+      "id": "C06",
+      "title": "approve limitado de 2.000 (nenhum saldo se move)",
+      "call": {
+        "fn": "approve",
+        "from": "investidor",
+        "spender": "spender",
+        "amount": "2000000000"
+      },
+      "setup": [],
+      "receipt": {
+        "txHash": "0xded7246c38543e8242ae8cbfe45b1bb5e1d7727dbeb84ed7be6640941a33b9aa",
+        "status": "success",
+        "blockNumber": "2",
+        "gasUsed": "46122",
+        "revertError": null
+      },
+      "before": {
+        "balances": {
+          "investidor": "5000000000",
+          "spender": "0"
+        },
+        "allowances": {
+          "investidor→spender": "0"
+        }
+      },
+      "after": {
+        "balances": {
+          "investidor": "5000000000",
+          "spender": "0"
+        },
+        "allowances": {
+          "investidor→spender": "2000000000"
+        }
+      },
+      "model": {
+        "status": "APLICADO",
+        "after": {
+          "balances": {
+            "investidor": "5000000000",
+            "spender": "0"
+          },
+          "allowances": {
+            "investidor→spender": "2000000000"
+          }
+        }
+      },
+      "agrees": true,
+      "divergences": [],
+      "restoredToInitialState": true
+    },
+    {
+      "id": "C07",
+      "title": "approve de 300 depois de 2.000 (substitui, não soma)",
+      "call": {
+        "fn": "approve",
+        "from": "investidor",
+        "spender": "spender",
+        "amount": "300000000"
+      },
+      "setup": [
+        "approve(spender, 2000000000)"
+      ],
+      "receipt": {
+        "txHash": "0xb65c1296e538cc1927a4f8a0a2b46a8170edd592c3c831bd24ebb2de3265eb22",
+        "status": "success",
+        "blockNumber": "3",
+        "gasUsed": "29022",
+        "revertError": null
+      },
+      "before": {
+        "balances": {
+          "investidor": "5000000000"
+        },
+        "allowances": {
+          "investidor→spender": "2000000000"
+        }
+      },
+      "after": {
+        "balances": {
+          "investidor": "5000000000"
+        },
+        "allowances": {
+          "investidor→spender": "300000000"
+        }
+      },
+      "model": {
+        "status": "APLICADO",
+        "after": {
+          "balances": {
+            "investidor": "5000000000"
+          },
+          "allowances": {
+            "investidor→spender": "300000000"
+          }
+        }
+      },
+      "agrees": true,
+      "divergences": [],
+      "restoredToInitialState": true
+    },
+    {
+      "id": "C08",
+      "title": "approve ilimitado (2^256-1): autoriza, mas não movimenta",
+      "call": {
+        "fn": "approve",
+        "from": "investidor",
+        "spender": "spender",
+        "amount": "2^256-1"
+      },
+      "setup": [],
+      "receipt": {
+        "txHash": "0xaa5377b28cc5e0d9b15d3c41270b9a88a3691f9ab12b3da6611acf3bc776b4d4",
+        "status": "success",
+        "blockNumber": "2",
+        "gasUsed": "46470",
+        "revertError": null
+      },
+      "before": {
+        "balances": {
+          "investidor": "5000000000",
+          "spender": "0"
+        },
+        "allowances": {
+          "investidor→spender": "0"
+        }
+      },
+      "after": {
+        "balances": {
+          "investidor": "5000000000",
+          "spender": "0"
+        },
+        "allowances": {
+          "investidor→spender": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+        }
+      },
+      "model": {
+        "status": "APLICADO",
+        "after": {
+          "balances": {
+            "investidor": "5000000000",
+            "spender": "0"
+          },
+          "allowances": {
+            "investidor→spender": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+          }
+        }
+      },
+      "agrees": true,
+      "divergences": [],
+      "restoredToInitialState": true
+    },
+    {
+      "id": "C09",
+      "title": "approve(0) revoga permissão ilimitada",
+      "call": {
+        "fn": "approve",
+        "from": "investidor",
+        "spender": "spender",
+        "amount": "0"
+      },
+      "setup": [
+        "approve(spender, 2^256-1)"
+      ],
+      "receipt": {
+        "txHash": "0xfe17784dbe07b965937886504cfa29ad1d2ef6173359323dad70b8c1bf771346",
+        "status": "success",
+        "blockNumber": "3",
+        "gasUsed": "24186",
+        "revertError": null
+      },
+      "before": {
+        "balances": {
+          "investidor": "5000000000"
+        },
+        "allowances": {
+          "investidor→spender": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+        }
+      },
+      "after": {
+        "balances": {
+          "investidor": "5000000000"
+        },
+        "allowances": {
+          "investidor→spender": "0"
+        }
+      },
+      "model": {
+        "status": "APLICADO",
+        "after": {
+          "balances": {
+            "investidor": "5000000000"
+          },
+          "allowances": {
+            "investidor→spender": "0"
+          }
+        }
+      },
+      "agrees": true,
+      "divergences": [],
+      "restoredToInitialState": true
+    },
+    {
+      "id": "C10",
+      "title": "approve para o endereço zero (parâmetro inválido)",
+      "call": {
+        "fn": "approve",
+        "from": "investidor",
+        "spender": "endereco_zero",
+        "amount": "1"
+      },
+      "setup": [],
+      "receipt": {
+        "txHash": "0x0af0bb1ba6f4ab2ed858352bd7cf56c054b5a67f7d57050bd59766a9c1fdaf21",
+        "status": "reverted",
+        "blockNumber": "2",
+        "gasUsed": "21830",
+        "revertError": "ZeroAddress"
+      },
+      "before": {
+        "balances": {
+          "investidor": "5000000000"
+        },
+        "allowances": {}
+      },
+      "after": {
+        "balances": {
+          "investidor": "5000000000"
+        },
+        "allowances": {}
+      },
+      "model": {
+        "status": "INVALIDO",
+        "after": {
+          "balances": {
+            "investidor": "5000000000"
+          },
+          "allowances": {}
+        }
+      },
+      "agrees": true,
+      "divergences": [],
+      "restoredToInitialState": true
+    },
+    {
+      "id": "C11",
+      "title": "transferFrom com permissão ilimitada: movimentação efetiva de todo o saldo",
+      "call": {
+        "fn": "transferFrom",
+        "from": "spender",
+        "to": "terceiro",
+        "owner": "investidor",
+        "amount": "5000000000"
+      },
+      "setup": [
+        "approve(spender, 2^256-1)"
+      ],
+      "receipt": {
+        "txHash": "0x766c7957ac9a2040663de8e5bd15b9c8f6b6c18194c1af69b3a2593b36154767",
+        "status": "success",
+        "blockNumber": "3",
+        "gasUsed": "49490",
+        "revertError": null
+      },
+      "before": {
+        "balances": {
+          "investidor": "5000000000",
+          "terceiro": "0"
+        },
+        "allowances": {
+          "investidor→spender": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+        }
+      },
+      "after": {
+        "balances": {
+          "investidor": "0",
+          "terceiro": "5000000000"
+        },
+        "allowances": {
+          "investidor→spender": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+        }
+      },
+      "model": {
+        "status": "APLICADO",
+        "after": {
+          "balances": {
+            "investidor": "0",
+            "terceiro": "5000000000"
+          },
+          "allowances": {
+            "investidor→spender": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+          }
+        }
+      },
+      "agrees": true,
+      "divergences": [],
+      "restoredToInitialState": true
+    },
+    {
+      "id": "C12",
+      "title": "transferFrom consome permissão limitada (1.000 → 600)",
+      "call": {
+        "fn": "transferFrom",
+        "from": "spender",
+        "to": "terceiro",
+        "owner": "investidor",
+        "amount": "400000000"
+      },
+      "setup": [
+        "approve(spender, 1000000000)"
+      ],
+      "receipt": {
+        "txHash": "0xb90639a0b0a92e6c461c31fa73234959275e7b343281640bf705b6a149fe4575",
+        "status": "success",
+        "blockNumber": "3",
+        "gasUsed": "57350",
+        "revertError": null
+      },
+      "before": {
+        "balances": {
+          "investidor": "5000000000",
+          "terceiro": "0"
+        },
+        "allowances": {
+          "investidor→spender": "1000000000"
+        }
+      },
+      "after": {
+        "balances": {
+          "investidor": "4600000000",
+          "terceiro": "400000000"
+        },
+        "allowances": {
+          "investidor→spender": "600000000"
+        }
+      },
+      "model": {
+        "status": "APLICADO",
+        "after": {
+          "balances": {
+            "investidor": "4600000000",
+            "terceiro": "400000000"
+          },
+          "allowances": {
+            "investidor→spender": "600000000"
+          }
+        }
+      },
+      "agrees": true,
+      "divergences": [],
+      "restoredToInitialState": true
+    },
+    {
+      "id": "C13",
+      "title": "transferFrom acima da permissão (revertida)",
+      "call": {
+        "fn": "transferFrom",
+        "from": "spender",
+        "to": "terceiro",
+        "owner": "investidor",
+        "amount": "10000001"
+      },
+      "setup": [
+        "approve(spender, 10000000)"
+      ],
+      "receipt": {
+        "txHash": "0x1976b672fe989f9f59a7b24e0b2aa8cb0d1a758a52257b176c3ecbfe74b113e3",
+        "status": "reverted",
+        "blockNumber": "3",
+        "gasUsed": "24878",
+        "revertError": "InsufficientAllowance"
+      },
+      "before": {
+        "balances": {
+          "investidor": "5000000000",
+          "terceiro": "0"
+        },
+        "allowances": {
+          "investidor→spender": "10000000"
+        }
+      },
+      "after": {
+        "balances": {
+          "investidor": "5000000000",
+          "terceiro": "0"
+        },
+        "allowances": {
+          "investidor→spender": "10000000"
+        }
+      },
+      "model": {
+        "status": "REJEITADO",
+        "after": {
+          "balances": {
+            "investidor": "5000000000",
+            "terceiro": "0"
+          },
+          "allowances": {
+            "investidor→spender": "10000000"
+          }
+        }
+      },
+      "agrees": true,
+      "divergences": [],
+      "restoredToInitialState": true
+    },
+    {
+      "id": "C14",
+      "title": "transferFrom acima do saldo com permissão ilimitada (revertida)",
+      "call": {
+        "fn": "transferFrom",
+        "from": "spender",
+        "to": "terceiro",
+        "owner": "investidor",
+        "amount": "5000000001"
+      },
+      "setup": [
+        "approve(spender, 2^256-1)"
+      ],
+      "receipt": {
+        "txHash": "0x9c05e260f1eb92af959f4f26ead390961209d414750a37c64085e7453b8ba067",
+        "status": "reverted",
+        "blockNumber": "3",
+        "gasUsed": "27198",
+        "revertError": "InsufficientBalance"
+      },
+      "before": {
+        "balances": {
+          "investidor": "5000000000",
+          "terceiro": "0"
+        },
+        "allowances": {
+          "investidor→spender": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+        }
+      },
+      "after": {
+        "balances": {
+          "investidor": "5000000000",
+          "terceiro": "0"
+        },
+        "allowances": {
+          "investidor→spender": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+        }
+      },
+      "model": {
+        "status": "REJEITADO",
+        "after": {
+          "balances": {
+            "investidor": "5000000000",
+            "terceiro": "0"
+          },
+          "allowances": {
+            "investidor→spender": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+          }
+        }
+      },
+      "agrees": true,
+      "divergences": [],
+      "restoredToInitialState": true
+    },
+    {
+      "id": "C15",
+      "title": "transferFrom sem nenhuma permissão (revertida)",
+      "call": {
+        "fn": "transferFrom",
+        "from": "spender",
+        "to": "terceiro",
+        "owner": "investidor",
+        "amount": "1"
+      },
+      "setup": [],
+      "receipt": {
+        "txHash": "0x816d8397a1d09f9be9516ae47679c418baed69bf5ea4e4afe48bcf7ba418ed9e",
+        "status": "reverted",
+        "blockNumber": "2",
+        "gasUsed": "24854",
+        "revertError": "InsufficientAllowance"
+      },
+      "before": {
+        "balances": {
+          "investidor": "5000000000",
+          "terceiro": "0"
+        },
+        "allowances": {
+          "investidor→spender": "0"
+        }
+      },
+      "after": {
+        "balances": {
+          "investidor": "5000000000",
+          "terceiro": "0"
+        },
+        "allowances": {
+          "investidor→spender": "0"
+        }
+      },
+      "model": {
+        "status": "REJEITADO",
+        "after": {
+          "balances": {
+            "investidor": "5000000000",
+            "terceiro": "0"
+          },
+          "allowances": {
+            "investidor→spender": "0"
+          }
+        }
+      },
+      "agrees": true,
+      "divergences": [],
+      "restoredToInitialState": true
+    },
+    {
+      "id": "C16",
+      "title": "calldata truncada para transfer (parâmetros malformados)",
+      "call": {
+        "fn": "raw",
+        "from": "investidor",
+        "note": "seletor de transfer com argumentos incompletos"
+      },
+      "setup": [],
+      "receipt": {
+        "txHash": "0xe6e3d2b410a2dbfd05d0bbc61040cfed3d52c72e2d9c5e5a3d19c9594b569ebc",
+        "status": "reverted",
+        "blockNumber": "2",
+        "gasUsed": "21319",
+        "revertError": "revert sem dados (decodificação de ABI falhou)"
+      },
+      "before": {
+        "balances": {
+          "investidor": "5000000000",
+          "destinatario": "0"
+        },
+        "allowances": {}
+      },
+      "after": {
+        "balances": {
+          "investidor": "5000000000",
+          "destinatario": "0"
+        },
+        "allowances": {}
+      },
+      "model": {
+        "status": "NAO_MODELADO",
+        "after": {
+          "balances": {
+            "investidor": "5000000000",
+            "destinatario": "0"
+          },
+          "allowances": {}
+        }
+      },
+      "agrees": true,
+      "divergences": [],
+      "restoredToInitialState": true
+    }
+  ],
+  "summary": {
+    "cases": 16,
+    "agreements": 16,
+    "divergences": [],
+    "allRestored": true,
+    "externalRequests": 0
+  },
+  "limitations": [
+    "Token de referência próprio: o resultado não vale para contratos arbitrários (taxas, bloqueios, hooks, proxies, retorno sem revert).",
+    "Rede simulada local (chainId 31337): não representa o estado atual de nenhuma blockchain pública.",
+    "Evidência registrada: a demonstração pública exibe este registro; nenhuma EVM é distribuída nem executada no navegador."
+  ]
+}

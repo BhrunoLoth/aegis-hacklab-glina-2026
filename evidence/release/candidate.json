@@ -1,0 +1,72 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "release-candidate",
+  "stage": "RELEASE-READINESS",
+  "scenario": "Versão candidata local: repositório público novo (sem push) e site estático com cabeçalhos e compressão (sem hospedagem efetiva)",
+  "commit": "974b2d85eed5bf7b1304ae228283a1fd94613cb8",
+  "timestamp": "2026-12-04T15:26:04.232Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "repositório público novo, sem histórico privado",
+      "status": "PASS",
+      "detail": "1 commit local (975495a), gerado do privado 974b2d8"
+    },
+    {
+      "check": "sem remoto e sem push",
+      "status": "PASS",
+      "detail": "nenhum remoto configurado"
+    },
+    {
+      "check": "sem baseline vulnerável",
+      "status": "PASS",
+      "detail": "520 arquivos no repositório candidato"
+    },
+    {
+      "check": "sem chaves, .env, binários, dependências instaladas ou artefatos de compilação",
+      "status": "PASS",
+      "detail": "conferido por extensão e caminho"
+    },
+    {
+      "check": "sem conjuntos reservados nem pacote científico privado",
+      "status": "PASS",
+      "detail": "docs/v13 e docs/internal excluídos"
+    },
+    {
+      "check": "declaração de IA, licenças e SBOM presentes",
+      "status": "PASS",
+      "detail": "AI_DISCLOSURE, licencas, licencas-categorias, SBOM, README"
+    },
+    {
+      "check": "site sem segredos nem caminhos pessoais",
+      "status": "PASS",
+      "detail": "31 arquivos"
+    },
+    {
+      "check": "avisos de licença de terceiros no site",
+      "status": "PASS",
+      "detail": "app.js.LEGAL.txt, chunks/chunk-PZERXACS.js.LEGAL.txt, chunks/chunk-QJKM5XWI.js.LEGAL.txt, chunks/chunk-VJ2AADHF.js.LEGAL.txt"
+    },
+    {
+      "check": "cabeçalhos HTTP preparados (_headers)",
+      "status": "PASS",
+      "detail": "Content-Security-Policy, X-Content-Type-Options, Referrer-Policy, X-Frame-Options, Permissions-Policy, Cross-Origin-Opener-Policy, Cross-Origin-Resource-Policy, Strict-Transport-Security"
+    },
+    {
+      "check": "CSP do cabeçalho = CSP do build + frame-ancestors",
+      "status": "PASS",
+      "detail": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://ethereum-sepolia-rpc.publicnode.com; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+    },
+    {
+      "check": "compressão pré-gerada",
+      "status": "PASS",
+      "detail": "texto 1094.6 KiB → brotli 280.3 KiB, gzip 325.5 KiB"
+    }
+  ],
+  "limitations": [
+    "Nada publicado: push, repositório remoto e hospedagem dependem de autorização operacional.",
+    "Os cabeçalhos dependem do suporte do provedor de hospedagem a _headers (formato Netlify/Cloudflare Pages); headers.json documenta os mesmos valores para outras plataformas."
+  ]
+}

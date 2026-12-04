@@ -1,0 +1,147 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep01-browser-e2e",
+  "stage": "EP-01",
+  "scenario": "Verificador web no Chromium headless (desktop e mobile), registro fictício local",
+  "commit": "e35d10c70aa5bc29c8b548b7527541f0652d324d",
+  "timestamp": "2026-12-03T08:14:47.693Z",
+  "tools": {
+    "playwright": "1.65.2",
+    "browser": "chromium-headless-shell rev 1255",
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "[desktop-chromium] URL oficial fictícia → Reconhecido, com versão, validade e orientação",
+      "status": "PASS"
+    },
+    {
+      "check": "[mobile-chromium] URL oficial fictícia → Reconhecido, com versão, validade e orientação",
+      "status": "PASS"
+    },
+    {
+      "check": "[desktop-chromium] endereço parecido → Não reconhecido, sem requisição ao endereço informado",
+      "status": "PASS"
+    },
+    {
+      "check": "[mobile-chromium] endereço parecido → Não reconhecido, sem requisição ao endereço informado",
+      "status": "PASS"
+    },
+    {
+      "check": "[desktop-chromium] subdomínio e parâmetro alterados → Não reconhecido",
+      "status": "PASS"
+    },
+    {
+      "check": "[mobile-chromium] subdomínio e parâmetro alterados → Não reconhecido",
+      "status": "PASS"
+    },
+    {
+      "check": "[desktop-chromium] campanha revogada → Cancelado pela empresa, com motivo",
+      "status": "PASS"
+    },
+    {
+      "check": "[mobile-chromium] campanha revogada → Cancelado pela empresa, com motivo",
+      "status": "PASS"
+    },
+    {
+      "check": "[desktop-chromium] URL com usuário embutido → Inconclusivo, com explicação",
+      "status": "PASS"
+    },
+    {
+      "check": "[mobile-chromium] URL com usuário embutido → Inconclusivo, com explicação",
+      "status": "PASS"
+    },
+    {
+      "check": "[desktop-chromium] carteira oficial na rede correta → Reconhecido; outra rede → Não reconhecido",
+      "status": "PASS"
+    },
+    {
+      "check": "[mobile-chromium] carteira oficial na rede correta → Reconhecido; outra rede → Não reconhecido",
+      "status": "PASS"
+    },
+    {
+      "check": "[desktop-chromium] código sozinho → Reconhecido, mostra o texto oficial e avisa para comparar",
+      "status": "PASS"
+    },
+    {
+      "check": "[mobile-chromium] código sozinho → Reconhecido, mostra o texto oficial e avisa para comparar",
+      "status": "PASS"
+    },
+    {
+      "check": "[desktop-chromium] mensagem adulterada com código verdadeiro → Não reconhecido com diferença destacada",
+      "status": "PASS"
+    },
+    {
+      "check": "[mobile-chromium] mensagem adulterada com código verdadeiro → Não reconhecido com diferença destacada",
+      "status": "PASS"
+    },
+    {
+      "check": "[desktop-chromium] link contido na mensagem pode ser verificado separadamente",
+      "status": "PASS"
+    },
+    {
+      "check": "[mobile-chromium] link contido na mensagem pode ser verificado separadamente",
+      "status": "PASS"
+    },
+    {
+      "check": "[desktop-chromium] comunicado cancelado → Cancelado pela empresa",
+      "status": "PASS"
+    },
+    {
+      "check": "[mobile-chromium] comunicado cancelado → Cancelado pela empresa",
+      "status": "PASS"
+    },
+    {
+      "check": "[desktop-chromium] PDF oficial → Reconhecido; PDF com um valor alterado → Não reconhecido; nada é enviado",
+      "status": "PASS"
+    },
+    {
+      "check": "[mobile-chromium] PDF oficial → Reconhecido; PDF com um valor alterado → Não reconhecido; nada é enviado",
+      "status": "PASS"
+    },
+    {
+      "check": "[desktop-chromium] registro adulterado em trânsito → Registro inválido",
+      "status": "PASS"
+    },
+    {
+      "check": "[mobile-chromium] registro adulterado em trânsito → Registro inválido",
+      "status": "PASS"
+    },
+    {
+      "check": "[desktop-chromium] registro indisponível → Não foi possível conferir",
+      "status": "PASS"
+    },
+    {
+      "check": "[mobile-chromium] registro indisponível → Não foi possível conferir",
+      "status": "PASS"
+    },
+    {
+      "check": "[desktop-chromium] teclado: Enter verifica e consultas repetidas continuam reconhecidas",
+      "status": "PASS"
+    },
+    {
+      "check": "[mobile-chromium] teclado: Enter verifica e consultas repetidas continuam reconhecidas",
+      "status": "PASS"
+    },
+    {
+      "check": "[desktop-chromium] seleção manual de tipo prevalece sobre a detecção",
+      "status": "PASS"
+    },
+    {
+      "check": "[mobile-chromium] seleção manual de tipo prevalece sobre a detecção",
+      "status": "PASS"
+    },
+    {
+      "check": "[desktop-chromium] sem rolagem horizontal na largura da tela",
+      "status": "PASS"
+    },
+    {
+      "check": "[mobile-chromium] sem rolagem horizontal na largura da tela",
+      "status": "PASS"
+    }
+  ],
+  "limitations": [
+    "Executado em servidor estático local (127.0.0.1); não é a demo publicada.",
+    "Acessibilidade verificada por testes funcionais (rótulo, foco, teclado, sem rolagem horizontal); sem auditoria WCAG."
+  ]
+}

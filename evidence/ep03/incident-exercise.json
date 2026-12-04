@@ -1,0 +1,53 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep03-incident-exercise",
+  "stage": "EP-03",
+  "scenario": "Exercício fictício: carteira oficial de aportes comprometida (laboratório local + emissor independente)",
+  "commit": "d07fbbfe262fc7c919c07a8306da539cdf259a7b",
+  "timestamp": "2026-12-03T11:48:20.914Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "0–5 min (detecção e classificação): Relato fictício de investidor analisado no AEGIS e alerta de auditoria consultado",
+      "status": "PASS",
+      "detail": "medido: 6 ms automatizados; Mensagem classificada como PERIGO (SE-SIG-01, SE-FIN-01, SE-AUT-01). Severidade do incidente: CRÍTICA (carteira oficial possivelmente comprometida)."
+    },
+    {
+      "check": "5–10 min (contenção e preservação de evidências): Auditoria exportada (sanitizada) e autorizações pendentes conferidas",
+      "status": "PASS",
+      "detail": "medido: 8 ms automatizados; HTTP 200; 1 evento(s) preservado(s) sem segredos. Nenhuma autorização pendente para revogar."
+    },
+    {
+      "check": "10–20 min (avaliação do registro, revogação e comunicação): Editor prepara rascunho: REVOGAR carteira + ADICIONAR comunicado de alerta",
+      "status": "PASS",
+      "detail": "medido: 37 ms automatizados; Rascunho d-791a1ebc criado: revogar a carteira comprometida e publicar comunicado de alerta."
+    },
+    {
+      "check": "10–20 min (aprovação com vinculação criptográfica): Aprovador revisa o resumo recalculado localmente e assina a WriteAuthorization",
+      "status": "PASS",
+      "detail": "medido: 55 ms automatizados; Aprovado; consumo único registrado (authId 0xe43dc346…)."
+    },
+    {
+      "check": "20–30 min (publicação autorizada): Emissor verifica a evidência de forma independente e assina a nova versão (inclui revogação da carteira)",
+      "status": "PASS",
+      "detail": "medido: 18 ms automatizados; Registro v4 assinado pela autoridade (emissor independente)."
+    },
+    {
+      "check": "20–30 min (orientação ao investidor e acompanhamento): Verificador confere o comunicado de alerta; comunicação real NÃO enviada (modelo fictício)",
+      "status": "PASS",
+      "detail": "medido: 19 ms automatizados; Verificador mostra a carteira como CANCELADA e reconhece o comunicado de alerta. Mensagem aos investidores apenas redigida (modelo), não enviada."
+    },
+    {
+      "check": "critério de encerramento",
+      "status": "PASS",
+      "detail": "carteira revogada no registro, alerta reconhecido, evidências preservadas"
+    }
+  ],
+  "limitations": [
+    "Tempos medidos são de execução automatizada local; não incluem decisão humana, comunicação real nem coordenação.",
+    "Os tempos previstos (0-5, 5-10, 10-20, 20-30 min) são metas do procedimento, não medições.",
+    "Nenhuma mensagem real foi enviada; nenhum sistema externo foi acionado."
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "public-export-check",
+  "stage": "REGULATORY-CLEARANCE",
+  "scenario": "Cópia pública LOCAL (.tools/public-export, 385 arquivos), sem publicação",
+  "commit": "73c41bb81e78c5048c39a4ef6f218efb23ecb784",
+  "timestamp": "2026-12-04T10:10:50.122Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "baseline vulnerável ausente",
+      "status": "PASS",
+      "detail": "0 arquivos com 'baseline' no caminho"
+    },
+    {
+      "check": "sem histórico Git",
+      "status": "PASS",
+      "detail": ".git ausente"
+    },
+    {
+      "check": "sem dependências instaladas",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "sem binários executáveis, compiladores, motores EVM ou navegadores",
+      "status": "PASS",
+      "detail": "nenhum"
+    },
+    {
+      "check": "sem artefatos de compilação ou cache do Hardhat",
+      "status": "PASS",
+      "detail": "contracts/artifacts e contracts/cache ausentes"
+    },
+    {
+      "check": "sem chaves, .env ou arquivos de segredo",
+      "status": "PASS",
+      "detail": "nenhum"
+    },
+    {
+      "check": "sem documentação interna (docs/internal)",
+      "status": "PASS",
+      "detail": "excluída"
+    },
+    {
+      "check": "sem arquivos temporários de teste",
+      "status": "PASS",
+      "detail": "nenhum"
+    },
+    {
+      "check": "dataset reservado ausente (só o conjunto DEV público)",
+      "status": "PASS",
+      "detail": "nenhum"
+    },
+    {
+      "check": "sem segredos nem caminhos pessoais nos arquivos de texto",
+      "status": "PASS",
+      "detail": "320 arquivos conferidos"
+    },
+    {
+      "check": "presente: README.md",
+      "status": "PASS",
+      "detail": "sim"
+    },
+    {
+      "check": "presente: docs/AI_DISCLOSURE.md",
+      "status": "PASS",
+      "detail": "sim"
+    },
+    {
+      "check": "presente: docs/licencas.md",
+      "status": "PASS",
+      "detail": "sim"
+    },
+    {
+      "check": "presente: docs/licencas-categorias.md",
+      "status": "PASS",
+      "detail": "sim"
+    },
+    {
+      "check": "presente: docs/sbom/sbom-workspace.cdx.json",
+      "status": "PASS",
+      "detail": "sim"
+    },
+    {
+      "check": "presente: docs/PUBLIC_RELEASE_COMPLIANCE_REPORT.md",
+      "status": "PASS",
+      "detail": "sim"
+    },
+    {
+      "check": "presente: evidence/ep02/before-after.json",
+      "status": "PASS",
+      "detail": "sim"
+    },
+    {
+      "check": "presente: evidence/ep04-evm/observations.json",
+      "status": "PASS",
+      "detail": "sim"
+    },
+    {
+      "check": "presente: contracts/src/AegisTrustRegistry.sol",
+      "status": "PASS",
+      "detail": "sim"
+    },
+    {
+      "check": "aplicação distribuída sem dependências copyleft diretas (bundle web)",
+      "status": "PASS",
+      "detail": "dependências de execução do workspace raiz: nenhuma (as do app estão nos workspaces); licenças conferidas por tools/test/licenses e pelo SBOM"
+    }
+  ],
+  "limitations": [
+    "A cópia não foi publicada; push, repositório público e hospedagem dependem de autorização operacional do participante.",
+    "Conferência por regras de caminho e de conteúdo; não substitui revisão humana final antes da publicação."
+  ]
+}

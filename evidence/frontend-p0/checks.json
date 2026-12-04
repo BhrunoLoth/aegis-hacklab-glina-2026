@@ -1,0 +1,42 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "frontend-p0-checks",
+  "stage": "FRONTEND-P0",
+  "scenario": "Integração visual Égide em Quatro Faces: suíte completa, testes de renderização da interface com resultados reais do núcleo, build e integridade das regras",
+  "commit": "f06115098b0e4e9e5383422b4ed864d18df58cbb",
+  "timestamp": "2026-12-03T18:02:23.996Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "suíte completa: testes executados",
+      "status": "PASS",
+      "detail": "269"
+    },
+    {
+      "check": "suíte completa: falhas",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "interface (SSR, sem navegador): testes aprovados",
+      "status": "PASS",
+      "detail": "10/10"
+    },
+    {
+      "check": "integridade rules-v1.0 (Git) e rules-v1.1 (árvore)",
+      "status": "PASS",
+      "detail": "2/2"
+    },
+    {
+      "check": "build web",
+      "status": "PASS",
+      "detail": "build web ok: 555 módulos de entrada, saída em apps/web/dist"
+    }
+  ],
+  "limitations": [
+    "Sem teste em navegador (Chromium suspenso): responsividade, contraste real e leitor de tela não foram validados.",
+    "Renderização estática (SSR) não equivale a teste em navegador."
+  ]
+}

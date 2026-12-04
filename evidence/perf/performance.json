@@ -1,0 +1,109 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "performance",
+  "stage": "REGULATORY-CLEARANCE",
+  "scenario": "Desempenho do build web (divisão por rota + tradução padrão do zod) e tempos em navegador real, sem restrição e com perfil modesto emulado",
+  "commit": "62c77e3f880519de0b61294e9d2d8d5246c26594",
+  "timestamp": "2026-12-04T15:53:16.464Z",
+  "tools": {
+    "node": "24.16.0",
+    "condicoes": "{\"servidor\":\"tools/e2e/serve-static.ts em 127.0.0.1 (sem compressão HTTP)\",\"navegador\":\"Chromium headless do Playwright\",\"viewport\":{\"width\":1280,\"height\":720},\"perfil_modesto\":\"CDP: Emulation.setCPUThrottlingRate 4; Network.emulateNetworkConditions latência 150 ms, 1,6 Mbit/s descida, 750 kbit/s su"
+  },
+  "results": [
+    {
+      "check": "JS total gerado",
+      "status": "PASS",
+      "detail": "933.9 KiB (gzip 288.2 KiB, brotli 246.6 KiB) em 12 arquivos; antes desta etapa: 919,5 KiB (gzip 241,5 KiB) em 1 arquivo"
+    },
+    {
+      "check": "arquivo chunks/chunk-PZ6HQTDJ.js",
+      "status": "PASS",
+      "detail": "464.9 KiB (gzip 141.2 KiB)"
+    },
+    {
+      "check": "arquivo app.js",
+      "status": "PASS",
+      "detail": "240.6 KiB (gzip 74.7 KiB)"
+    },
+    {
+      "check": "arquivo chunks/chunk-ZFAEBBSK.js",
+      "status": "PASS",
+      "detail": "121.9 KiB (gzip 35.9 KiB)"
+    },
+    {
+      "check": "arquivo chunks/anatomy-V6QTUUCK.js",
+      "status": "PASS",
+      "detail": "35.0 KiB (gzip 9.5 KiB)"
+    },
+    {
+      "check": "arquivo chunks/chunk-QJKM5XWI.js",
+      "status": "PASS",
+      "detail": "33.1 KiB (gzip 13.8 KiB)"
+    },
+    {
+      "check": "arquivo chunks/banca-GIIC34PL.js",
+      "status": "PASS",
+      "detail": "19.0 KiB (gzip 5.4 KiB)"
+    },
+    {
+      "check": "maiores pacotes no bundle",
+      "status": "PASS",
+      "detail": "react-dom 204.3 KiB; viem 195.8 KiB; zod 188.6 KiB; apps/web (próprio) 143.7 KiB; @aegis/core (próprio) 79.4 KiB; ox 48.1 KiB"
+    },
+    {
+      "check": "local_sem_restricao: rota inicio",
+      "status": "PASS",
+      "detail": "visível em 336 ms; JS decodificado 879.1 KiB"
+    },
+    {
+      "check": "local_sem_restricao: rota anatomia",
+      "status": "PASS",
+      "detail": "visível em 399 ms; JS decodificado 914.1 KiB"
+    },
+    {
+      "check": "local_sem_restricao: rota trust_explorer",
+      "status": "PASS",
+      "detail": "visível em 19 ms; JS decodificado 933.1 KiB"
+    },
+    {
+      "check": "local_sem_restricao: caso do bônus (mediana de 5)",
+      "status": "PASS",
+      "detail": "173 ms"
+    },
+    {
+      "check": "local_sem_restricao: verificação de link (mediana de 5)",
+      "status": "PASS",
+      "detail": "220 ms"
+    },
+    {
+      "check": "perfil_modesto_emulado: rota inicio",
+      "status": "PASS",
+      "detail": "visível em 5585 ms; JS decodificado 879.1 KiB"
+    },
+    {
+      "check": "perfil_modesto_emulado: rota anatomia",
+      "status": "PASS",
+      "detail": "visível em 579 ms; JS decodificado 914.1 KiB"
+    },
+    {
+      "check": "perfil_modesto_emulado: rota trust_explorer",
+      "status": "PASS",
+      "detail": "visível em 44 ms; JS decodificado 914.1 KiB"
+    },
+    {
+      "check": "perfil_modesto_emulado: caso do bônus (mediana de 5)",
+      "status": "PASS",
+      "detail": "729 ms"
+    },
+    {
+      "check": "perfil_modesto_emulado: verificação de link (mediana de 5)",
+      "status": "PASS",
+      "detail": "1482 ms"
+    }
+  ],
+  "limitations": [
+    "Medições numa única máquina, servidor local sem compressão HTTP; uma hospedagem com gzip/brotli transfere menos bytes.",
+    "Perfil modesto é emulação do Chromium (CPU 4× e rede limitada), não um aparelho real.",
+    "Não valida a meta de dez segundos com pessoas: tempo de compreensão humana não foi medido."
+  ]
+}

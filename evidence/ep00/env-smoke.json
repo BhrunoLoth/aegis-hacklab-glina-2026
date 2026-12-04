@@ -1,0 +1,35 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep00-env-smoke",
+  "stage": "EP-00",
+  "scenario": "Smoke de ambiente local (Windows nativo)",
+  "commit": "d07fbbfe262fc7c919c07a8306da539cdf259a7b",
+  "timestamp": "2026-12-03T11:46:11.373Z",
+  "tools": {
+    "node": "24.16.0",
+    "sqlite": "3.53.0",
+    "openssl": "3.5.6",
+    "platform": "win32-x64"
+  },
+  "results": [
+    {
+      "check": "node>=24.16 <25",
+      "status": "PASS",
+      "detail": "24.16.0"
+    },
+    {
+      "check": "node:sqlite em memória",
+      "status": "PASS",
+      "detail": "SQLite 3.53.0"
+    },
+    {
+      "check": "crypto.scrypt N=16384 r=8 p=1",
+      "status": "PASS",
+      "detail": "parâmetros provisórios; definitivos no EP-02"
+    }
+  ],
+  "limitations": [
+    "Smoke de primitivas do ambiente; não testa funcionalidades do produto.",
+    "Parâmetros de scrypt provisórios."
+  ]
+}

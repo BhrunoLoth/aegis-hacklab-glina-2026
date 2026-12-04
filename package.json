@@ -1,0 +1,54 @@
+{
+  "name": "aegis-d10",
+  "version": "0.0.0",
+  "private": true,
+  "description": "AEGIS v3.2 — Human-Centered Financial Cybersecurity (HackLab Glina 2026, D10). Licença ainda não definida.",
+  "type": "module",
+  "workspaces": [
+    "packages/core",
+    "apps/web",
+    "apps/lab"
+  ],
+  "engines": {
+    "node": ">=24.16.0 <25",
+    "npm": ">=11"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc -p packages/core && tsc -p apps/lab && tsc -p apps/web && tsc -p tools",
+    "test": "node --test --test-reporter=spec \"packages/core/test/**/*.test.ts\" \"apps/lab/test/**/*.test.ts\" \"tools/test/**/*.test.ts\"",
+    "build": "npm run build -w @aegis/web",
+    "smoke": "node tools/smoke/env-smoke.ts",
+    "sbom": "node tools/sbom/generate-sbom.ts && node tools/sbom/generate-sbom.ts contracts docs/sbom/sbom-contracts.cdx.json",
+    "typecheck:contracts": "tsc -p contracts",
+    "smoke:evm": "node tools/suspended.ts evm && npm run smoke:evm --prefix contracts",
+    "check": "npm run lint && npm run typecheck && npm test && npm run build",
+    "e2e": "node tools/e2e/run.ts test",
+    "e2e:install": "node tools/e2e/run.ts install",
+    "mutation": "node tools/mutation/run-mutations.ts",
+    "issue:demo": "node tools/issuer/issue-demo.ts",
+    "evidence:ep01": "node tools/evidence/collect-ep01.ts",
+    "test:lab-local": "node --test --test-reporter=spec \"apps/lab/test-local/**/*.test.ts\"",
+    "lab": "node apps/lab/src/main.ts",
+    "preview:web": "npm run build && node tools/e2e/serve-static.ts 4321",
+    "test:lab-load": "node tools/lab/load-test.ts",
+    "homolog:ep04": "node tools/homolog/ep04.ts",
+    "evidence:ep04": "node tools/evidence/collect-ep04.ts",
+    "anchor:dry-run": "node tools/anchor/publish-anchor.ts"
+  },
+  "overrides": {
+    "ws": "8.23.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.65.2",
+    "@types/express": "5.0.6",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.2",
+    "eslint": "10.16.0",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0"
+  }
+}

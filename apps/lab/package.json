@@ -1,0 +1,14 @@
+{
+  "name": "@aegis/lab",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Laboratório próprio Breach-to-Shield (somente 127.0.0.1). EP-00: apenas esqueleto da versão corrigida; baseline vulnerável NÃO implementada.",
+  "scripts": {
+    "start": "node src/main.ts"
+  },
+  "dependencies": {
+    "@aegis/core": "0.0.0",
+    "express": "5.3.0"
+  }
+}

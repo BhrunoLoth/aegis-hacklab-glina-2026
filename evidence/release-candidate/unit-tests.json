@@ -1,0 +1,37 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "rc-unit-tests",
+  "stage": "RELEASE-READINESS",
+  "scenario": "Suítes node:test com rules-v1.3 e os módulos da EP-04 (modelo semântico, ancoragem com transportes simulados, executor v13 com fixtures); log TAP completo em evidence/release-candidate/logs/suite.tap",
+  "commit": "57267e74c21a2fe910620160c4a4685867e03edd",
+  "timestamp": "2026-12-04T16:18:39.368Z",
+  "tools": {
+    "node": "24.16.0"
+  },
+  "results": [
+    {
+      "check": "testes executados",
+      "status": "PASS",
+      "detail": "438"
+    },
+    {
+      "check": "testes aprovados",
+      "status": "PASS",
+      "detail": "438"
+    },
+    {
+      "check": "falhas (nomeadas)",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "check": "evidências versionadas: schema e sanitização",
+      "status": "PASS",
+      "detail": "60 arquivos JSON versionados conferidos"
+    }
+  ],
+  "limitations": [
+    "rules-v1.3 não foi avaliada em conjunto independente; os casos da auditoria R32/AF são de desenvolvimento e regressão.",
+    "Sem testes em navegador (Chromium suspenso)."
+  ]
+}

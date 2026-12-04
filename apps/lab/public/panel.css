@@ -1,0 +1,63 @@
+:root {
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  color: #1a1a1a;
+}
+body {
+  margin: 0;
+}
+.scenario {
+  background: #7a1d1d;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  text-align: center;
+}
+main {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+label {
+  display: block;
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+input {
+  font-size: 1rem;
+  padding: 0.4rem;
+}
+button {
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+button.link {
+  background: none;
+  border: none;
+  color: #0b4f9c;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+}
+:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+.warn {
+  background: #fff4d6;
+  padding: 0.5rem 0.75rem;
+}
+.mono {
+  font-family: ui-monospace, Consolas, monospace;
+  overflow-wrap: anywhere;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+th,
+td {
+  border: 1px solid #8a8a8a;
+  padding: 0.4rem;
+  vertical-align: top;
+  text-align: left;
+}

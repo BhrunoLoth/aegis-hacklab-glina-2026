@@ -1,0 +1,58 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep00-evm-smoke",
+  "stage": "EP-00",
+  "scenario": "EVM local descartável (Hardhat 3 / EDR em processo), sem compilação Solidity",
+  "commit": "85b2d7cc6567d6ae05af38cfeb314605172ff210",
+  "timestamp": "2026-12-03T07:33:06.033Z",
+  "tools": {
+    "node": "24.16.0",
+    "hardhat": "3.24.0",
+    "edr": "0.26.0",
+    "viem": "2.58.8"
+  },
+  "results": [
+    {
+      "check": "chainId local (31337)",
+      "status": "PASS",
+      "detail": "31337"
+    },
+    {
+      "check": "contas de teste locais disponíveis",
+      "status": "PASS",
+      "detail": "20 contas"
+    },
+    {
+      "check": "transação local confirmada",
+      "status": "PASS",
+      "detail": "bloco 1"
+    },
+    {
+      "check": "destino recebeu exatamente 1 ETH de teste",
+      "status": "PASS"
+    },
+    {
+      "check": "origem debitada em 1 ETH + gás",
+      "status": "PASS",
+      "detail": "gás 21000 unidades"
+    },
+    {
+      "check": "snapshot/revert restaura saldos e bloco",
+      "status": "PASS"
+    },
+    {
+      "check": "nenhum artefato de compilação gerado (sem solc)",
+      "status": "PASS"
+    },
+    {
+      "check": "nenhuma requisição externa durante o smoke (fetch)",
+      "status": "PASS",
+      "detail": "0"
+    }
+  ],
+  "limitations": [
+    "Valores em ETH de teste do simulador local; nenhum ativo real ou rede pública.",
+    "Sem contratos: transferência nativa apenas. ERC-20 e allowance dependem de compilação (solc pendente).",
+    "A guarda de rede cobre apenas fetch global; não é prova de isolamento total de rede."
+  ]
+}

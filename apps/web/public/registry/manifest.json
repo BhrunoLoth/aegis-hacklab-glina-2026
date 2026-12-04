@@ -1,0 +1,135 @@
+{
+  "schema": "aegis.manifest/v1",
+  "environment": "local-preview",
+  "issuerId": "aurora-ficticia",
+  "issuerName": "Aurora Investimentos (empresa fictícia)",
+  "registryVersion": 5,
+  "issuedAt": "2026-12-03T11:33:35Z",
+  "expiresAt": "2027-01-17T11:33:35Z",
+  "entries": [
+    {
+      "entryId": "url-portal",
+      "label": "Portal do investidor",
+      "status": "ACTIVE",
+      "validUntil": "2027-12-03T11:33:35Z",
+      "kind": "url",
+      "display": "https://portal.aurora-invest.example/investidor",
+      "valueHash": "0x9dff55349e346f36cbd2ee76d424f375b55eb43feb043e6f0401949e18fc0554"
+    },
+    {
+      "entryId": "url-comunicados",
+      "label": "Página de comunicados oficiais",
+      "status": "ACTIVE",
+      "validUntil": "2027-12-03T11:33:35Z",
+      "kind": "url",
+      "display": "https://aurora-invest.example/comunicados?canal=oficial",
+      "valueHash": "0xe5a37451a79d9f7b0d23b1f697ddce700cd5b0296e936932082c9e7e03b7b311"
+    },
+    {
+      "entryId": "url-campanha-2026",
+      "label": "Campanha promocional 2026",
+      "status": "REVOKED",
+      "validUntil": "2027-12-03T11:33:35Z",
+      "revokedAt": "2026-12-02T11:33:35Z",
+      "revocationReason": "Campanha encerrada; o endereço foi desativado pela empresa.",
+      "kind": "url",
+      "display": "https://promo.aurora-invest.example/campanha-2026",
+      "valueHash": "0x8327ae5bb6ecbb006c8fed9bb587400782593f85c6df7d5049bfeecfa29c09ef"
+    },
+    {
+      "entryId": "wallet-tesouraria",
+      "label": "Carteira de recebimento da tesouraria",
+      "address": "0x8bdC9984149A40e4F387ABec7f49b9F5101dfAF0",
+      "chainId": 11155111,
+      "networkName": "Sepolia (rede de teste)",
+      "uses": [
+        "deposit"
+      ],
+      "status": "ACTIVE",
+      "validUntil": "2027-12-03T11:33:35Z",
+      "kind": "wallet",
+      "valueHash": "0x54012f5c1720868ddfc38993ff0d5c6d76bd17ae979f4d0b45003a2a41907b39"
+    },
+    {
+      "entryId": "notice-assembleia",
+      "label": "Convocação de assembleia",
+      "code": "AUR-7K2M-Q9PX",
+      "channel": "email",
+      "title": "Convocação de assembleia de cotistas",
+      "publishedAt": "2026-12-03T11:33:35Z",
+      "text": "Aurora Investimentos informa: a assembleia de cotistas do fundo Aurora Renda (fictício) será realizada em 15/12/2026, às 10h, exclusivamente pelo aplicativo oficial.\nNão solicitamos senhas, códigos ou transferências por e-mail.",
+      "status": "ACTIVE",
+      "validUntil": "2027-12-03T11:33:35Z",
+      "kind": "notice",
+      "textHash": "0xa055f9f471e7e3acd1969ddf2a4c6330fe1e7dc0d0e4810d83b1262901de85f9",
+      "valueHash": "0x89125f98450a00b189a9713ed55df467b6ebf1c5a617305182c8753bb6475de0"
+    },
+    {
+      "entryId": "notice-prazo",
+      "label": "Prazo de atualização cadastral",
+      "code": "AUR-5NVR-2ZQB",
+      "channel": "app",
+      "title": "Prazo de atualização cadastral",
+      "publishedAt": "2026-12-03T11:33:35Z",
+      "text": "Atenção: o prazo para atualização cadastral termina hoje às 23h59. Faça a atualização somente pelo aplicativo oficial.",
+      "status": "ACTIVE",
+      "validUntil": "2027-12-03T11:33:35Z",
+      "kind": "notice",
+      "textHash": "0x3d7db55d6a344a96cf5d58e80633ad282a43599b1723cd60b758745f9615751f",
+      "valueHash": "0xbd417556f182df6cfb260d9a9126812192dd78890e2f94945455f0281a9fa7bb"
+    },
+    {
+      "entryId": "notice-horario",
+      "label": "Horário de atendimento de fim de ano",
+      "code": "AUR-3HWD-8T4C",
+      "channel": "sms",
+      "title": "Horário de atendimento de fim de ano",
+      "publishedAt": "2026-11-26T11:33:35Z",
+      "text": "Nosso atendimento funcionará em horário reduzido entre 24/12 e 02/01.",
+      "status": "REVOKED",
+      "validUntil": "2027-12-03T11:33:35Z",
+      "revokedAt": "2026-12-02T11:33:35Z",
+      "revocationReason": "Substituído por um novo comunicado com horários corrigidos.",
+      "kind": "notice",
+      "textHash": "0xaab4e9ec3e086b9784d5b3bb6d8cf3790c48d2fefede73eca9334541cde6161c",
+      "valueHash": "0x94a3e09a66ad280da565a90102710bf5feb51bceed88ca00e6bcc339a9bf16c0"
+    },
+    {
+      "entryId": "token-abrl",
+      "address": "0x40b6c7B256386b4E53b9bA12f302AA892d132e42",
+      "chainId": 11155111,
+      "symbol": "aBRL",
+      "name": "Aurora Real Digital (fictício)",
+      "decimals": 6,
+      "label": "Token aBRL (fictício)",
+      "status": "ACTIVE",
+      "validUntil": "2027-12-03T11:33:35Z",
+      "kind": "token",
+      "valueHash": "0xcddb885e5ab0d9d47804e69272970aa0dbbdfc5417fd4b56e40cc88b7838afd2"
+    },
+    {
+      "entryId": "spender-custodia",
+      "address": "0x07FE4b691beaB7dA81770221bb10d79018A76441",
+      "chainId": 11155111,
+      "allowanceCeilings": {
+        "token-abrl": "10000000000"
+      },
+      "label": "Contrato de custódia Aurora (fictício)",
+      "status": "ACTIVE",
+      "validUntil": "2027-12-03T11:33:35Z",
+      "kind": "spender",
+      "valueHash": "0xecb1c2d223b70a875118e06f5bb477a735a7c2125f1743cd8443d3e4f923a295"
+    },
+    {
+      "entryId": "doc-informe-2026",
+      "label": "Informe de rendimentos 2026",
+      "fileName": "informe-2026-oficial-ficticio.pdf",
+      "status": "ACTIVE",
+      "validUntil": "2027-12-03T11:33:35Z",
+      "kind": "document",
+      "sha256": "399f655aadc0a77034ba92fc152474d321dec253c3921cf61994db23a4990f63",
+      "sizeBytes": 1064,
+      "valueHash": "0xf725ea2a7edf29090cbc8eb5675b85a5ecbd17a85ca14950f0b8fd1ace3a32a6"
+    }
+  ]
+}

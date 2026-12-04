@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AEGIS Lab — painel institucional (fictício)</title>
+    <link rel="stylesheet" href="./panel.css" />
+  </head>
+  <body>
+    <div class="scenario" role="note">
+      Laboratório LOCAL e FICTÍCIO da “Aurora Investimentos” (127.0.0.1). Não é um sistema real.
+    </div>
+    <main>
+      <h1>Painel institucional — fábrica do selo</h1>
+      <section id="login-section" aria-labelledby="login-title">
+        <h2 id="login-title">Entrar</h2>
+        <form id="login-form">
+          <label for="username">Usuário</label>
+          <input id="username" autocomplete="username" required />
+          <label for="password">Senha</label>
+          <input id="password" type="password" autocomplete="current-password" required />
+          <button type="submit">Entrar</button>
+        </form>
+        <p id="login-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section id="app-section" hidden>
+        <p>Sessão: <strong id="who"></strong> <button type="button" id="logout">Sair</button></p>
+
+        <h2>Rascunhos do registro oficial</h2>
+        <ul id="drafts"></ul>
+
+        <section id="review" hidden aria-labelledby="review-title">
+          <h2 id="review-title">Revisão para aprovação</h2>
+          <p class="warn">
+            Confira cada item. A assinatura do aprovador vale exatamente para o conteúdo e o digest abaixo; qualquer
+            alteração posterior exige nova aprovação. Desconfie de pedidos urgentes por canais paralelos.
+          </p>
+          <dl>
+            <dt>Finalidade</dt>
+            <dd id="r-purpose"></dd>
+            <dt>Emissor e versão</dt>
+            <dd id="r-version"></dd>
+            <dt>Digest do conteúdo</dt>
+            <dd id="r-digest" class="mono"></dd>
+          </dl>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Alteração</th>
+                <th scope="col">Conteúdo</th>
+                <th scope="col">Canal afetado</th>
+                <th scope="col">Consequência</th>
+              </tr>
+            </thead>
+            <tbody id="r-lines"></tbody>
+          </table>
+          <p>
+            Para aprovar, use a ferramenta do aprovador (a chave não fica neste servidor), que recalcula este
+            resumo a partir do conteúdo bruto antes de assinar.
+          </p>
+        </section>
+
+        <h2>Meus documentos</h2>
+        <ul id="docs"></ul>
+      </section>
+    </main>
+    <script src="./panel.js" type="module"></script>
+  </body>
+</html>

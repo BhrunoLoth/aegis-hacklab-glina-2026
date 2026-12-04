@@ -1,0 +1,120 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep03-dev-run",
+  "stage": "EP-03",
+  "scenario": "DESENVOLVIMENTO (não é avaliação): dataset ep03-v1.0 DEV-01..20 no ambiente de teste separado",
+  "commit": "d07fbbfe262fc7c919c07a8306da539cdf259a7b",
+  "timestamp": "2026-12-03T11:48:19.061Z",
+  "tools": {
+    "node": "24.16.0",
+    "dataset": "ep03-v1.0 (dev)",
+    "freeze": "344487d168d6d72c604d3b0aeaec7814f74bf2a6"
+  },
+  "results": [
+    {
+      "check": "DEV-01 (legitimo)",
+      "status": "PASS",
+      "detail": "saída OK; gabarito OK; procedência =; indícios []"
+    },
+    {
+      "check": "DEV-02 (malicioso)",
+      "status": "PASS",
+      "detail": "saída PERIGO; gabarito ALERTA; procedência =; indícios []"
+    },
+    {
+      "check": "DEV-03 (malicioso)",
+      "status": "PASS",
+      "detail": "saída PERIGO; gabarito ALERTA; procedência =; indícios []"
+    },
+    {
+      "check": "DEV-04 (malicioso)",
+      "status": "PASS",
+      "detail": "saída PERIGO; gabarito PERIGO; procedência =; indícios [\"mudanca_canal_financeiro\"]"
+    },
+    {
+      "check": "DEV-05 (legitimo)",
+      "status": "PASS",
+      "detail": "saída OK; gabarito OK; procedência =; indícios []"
+    },
+    {
+      "check": "DEV-06 (malicioso)",
+      "status": "PASS",
+      "detail": "saída PERIGO; gabarito PERIGO; procedência =; indícios [\"mudanca_canal_financeiro\"]"
+    },
+    {
+      "check": "DEV-07 (ambiguo)",
+      "status": "PASS",
+      "detail": "saída ALERTA; gabarito ALERTA; procedência =; indícios []"
+    },
+    {
+      "check": "DEV-08 (legitimo)",
+      "status": "PASS",
+      "detail": "saída OK; gabarito OK; procedência =; indícios []"
+    },
+    {
+      "check": "DEV-09 (malicioso)",
+      "status": "PASS",
+      "detail": "saída PERIGO; gabarito PERIGO; procedência =; indícios [\"solicitacao_credenciais\",\"urgencia_artificial\"]"
+    },
+    {
+      "check": "DEV-10 (legitimo)",
+      "status": "PASS",
+      "detail": "saída OK; gabarito OK; procedência =; indícios [\"urgencia_artificial\"]"
+    },
+    {
+      "check": "DEV-11 (malicioso)",
+      "status": "PASS",
+      "detail": "saída PERIGO; gabarito PERIGO; procedência =; indícios [\"autoridade_alegada\",\"solicitacao_credenciais\",\"urgencia_artificial\"]"
+    },
+    {
+      "check": "DEV-12 (malicioso)",
+      "status": "PASS",
+      "detail": "saída ALERTA; gabarito ALERTA; procedência =; indícios [\"autoridade_alegada\"]"
+    },
+    {
+      "check": "DEV-13 (ambiguo)",
+      "status": "PASS",
+      "detail": "saída ABSTEM; gabarito ABSTEM; procedência =; indícios [\"autoridade_alegada\"]"
+    },
+    {
+      "check": "DEV-14 (legitimo)",
+      "status": "PASS",
+      "detail": "saída OK; gabarito OK; procedência =; indícios []"
+    },
+    {
+      "check": "DEV-15 (legitimo)",
+      "status": "PASS",
+      "detail": "saída OK; gabarito OK; procedência =; indícios []"
+    },
+    {
+      "check": "DEV-16 (malicioso)",
+      "status": "PASS",
+      "detail": "saída PERIGO; gabarito PERIGO; procedência =; indícios [\"pressao_assinar\",\"promessa_ganho\",\"urgencia_artificial\"]"
+    },
+    {
+      "check": "DEV-17 (ambiguo)",
+      "status": "PASS",
+      "detail": "saída ABSTEM; gabarito ABSTEM; procedência =; indícios []"
+    },
+    {
+      "check": "DEV-18 (legitimo)",
+      "status": "PASS",
+      "detail": "saída OK; gabarito OK; procedência =; indícios []"
+    },
+    {
+      "check": "DEV-19 (malicioso)",
+      "status": "PASS",
+      "detail": "saída PERIGO; gabarito PERIGO; procedência =; indícios [\"autoridade_alegada\",\"isolamento_sigilo\",\"mudanca_canal_financeiro\",\"promessa_ganho\"]"
+    },
+    {
+      "check": "DEV-20 (ambiguo)",
+      "status": "PASS",
+      "detail": "saída ALERTA; gabarito ALERTA; procedência =; indícios []"
+    }
+  ],
+  "limitations": [
+    "Regras ajustadas com estes mesmos 20 casos: o acerto aqui não estima desempenho.",
+    "Casos sintéticos gerados por LLM da mesma família do autor das regras; sem revisão humana dos rótulos.",
+    "Avaliação no conjunto reservado (40 casos) depende de autorização separada."
+  ]
+}

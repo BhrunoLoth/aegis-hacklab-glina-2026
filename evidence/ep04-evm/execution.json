@@ -1,0 +1,117 @@
+{
+  "schema": "aegis.evidence/v1",
+  "id": "ep04-evm-execution",
+  "stage": "EP-04",
+  "scenario": "Execução EVM local registrada (EDR em processo) — não é execução ao vivo nem estado atual de blockchain pública. Token AegisReferenceToken (solc 0.8.30+commit.73712a01), 16 casos com snapshot/revert, comparados ao modelo semântico",
+  "commit": "84b8fe499eb753bb9b3cab780a86d925c7b3c50e",
+  "timestamp": "2026-12-04T03:23:53.624Z",
+  "tools": {
+    "node": "24.16.0",
+    "hardhat": "3.24.0",
+    "edr": "0.26.0",
+    "viem": "2.58.8",
+    "solc": "0.8.30+commit.73712a01"
+  },
+  "results": [
+    {
+      "check": "binário do solc confere com a lista oficial (sha256)",
+      "status": "PASS",
+      "detail": "solc-windows-amd64-v0.8.30+commit.73712a01.exe: ccbd3ed44d5fbd26…"
+    },
+    {
+      "check": "bytecode implantado = artefato compilado",
+      "status": "PASS",
+      "detail": "runtime keccak 0x4bdde78819d67934…"
+    },
+    {
+      "check": "C01 transfer de 1.500 aBRL-REF",
+      "status": "PASS",
+      "detail": "EVM success; modelo APLICADO; concorda"
+    },
+    {
+      "check": "C02 transfer acima do saldo (5.000,000001)",
+      "status": "PASS",
+      "detail": "EVM reverted (InsufficientBalance); modelo REJEITADO; concorda"
+    },
+    {
+      "check": "C03 transfer do saldo exato (fronteira)",
+      "status": "PASS",
+      "detail": "EVM success; modelo APLICADO; concorda"
+    },
+    {
+      "check": "C04 transfer de valor zero (fronteira)",
+      "status": "PASS",
+      "detail": "EVM success; modelo APLICADO; concorda"
+    },
+    {
+      "check": "C05 transfer para o endereço zero (parâmetro inválido)",
+      "status": "PASS",
+      "detail": "EVM reverted (ZeroAddress); modelo INVALIDO; concorda"
+    },
+    {
+      "check": "C06 approve limitado de 2.000 (nenhum saldo se move)",
+      "status": "PASS",
+      "detail": "EVM success; modelo APLICADO; concorda"
+    },
+    {
+      "check": "C07 approve de 300 depois de 2.000 (substitui, não soma)",
+      "status": "PASS",
+      "detail": "EVM success; modelo APLICADO; concorda"
+    },
+    {
+      "check": "C08 approve ilimitado (2^256-1): autoriza, mas não movimenta",
+      "status": "PASS",
+      "detail": "EVM success; modelo APLICADO; concorda"
+    },
+    {
+      "check": "C09 approve(0) revoga permissão ilimitada",
+      "status": "PASS",
+      "detail": "EVM success; modelo APLICADO; concorda"
+    },
+    {
+      "check": "C10 approve para o endereço zero (parâmetro inválido)",
+      "status": "PASS",
+      "detail": "EVM reverted (ZeroAddress); modelo INVALIDO; concorda"
+    },
+    {
+      "check": "C11 transferFrom com permissão ilimitada: movimentação efetiva de todo o saldo",
+      "status": "PASS",
+      "detail": "EVM success; modelo APLICADO; concorda"
+    },
+    {
+      "check": "C12 transferFrom consome permissão limitada (1.000 → 600)",
+      "status": "PASS",
+      "detail": "EVM success; modelo APLICADO; concorda"
+    },
+    {
+      "check": "C13 transferFrom acima da permissão (revertida)",
+      "status": "PASS",
+      "detail": "EVM reverted (InsufficientAllowance); modelo REJEITADO; concorda"
+    },
+    {
+      "check": "C14 transferFrom acima do saldo com permissão ilimitada (revertida)",
+      "status": "PASS",
+      "detail": "EVM reverted (InsufficientBalance); modelo REJEITADO; concorda"
+    },
+    {
+      "check": "C15 transferFrom sem nenhuma permissão (revertida)",
+      "status": "PASS",
+      "detail": "EVM reverted (InsufficientAllowance); modelo REJEITADO; concorda"
+    },
+    {
+      "check": "C16 calldata truncada para transfer (parâmetros malformados)",
+      "status": "PASS",
+      "detail": "EVM reverted (revert sem dados (decodificação de ABI falhou)); modelo NAO_MODELADO; concorda"
+    },
+    {
+      "check": "nenhuma requisição externa (fetch)",
+      "status": "PASS",
+      "detail": "0"
+    }
+  ],
+  "limitations": [
+    "Token de referência próprio: o resultado não vale para contratos arbitrários (taxas, bloqueios, hooks, proxies, retorno sem revert).",
+    "Rede simulada local (chainId 31337): não representa o estado atual de nenhuma blockchain pública.",
+    "Evidência registrada: a demonstração pública exibe este registro; nenhuma EVM é distribuída nem executada no navegador."
+  ]
+}

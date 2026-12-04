@@ -20,6 +20,8 @@
 
 Cuidado ao apresentar: os cinco princípios são valores da marca, não as dimensões da análise. As dimensões continuam sendo quatro.
 
+**Gravar a partir da demo pública:** https://aegis-hacklab-glina-2026.pages.dev. Para o caso do bônus, abrir o link direto numa aba nova: `/#/?caso=bonus`. Se abrir a Ajuda durante a gravação, feche-a antes de trocar de tela (achado M-01).
+
 ## 2. Roteiro do vídeo (até 3 minutos)
 
 | Tempo | Tela (produto real) | O que mostrar | Fala sugerida |
@@ -57,7 +59,7 @@ Cuidado ao apresentar: os cinco princípios são valores da marca, não as dimen
 - "aprovado pela CVM";
 - "conforme WCAG";
 - qualquer métrica da rules-v1.3;
-- "testado com usuários";
+- "validado com usuários" sem a ressalva "rodada qualitativa com cinco pessoas"; nunca dizer "adotado" nem "em uso";
 - "tempo de decisão de 10 s medido".
 
 ## 4. Limitações que devem ser declaradas (no vídeo ou na página)
@@ -66,7 +68,7 @@ Cuidado ao apresentar: os cinco princípios são valores da marca, não as dimen
 2. Os sinais de engenharia social são indícios, não prova de fraude. A ausência de sinais não prova segurança.
 3. A EVM registrada vale para o token de referência próprio, em rede simulada local. Não vale para contratos arbitrários.
 4. A Sepolia é rede de teste, com ativos fictícios. A consulta de atualidade usa um único provedor (PublicNode).
-5. Não houve teste com usuários: a compreensão dos alertas e o tempo de decisão não foram medidos.
+5. Houve só uma rodada qualitativa com cinco pessoas; compreensão e tempo de decisão não foram medidos formalmente (`docs/AEGIS_HUMAN_VALIDATION_REPORT.md`).
 6. Empresa, carteiras, tokens, comunicados e documentos são fictícios.
 
 ## 5. Links de evidência (no repositório público, depois de autorizado)

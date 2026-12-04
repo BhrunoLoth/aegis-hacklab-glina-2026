@@ -1,0 +1,51 @@
+Conferência de integridade da demo pública — 2026-12-04T17:56:50Z
+Manifesto: .tools/release/site-manifest.sha256 (sha256 866da47c83eba03e7f2780c7c1baedda444b6d06f703e6049a18190d89c0f19d), 87 arquivos (31 sem as variantes .br/.gz pré-comprimidas)
+OK   app.js
+OK   app.js.LEGAL.txt
+OK   brand/aegis-lockup-horizontal-dark.svg
+OK   brand/aegis-lockup-horizontal-light.svg
+OK   brand/aegis-symbol-dark.svg
+OK   brand/aegis-symbol-light.svg
+OK   brand/favicon.svg
+OK   chunks/anatomy-PS4DIDGP.js
+OK   chunks/banca-ICTGV4UO.js
+OK   chunks/ccip-BFNXAF6D.js
+OK   chunks/chunk-DCANE7XH.js
+OK   chunks/chunk-PZERXACS.js
+OK   chunks/chunk-PZERXACS.js.LEGAL.txt
+OK   chunks/chunk-QJKM5XWI.js
+OK   chunks/chunk-QJKM5XWI.js.LEGAL.txt
+OK   chunks/chunk-XOFOQJX4.js
+OK   chunks/chunk-YKNHEAID.js
+OK   chunks/chunk-YKNHEAID.js.LEGAL.txt
+OK   chunks/chunk-ZFAEBBSK.js
+OK   chunks/native-33HNOOAD.js
+OK   chunks/secp256k1-L6RNSHMP.js
+OK   evidence/banca.json
+OK   evidence/evm-observations.json
+OK   examples/informe-2026-alterado-ficticio.pdf
+OK   examples/informe-2026-oficial-ficticio.pdf
+OK   headers.json
+OK   index.html
+OK   registry/anchor.json
+OK   registry/manifest.json
+OK   styles.css
+_headers: consumido pelo Cloudflare Pages (aplicado como cabeçalhos; não é servido como arquivo)
+--- cabeçalhos reais de / ---
+HTTP/1.1 200 OK
+Strict-Transport-Security: max-age=31536000
+content-security-policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://ethereum-sepolia-rpc.publicnode.com; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+referrer-policy: no-referrer
+x-content-type-options: nosniff
+x-frame-options: DENY
+--- http -> https ---
+HTTP/1.1 301 Moved Permanently
+Location: https://aegis-hacklab-glina-2026.pages.dev/
+--- caminhos privados (devem devolver só o index.html do app, nunca o conteúdo) ---
+OK   apps/lab/src/baseline/app.ts -> index.html (fallback do app)
+OK   docs/internal/RESPOSTA_ORGANIZACAO_TRANSCRICAO.md -> index.html (fallback do app)
+OK   .env -> index.html (fallback do app)
+OK   docs/v13/AEGIS_EVAL_V13_SCHEMA.json -> index.html (fallback do app)

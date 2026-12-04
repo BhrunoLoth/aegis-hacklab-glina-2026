@@ -34,6 +34,12 @@ Os cinco princípios são valores da marca. **Não** são dimensões operacionai
 
 > AEGIS é um verificador preventivo para investidores. Antes de clicar, pagar ou assinar, a pessoa cola um link, carteira, código, mensagem, PDF ou transação, e o AEGIS confere tudo no próprio navegador contra o registro assinado da instituição. O resultado vem em quatro dimensões independentes: procedência, validade e atualidade, sinais de engenharia social e o que uma assinatura autorizaria. Nenhuma dimensão compensa a outra. A atualidade do registro pode ser observada, sob demanda, num contrato publicado na rede de teste Sepolia. O projeto inclui laboratório próprio com falhas corrigidas e testadas, execução EVM local de um token de referência, exercício de resposta a incidente e avaliação científica com limitações declaradas. Empresa, carteiras, tokens e comunicados são fictícios.
 
+## Links públicos
+
+- Demo: https://aegis-hacklab-glina-2026.pages.dev
+- Caso do bônus: https://aegis-hacklab-glina-2026.pages.dev/#/?caso=bonus
+- Repositório: https://github.com/BhrunoLoth/aegis-hacklab-glina-2026
+
 ## (vi) Detalhes técnicos
 
 **Experiência para iniciantes e especialistas:**
@@ -65,12 +71,18 @@ Todos veem o mesmo resultado. Os detalhes técnicos continuam disponíveis sob d
 - Sepolia (rede de teste): registro v5 ancorado em `0xaa58feb4308c0939cd6a2a4a9cd8fc43ed2fbf4f`; atestação somente leitura 10/10.
 - Navegador real (desktop e mobile, 320–1920 px, dois temas): ver `evidence/browser/homolog.json`.
 
+**Validação com pessoas (qualitativa, inicial):**
+
+> **Validação com pessoas (qualitativa, inicial).** Seis pessoas externas ao desenvolvimento participaram. Cinco, uma com familiaridade com investimentos, usaram a versão pública do Verificador em celulares e computadores. Segundo o relato colhido pelo participante, todas acharam a interface fluida e clara, preencheram os campos sem dificuldade, entenderam os resultados e disseram que teriam interesse em usar a ferramenta. Cinco gravações de tela mostram oito verificações concluídas, todas com o resultado esperado, entre elas a autorização ilimitada para endereço não registrado com a recomendação "Não assine esta solicitação". Uma sexta pessoa foi gravada em computador: medida quadro a quadro, a verificação levou de 1,4 a 3,6 segundos do conteúdo colado ao veredito, abaixo da meta de 10 segundos; o processamento do AEGIS ficou em cerca de 0,2 segundo. É uma amostra pequena e de conveniência, sem questionário padronizado, e o tempo de decisão da pessoa não foi medido. Não substitui a avaliação científica das regras.
+>
+> Relatório: `docs/AEGIS_HUMAN_VALIDATION_REPORT.md`. As gravações não são publicadas (contêm dados pessoais); o manifesto SHA-256 está em `evidence/human-validation/MANIFEST.sha256`.
+
 **Limitações:**
 - As rules-v1.1 a v1.3 não têm avaliação independente. A campanha v13 tem ambiente de referência aceito tecnicamente e execução oficial bloqueada até haver revisão humana independente.
 - Sinais heurísticos não são prova de fraude.
 - A EVM registrada vale só para o token de referência.
 - A Sepolia é rede de teste, com um único provedor RPC.
-- Não houve teste com usuários.
+- Houve só uma rodada qualitativa com cinco pessoas; compreensão e tempo de decisão não foram medidos formalmente.
 
 **Componentes e licenças:**
 - Componentes de terceiros distribuídos: permissivos (MIT, ISC, BSD, Apache-2.0). Ver SBOM e `docs/licencas-categorias.md`.

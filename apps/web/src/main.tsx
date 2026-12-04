@@ -393,6 +393,12 @@ function Verifier() {
   // Link direto para o caso (somente o identificador permitido; qualquer outro parâmetro é ignorado).
   useEffect(() => {
     if (window.location.hash === "#/?caso=bonus") runFeatured();
+    // L-01: o link do caso também funciona quando o endereço muda na mesma página (sem recarregar).
+    const onHash = () => {
+      if (window.location.hash === "#/?caso=bonus") runFeatured();
+    };
+    window.addEventListener("hashchange", onHash);
+    return () => window.removeEventListener("hashchange", onHash);
   }, []);
 
   /** Biblioteca compacta: carrega o cenário fictício e verifica na hora (mesmo caminho do formulário). */
@@ -800,6 +806,30 @@ function Home() {
 function App() {
   const route = useHashRoute();
   const [theme, toggleTheme] = useTheme();
+  // M-01: a Ajuda fecha ao trocar de rota, com Esc e ao clicar fora (antes ficava aberta e cobria a tela no celular).
+  useEffect(() => {
+    document.querySelector("details.help")?.removeAttribute("open");
+  }, [route]);
+  useEffect(() => {
+    const close = (focusSummary: boolean) => {
+      const d = document.querySelector<HTMLDetailsElement>("details.help[open]");
+      if (!d) return;
+      d.removeAttribute("open");
+      if (focusSummary) d.querySelector<HTMLElement>("summary")?.focus();
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") close(true);
+    };
+    const onDown = (e: PointerEvent) => {
+      if (!(e.target as Element | null)?.closest("details.help")) close(false);
+    };
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("pointerdown", onDown);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("pointerdown", onDown);
+    };
+  }, []);
   const [netSeen, setNetSeen] = useState<string | null>(null);
   useEffect(() => {
     const on = (e: Event) => setNetSeen((e as CustomEvent<string | null>).detail ?? null);

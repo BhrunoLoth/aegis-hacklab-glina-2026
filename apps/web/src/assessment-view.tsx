@@ -41,7 +41,8 @@ export const RISK_UI: Record<TxRisk, { icon: IconName; label: string; tone: Tone
 
 const TONE_ICON: Record<Tone, IconName> = { ok: "check", clear: "shield", warn: "alert", time: "stale", bad: "revoked", neutral: "inconclusive", none: "none" };
 const STATE_TONE: Record<string, Tone> = { ok: "ok", warn: "warn", danger: "bad", neutral: "neutral" };
-export const FRESHNESS_NOTE = "Atualidade não confirmada na rede: cenário local, sem âncora em blockchain.";
+/** M-02: o registro ESTÁ ancorado na Sepolia; o que não acontece é a consulta à âncora nesta verificação local (ela é opcional). */
+export const FRESHNESS_NOTE = "Atualidade não confirmada nesta verificação local: a âncora do registro na Sepolia só é consultada sob demanda (consulta opcional).";
 
 interface FaceRow {
   icon: IconName;

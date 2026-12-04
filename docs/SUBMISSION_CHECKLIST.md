@@ -19,8 +19,8 @@
 | (i) Nome | ✅ | "AEGIS: Human-Centered Financial Cybersecurity" |
 | (ii) Resumo | ✅ | `docs/SUBMISSION_PLATFORM_TEXTS.md` |
 | (iii) Vídeo ≤ 3 min ou slides (link público) | 🟡 | Roteiro em `docs/PITCH_DEMONSTRATION_GUIDE.md`. Gravar e publicar como "não listado", nunca privado. Testar o link em aba anônima |
-| (iv) Repositório público | ✅ publicado (ver `docs/FINAL_RELEASE_REPORT.md`) | Repositório novo, sanitizado, sem histórico privado |
-| (v) Demo sem login | 🟡 | Upload manual de `.tools/release/site` no Cloudflare Pages (`aegis-hacklab-glina-2026.pages.dev`), seguido da homologação externa |
+| (iv) Repositório público | ✅ `https://github.com/BhrunoLoth/aegis-hacklab-glina-2026` (commit `f3800f2`) | Repositório novo, sanitizado, sem histórico privado |
+| (v) Demo sem login | ✅ | `https://aegis-hacklab-glina-2026.pages.dev`, aceite externo em `docs/AEGIS_FINAL_EXTERNAL_ACCEPTANCE_REPORT.md` |
 | (vi) Detalhes técnicos | ✅ | `docs/SUBMISSION_PLATFORM_TEXTS.md`, README, `LICENSE.md` |
 | (vii) Declaração de IA | ✅ | `docs/AI_DISCLOSURE.md`. Termos lidos pelo participante em 04/12/2026 |
 
@@ -28,7 +28,7 @@
 
 | Item | Situação |
 |---|---|
-| (a) Repositório público e demo testável sem configurar, registrar ou logar | ✅ repositório · 🟡 demo (upload manual) |
+| (a) Repositório público e demo testável sem configurar, registrar ou logar | ✅ ambos conferidos sem login (04/12/2026) |
 | (b) Vídeo ou slides com link público | 🟡 |
 | (c) Links públicos sem permissão até 07/12 | 🟡 conferir em aba anônima e registrar |
 | (d) Sem baixar nem instalar nada, sem conta obrigatória | ✅ a demo roda no navegador; PDFs de exemplo opcionais |
@@ -47,6 +47,6 @@
 
 ## Depois de publicar
 
-- [ ] Homologação externa (`docs/RELEASE_GATE_REPORT.md` §7).
+- [x] Homologação externa: GO COM RESSALVAS (`docs/AEGIS_FINAL_EXTERNAL_ACCEPTANCE_REPORT.md`).
 - [ ] Links registrados com data e hora.
 - [ ] Captura do selo "Projeto enviado".

@@ -1,142 +1,212 @@
 
-Running 132 tests using 1 worker
+Running 144 tests using 1 worker
 
-  ok   1 [desktop-chromium] › apps\web\e2e\freshness.spec.ts:22:1 › sem rede: falha explícita, verificação local preservada, nenhuma consulta antes do clique (1.6s)
-  -    2 [desktop-chromium] › apps\web\e2e\freshness.spec.ts:47:1 › ao vivo (AEGIS_LIVE_RPC=1): versão corrente observada no contrato, só leituras públicas enviadas
-  ok   3 [desktop-chromium] › apps\web\e2e\freshness.spec.ts:75:1 › resposta tardia da rede depois de a entrada mudar é descartada (nada sobe ao cabeçalho nem ao novo resultado) (4.5s)
-  ok   4 [desktop-chromium] › apps\web\e2e\guided.spec.ts:17:1 › primeiro acesso: recepção discreta, sem bloquear o verificador; dispensa lembrada; reabertura pela Ajuda (1.7s)
-  ok   5 [desktop-chromium] › apps\web\e2e\guided.spec.ts:46:1 › caminho 1 (mensagem ou link) e 'ir direto' levam ao campo do verificador; caminho 2 abre o modo transação (889ms)
-  ok   6 [desktop-chromium] › apps\web\e2e\guided.spec.ts:61:1 › caminho 3: experiência guiada em 3 etapas sobre o resultado REAL do caso do bônus; recomendação continua em primeiro (1.4s)
-  ok   7 [desktop-chromium] › apps\web\e2e\guided.spec.ts:95:1 › glossário: termos abrem por teclado e toque, fecham com Esc; revogação de registro ≠ revogação de permissão (583ms)
-  ok   8 [desktop-chromium] › apps\web\e2e\guided.spec.ts:111:1 › links diretos e caso do bônus preservados; nenhuma requisição externa (974ms)
-  ok   9 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:56:3 › Investor Shield › página inicial: aviso de cenário fictício, CSP declarada, nenhuma requisição externa (701ms)
-  ok  10 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:70:3 › Investor Shield › caso do bônus: PERIGO, cinco camadas, modelo rotulado e evidência EVM registrada (não ao vivo) (1.3s)
-  ok  11 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:92:3 › Investor Shield › link direto #/?caso=bonus abre o caso (575ms)
-  ok  12 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:97:3 › Investor Shield › todos os exemplos fictícios do verificador produzem resultado (5.6s)
-  ok  13 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:117:3 › Investor Shield › modo transação: os cinco exemplos têm o risco esperado (2.9s)
-  ok  14 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:132:3 › Investor Shield › código sem texto: 'Código encontrado no registro', sem tranquilização indevida (1.1s)
-  ok  15 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:140:3 › Investor Shield › comparação de mensagens: texto adulterado com código verdadeiro (1.1s)
-  ok  16 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:150:3 › Investor Shield › PDF: original confere e versão alterada é detectada (hash local) (1.4s)
-  ok  17 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:167:3 › Investor Shield › resultado obsoleto: editar a entrada invalida o resultado (761ms)
-  ok  18 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:175:3 › Investor Shield › respostas fora de ordem: só o resultado da última verificação aparece (3.0s)
-  ok  19 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:201:3 › Quiet Intelligence: três níveis e seletor das quatro dimensões › nível 1 primeiro; seletor navegável por teclado com foco preservado; nível 3 recolhido (1.9s)
-  ok  20 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:242:3 › Anatomia de uma fraude › as 11 etapas executadas no sandbox, com A/B/C, comunicado autêntico perigoso e rollback (8.4s)
-  ok  21 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:270:3 › Anatomia de uma fraude › percurso reduzido (etapas 1 e 4) funciona no dispositivo atual (2.2s)
-  ok  22 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:287:3 › Trust Explorer › todas as abas renderizam (EVM, Sepolia, evidências, metodologia, limitações e matriz) (3.6s)
-  ok  23 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:322:3 › responsividade, temas, acessibilidade, CSP e XSS › larguras 320–1920: sem rolagem horizontal; capturas claro e escuro (7.4s)
-  ok  24 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:352:3 › responsividade, temas, acessibilidade, CSP e XSS › teclado: pular para o conteúdo, foco visível, verificar com Enter e foco no resultado (636ms)
-  ok  25 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:369:3 › responsividade, temas, acessibilidade, CSP e XSS › contraste do texto principal ≥ 4,5:1 nos dois temas (1.1s)
-  ok  26 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:407:3 › responsividade, temas, acessibilidade, CSP e XSS › movimento reduzido respeitado e significado não depende só de cor (escala de cinza) (1.6s)
-  ok  27 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:424:3 › responsividade, temas, acessibilidade, CSP e XSS › XSS: cargas na entrada não executam e a CSP bloqueia script em linha (1.4s)
-  ok  28 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › inicio (dark) (1.1s)
-  ok  29 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › caso-bonus (dark) (1.8s)
-  ok  30 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › link-reconhecido (dark) (1.6s)
-  ok  31 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › codigo-sem-texto (dark) (1.6s)
-  ok  32 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › comunicado-adulterado (dark) (1.7s)
-  ok  33 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › autorizacao-ilimitada (dark) (2.0s)
-  ok  34 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › inicio (light) (1.0s)
-  ok  35 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › caso-bonus (light) (1.7s)
-  ok  36 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › link-reconhecido (light) (1.5s)
-  ok  37 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › codigo-sem-texto (light) (1.5s)
-  ok  38 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › comunicado-adulterado (light) (1.7s)
-  ok  39 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › autorizacao-ilimitada (light) (1.8s)
-  ok  40 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:98:3 › percursos principais: primeiro viewport e página inteira, dois temas › PDF original e alterado (desktop, dois temas) (3.0s)
-  ok  41 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:111:3 › percursos principais: primeiro viewport e página inteira, dois temas › Anatomia e Trust Explorer (dois temas) (5.2s)
-  ok  42 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:132:3 › cabeçalho fixo e contraste secundário › cabeçalho fixo permanece no topo durante a rolagem (o meio da captura de página inteira é artefato) (1.0s)
+  ok   1 [desktop-chromium] › apps\web\e2e\fixes.spec.ts:4:1 › M-01: a Ajuda fecha ao trocar de rota, com Esc e ao clicar fora (1.1s)
+  ok   2 [desktop-chromium] › apps\web\e2e\fixes.spec.ts:24:1 › M-02: texto da dimensão de atualidade não nega a âncora publicada (1.8s)
+  ok   3 [desktop-chromium] › apps\web\e2e\fixes.spec.ts:34:1 › L-01: o caso do bônus roda quando o endereço muda na mesma página (849ms)
+  ok   4 [desktop-chromium] › apps\web\e2e\fixes.spec.ts:46:1 › matriz D01–D14 da demo sincronizada com a matriz documentada (D02 concluído) (727ms)
+  ok   5 [desktop-chromium] › apps\web\e2e\fixes.spec.ts:54:1 › Trust Explorer, Limitações: rodada qualitativa com cinco pessoas, com link para o relatório (677ms)
+  ok   6 [desktop-chromium] › apps\web\e2e\fixes.spec.ts:62:1 › M-02 (complemento): a nota de cenário do núcleo aparece corrigida na Procedência e na investigação (1.2s)
+  ok   7 [desktop-chromium] › apps\web\e2e\freshness.spec.ts:22:1 › sem rede: falha explícita, verificação local preservada, nenhuma consulta antes do clique (1.5s)
+  -    8 [desktop-chromium] › apps\web\e2e\freshness.spec.ts:47:1 › ao vivo (AEGIS_LIVE_RPC=1): versão corrente observada no contrato, só leituras públicas enviadas
+  ok   9 [desktop-chromium] › apps\web\e2e\freshness.spec.ts:75:1 › resposta tardia da rede depois de a entrada mudar é descartada (nada sobe ao cabeçalho nem ao novo resultado) (5.0s)
+  ok  10 [desktop-chromium] › apps\web\e2e\guided.spec.ts:17:1 › primeiro acesso: recepção discreta, sem bloquear o verificador; dispensa lembrada; reabertura pela Ajuda (1.8s)
+  ok  11 [desktop-chromium] › apps\web\e2e\guided.spec.ts:46:1 › caminho 1 (mensagem ou link) e 'ir direto' levam ao campo do verificador; caminho 2 abre o modo transação (867ms)
+  ok  12 [desktop-chromium] › apps\web\e2e\guided.spec.ts:61:1 › caminho 3: experiência guiada em 3 etapas sobre o resultado REAL do caso do bônus; recomendação continua em primeiro (1.5s)
+  ok  13 [desktop-chromium] › apps\web\e2e\guided.spec.ts:95:1 › glossário: termos abrem por teclado e toque, fecham com Esc; revogação de registro ≠ revogação de permissão (610ms)
+  ok  14 [desktop-chromium] › apps\web\e2e\guided.spec.ts:111:1 › links diretos e caso do bônus preservados; nenhuma requisição externa (1.0s)
+  ok  15 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:56:3 › Investor Shield › página inicial: aviso de cenário fictício, CSP declarada, nenhuma requisição externa (716ms)
+  ok  16 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:70:3 › Investor Shield › caso do bônus: PERIGO, cinco camadas, modelo rotulado e evidência EVM registrada (não ao vivo) (1.3s)
+  ok  17 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:92:3 › Investor Shield › link direto #/?caso=bonus abre o caso (599ms)
+  ok  18 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:97:3 › Investor Shield › todos os exemplos fictícios do verificador produzem resultado (6.3s)
+  ok  19 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:117:3 › Investor Shield › modo transação: os cinco exemplos têm o risco esperado (3.3s)
+  ok  20 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:132:3 › Investor Shield › código sem texto: 'Código encontrado no registro', sem tranquilização indevida (1.1s)
+  ok  21 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:140:3 › Investor Shield › comparação de mensagens: texto adulterado com código verdadeiro (1.1s)
+  ok  22 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:150:3 › Investor Shield › PDF: original confere e versão alterada é detectada (hash local) (1.5s)
+  ok  23 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:167:3 › Investor Shield › resultado obsoleto: editar a entrada invalida o resultado (770ms)
+  ok  24 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:175:3 › Investor Shield › respostas fora de ordem: só o resultado da última verificação aparece (2.8s)
+  ok  25 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:201:3 › Quiet Intelligence: três níveis e seletor das quatro dimensões › nível 1 primeiro; seletor navegável por teclado com foco preservado; nível 3 recolhido (1.9s)
+  ok  26 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:242:3 › Anatomia de uma fraude › as 11 etapas executadas no sandbox, com A/B/C, comunicado autêntico perigoso e rollback (8.4s)
+  ok  27 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:270:3 › Anatomia de uma fraude › percurso reduzido (etapas 1 e 4) funciona no dispositivo atual (2.4s)
+  ok  28 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:287:3 › Trust Explorer › todas as abas renderizam (EVM, Sepolia, evidências, metodologia, limitações e matriz) (3.9s)
+  ok  29 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:322:3 › responsividade, temas, acessibilidade, CSP e XSS › larguras 320–1920: sem rolagem horizontal; capturas claro e escuro (8.1s)
+  ok  30 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:352:3 › responsividade, temas, acessibilidade, CSP e XSS › teclado: pular para o conteúdo, foco visível, verificar com Enter e foco no resultado (666ms)
+  ok  31 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:369:3 › responsividade, temas, acessibilidade, CSP e XSS › contraste do texto principal ≥ 4,5:1 nos dois temas (1.2s)
+  ok  32 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:407:3 › responsividade, temas, acessibilidade, CSP e XSS › movimento reduzido respeitado e significado não depende só de cor (escala de cinza) (1.6s)
+  ok  33 [desktop-chromium] › apps\web\e2e\homolog.spec.ts:424:3 › responsividade, temas, acessibilidade, CSP e XSS › XSS: cargas na entrada não executam e a CSP bloqueia script em linha (1.4s)
+  ok  34 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › inicio (dark) (1.3s)
+  ok  35 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › caso-bonus (dark) (2.7s)
+  ok  36 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › link-reconhecido (dark) (1.8s)
+  ok  37 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › codigo-sem-texto (dark) (2.0s)
+  ok  38 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › comunicado-adulterado (dark) (2.0s)
+  ok  39 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › autorizacao-ilimitada (dark) (2.6s)
+  ok  40 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › inicio (light) (1.5s)
+  ok  41 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › caso-bonus (light) (2.0s)
+  ok  42 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › link-reconhecido (light) (1.8s)
+  ok  43 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › codigo-sem-texto (light) (2.1s)
+  ok  44 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › comunicado-adulterado (light) (1.9s)
+  ok  45 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › autorizacao-ilimitada (light) (2.6s)
+  ok  46 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:98:3 › percursos principais: primeiro viewport e página inteira, dois temas › PDF original e alterado (desktop, dois temas) (3.1s)
+  ok  47 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:111:3 › percursos principais: primeiro viewport e página inteira, dois temas › Anatomia e Trust Explorer (dois temas) (6.8s)
+  ok  48 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:132:3 › cabeçalho fixo e contraste secundário › cabeçalho fixo permanece no topo durante a rolagem (o meio da captura de página inteira é artefato) (1.1s)
 contraste secundário dark: .meta=6.45 .eyebrow=6.96 .dim-sev=10.34 .face-name=6.91 .todo-title=6.59 .impact-sub=9.86 .auth-facts dt=6.91 .kind-pill=8.08 .lib-title .meta=6.59 .proc-status=9.71 .btn-ghost=13.44 .nav a=16.47 .limit-chips li=9.08 .risk-pill=7.61 .dim-hint=6.86 .foot=6.96
 contraste secundário light: .meta=5.7 .eyebrow=5.26 .dim-sev=8.21 .face-name=5.18 .todo-title=5.61 .impact-sub=8.89 .auth-facts dt=5.18 .kind-pill=5.98 .lib-title .meta=5.61 .proc-status=8.68 .btn-ghost=17.66 .nav a=16.8 .limit-chips li=6.22 .risk-pill=5.25 .dim-hint=5.26 .foot=5.26
-  ok  43 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:145:3 › cabeçalho fixo e contraste secundário › contraste ≥ 4,5:1 em textos secundários, rótulos e controles, nos dois temas (1.1s)
-  ok  44 [desktop-chromium] › apps\web\e2e\perf.spec.ts:62:3 › desempenho › máquina local sem restrição e perfil modesto emulado (1.4m)
-  ok  45 [desktop-chromium] › apps\web\e2e\responsive.spec.ts:53:5 › responsividade por elemento (13 larguras × 2 temas) › Trust Explorer: todas as abas visíveis e acessíveis por teclado (dark) (2.2s)
-  ok  46 [desktop-chromium] › apps\web\e2e\responsive.spec.ts:73:5 › responsividade por elemento (13 larguras × 2 temas) › Investor Shield, resultado, Anatomia: nada cortado nem fora da viewport (dark) (11.8s)
-  ok  47 [desktop-chromium] › apps\web\e2e\responsive.spec.ts:53:5 › responsividade por elemento (13 larguras × 2 temas) › Trust Explorer: todas as abas visíveis e acessíveis por teclado (light) (2.1s)
-  ok  48 [desktop-chromium] › apps\web\e2e\responsive.spec.ts:73:5 › responsividade por elemento (13 larguras × 2 temas) › Investor Shield, resultado, Anatomia: nada cortado nem fora da viewport (light) (11.4s)
-  ok  49 [desktop-chromium] › apps\web\e2e\responsive.spec.ts:105:3 › responsividade por elemento (13 larguras × 2 temas) › desktop largo usa a largura disponível (BUG-UI-002) sem linhas de texto excessivas (802ms)
-  ok  50 [desktop-chromium] › apps\web\e2e\responsive.spec.ts:124:3 › responsividade por elemento (13 larguras × 2 temas) › cabeçalho e ajuda: controles inteiros e sem sobreposição em todas as larguras (3.2s)
-  ok  51 [desktop-chromium] › apps\web\e2e\verify.spec.ts:41:3 › links › URL oficial fictícia → Reconhecido, com versão, validade e orientação (700ms)
-  ok  52 [desktop-chromium] › apps\web\e2e\verify.spec.ts:56:3 › links › endereço parecido → Não reconhecido, sem requisição ao endereço informado (638ms)
-  ok  53 [desktop-chromium] › apps\web\e2e\verify.spec.ts:65:3 › links › subdomínio e parâmetro alterados → Não reconhecido (884ms)
-  ok  54 [desktop-chromium] › apps\web\e2e\verify.spec.ts:74:3 › links › campanha revogada → Cancelado pela empresa, com motivo (625ms)
-  ok  55 [desktop-chromium] › apps\web\e2e\verify.spec.ts:80:3 › links › URL com usuário embutido → Inconclusivo, com explicação (689ms)
-  ok  56 [desktop-chromium] › apps\web\e2e\verify.spec.ts:91:3 › carteira › carteira oficial na rede correta → Reconhecido; outra rede → Não reconhecido (912ms)
-  ok  57 [desktop-chromium] › apps\web\e2e\verify.spec.ts:111:3 › código e mensagem › código sozinho → Reconhecido, mostra o texto oficial e avisa para comparar (683ms)
-  ok  58 [desktop-chromium] › apps\web\e2e\verify.spec.ts:123:3 › código e mensagem › mensagem adulterada com código verdadeiro → Não reconhecido com diferença destacada (712ms)
-  ok  59 [desktop-chromium] › apps\web\e2e\verify.spec.ts:139:3 › código e mensagem › link contido na mensagem pode ser verificado separadamente (697ms)
-  ok  60 [desktop-chromium] › apps\web\e2e\verify.spec.ts:146:3 › código e mensagem › comunicado cancelado → Cancelado pela empresa (659ms)
-  ok  61 [desktop-chromium] › apps\web\e2e\verify.spec.ts:153:3 › documento PDF (local) › PDF oficial → Reconhecido; PDF com um valor alterado → Não reconhecido; nada é enviado (1.1s)
-  ok  62 [desktop-chromium] › apps\web\e2e\verify.spec.ts:180:3 › integridade do registro e acessibilidade › registro adulterado em trânsito → Registro inválido (683ms)
-  ok  63 [desktop-chromium] › apps\web\e2e\verify.spec.ts:191:3 › integridade do registro e acessibilidade › registro indisponível → Não foi possível conferir (670ms)
-  ok  64 [desktop-chromium] › apps\web\e2e\verify.spec.ts:198:3 › integridade do registro e acessibilidade › teclado: Enter verifica e consultas repetidas continuam reconhecidas (1.0s)
-  ok  65 [desktop-chromium] › apps\web\e2e\verify.spec.ts:208:3 › integridade do registro e acessibilidade › seleção manual de tipo prevalece sobre a detecção (732ms)
-  ok  66 [desktop-chromium] › apps\web\e2e\verify.spec.ts:215:3 › integridade do registro e acessibilidade › sem rolagem horizontal na largura da tela (482ms)
-  -   67 [mobile-chromium] › apps\web\e2e\freshness.spec.ts:22:1 › sem rede: falha explícita, verificação local preservada, nenhuma consulta antes do clique
-  -   68 [mobile-chromium] › apps\web\e2e\freshness.spec.ts:47:1 › ao vivo (AEGIS_LIVE_RPC=1): versão corrente observada no contrato, só leituras públicas enviadas
-  -   69 [mobile-chromium] › apps\web\e2e\freshness.spec.ts:75:1 › resposta tardia da rede depois de a entrada mudar é descartada (nada sobe ao cabeçalho nem ao novo resultado)
-  ok  70 [mobile-chromium] › apps\web\e2e\guided.spec.ts:17:1 › primeiro acesso: recepção discreta, sem bloquear o verificador; dispensa lembrada; reabertura pela Ajuda (2.2s)
-  ok  71 [mobile-chromium] › apps\web\e2e\guided.spec.ts:46:1 › caminho 1 (mensagem ou link) e 'ir direto' levam ao campo do verificador; caminho 2 abre o modo transação (822ms)
-  ok  72 [mobile-chromium] › apps\web\e2e\guided.spec.ts:61:1 › caminho 3: experiência guiada em 3 etapas sobre o resultado REAL do caso do bônus; recomendação continua em primeiro (5.5s)
-  ok  73 [mobile-chromium] › apps\web\e2e\guided.spec.ts:95:1 › glossário: termos abrem por teclado e toque, fecham com Esc; revogação de registro ≠ revogação de permissão (570ms)
-  ok  74 [mobile-chromium] › apps\web\e2e\guided.spec.ts:111:1 › links diretos e caso do bônus preservados; nenhuma requisição externa (1.0s)
-  ok  75 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:56:3 › Investor Shield › página inicial: aviso de cenário fictício, CSP declarada, nenhuma requisição externa (1.4s)
-  ok  76 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:70:3 › Investor Shield › caso do bônus: PERIGO, cinco camadas, modelo rotulado e evidência EVM registrada (não ao vivo) (2.9s)
-  ok  77 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:92:3 › Investor Shield › link direto #/?caso=bonus abre o caso (617ms)
-  -   78 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:97:3 › Investor Shield › todos os exemplos fictícios do verificador produzem resultado
-  -   79 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:117:3 › Investor Shield › modo transação: os cinco exemplos têm o risco esperado
-  ok  80 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:132:3 › Investor Shield › código sem texto: 'Código encontrado no registro', sem tranquilização indevida (1.9s)
-  ok  81 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:140:3 › Investor Shield › comparação de mensagens: texto adulterado com código verdadeiro (1.9s)
-  -   82 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:150:3 › Investor Shield › PDF: original confere e versão alterada é detectada (hash local)
-  ok  83 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:167:3 › Investor Shield › resultado obsoleto: editar a entrada invalida o resultado (692ms)
-  -   84 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:175:3 › Investor Shield › respostas fora de ordem: só o resultado da última verificação aparece
-  ok  85 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:201:3 › Quiet Intelligence: três níveis e seletor das quatro dimensões › nível 1 primeiro; seletor navegável por teclado com foco preservado; nível 3 recolhido (4.3s)
-  -   86 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:242:3 › Anatomia de uma fraude › as 11 etapas executadas no sandbox, com A/B/C, comunicado autêntico perigoso e rollback
-  ok  87 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:270:3 › Anatomia de uma fraude › percurso reduzido (etapas 1 e 4) funciona no dispositivo atual (5.0s)
-  ok  88 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:287:3 › Trust Explorer › todas as abas renderizam (EVM, Sepolia, evidências, metodologia, limitações e matriz) (1.4s)
-  -   89 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:322:3 › responsividade, temas, acessibilidade, CSP e XSS › larguras 320–1920: sem rolagem horizontal; capturas claro e escuro
-  ok  90 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:352:3 › responsividade, temas, acessibilidade, CSP e XSS › teclado: pular para o conteúdo, foco visível, verificar com Enter e foco no resultado (680ms)
-  ok  91 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:369:3 › responsividade, temas, acessibilidade, CSP e XSS › contraste do texto principal ≥ 4,5:1 nos dois temas (963ms)
-  ok  92 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:407:3 › responsividade, temas, acessibilidade, CSP e XSS › movimento reduzido respeitado e significado não depende só de cor (escala de cinza) (4.4s)
-  ok  93 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:424:3 › responsividade, temas, acessibilidade, CSP e XSS › XSS: cargas na entrada não executam e a CSP bloqueia script em linha (1.3s)
-  ok  94 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › inicio (dark) (2.1s)
-  ok  95 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › caso-bonus (dark) (3.9s)
-  ok  96 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › link-reconhecido (dark) (2.8s)
-  ok  97 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › codigo-sem-texto (dark) (2.9s)
-  ok  98 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › comunicado-adulterado (dark) (3.0s)
-  ok  99 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › autorizacao-ilimitada (dark) (4.0s)
-  ok 100 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › inicio (light) (2.0s)
-  ok 101 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › caso-bonus (light) (3.8s)
-  ok 102 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › link-reconhecido (light) (2.7s)
-  ok 103 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › codigo-sem-texto (light) (2.8s)
-  ok 104 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › comunicado-adulterado (light) (2.8s)
-  ok 105 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › autorizacao-ilimitada (light) (4.0s)
-  -  106 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:98:3 › percursos principais: primeiro viewport e página inteira, dois temas › PDF original e alterado (desktop, dois temas)
-  ok 107 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:111:3 › percursos principais: primeiro viewport e página inteira, dois temas › Anatomia e Trust Explorer (dois temas) (13.9s)
-  ok 108 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:132:3 › cabeçalho fixo e contraste secundário › cabeçalho fixo permanece no topo durante a rolagem (o meio da captura de página inteira é artefato) (1.0s)
+  ok  49 [desktop-chromium] › apps\web\e2e\journeys.spec.ts:145:3 › cabeçalho fixo e contraste secundário › contraste ≥ 4,5:1 em textos secundários, rótulos e controles, nos dois temas (1.7s)
+  ok  50 [desktop-chromium] › apps\web\e2e\perf.spec.ts:62:3 › desempenho › máquina local sem restrição e perfil modesto emulado (1.5m)
+  ok  51 [desktop-chromium] › apps\web\e2e\responsive.spec.ts:53:5 › responsividade por elemento (13 larguras × 2 temas) › Trust Explorer: todas as abas visíveis e acessíveis por teclado (dark) (2.8s)
+  ok  52 [desktop-chromium] › apps\web\e2e\responsive.spec.ts:73:5 › responsividade por elemento (13 larguras × 2 temas) › Investor Shield, resultado, Anatomia: nada cortado nem fora da viewport (dark) (14.1s)
+  ok  53 [desktop-chromium] › apps\web\e2e\responsive.spec.ts:53:5 › responsividade por elemento (13 larguras × 2 temas) › Trust Explorer: todas as abas visíveis e acessíveis por teclado (light) (2.4s)
+  ok  54 [desktop-chromium] › apps\web\e2e\responsive.spec.ts:73:5 › responsividade por elemento (13 larguras × 2 temas) › Investor Shield, resultado, Anatomia: nada cortado nem fora da viewport (light) (13.7s)
+  ok  55 [desktop-chromium] › apps\web\e2e\responsive.spec.ts:105:3 › responsividade por elemento (13 larguras × 2 temas) › desktop largo usa a largura disponível (BUG-UI-002) sem linhas de texto excessivas (960ms)
+  ok  56 [desktop-chromium] › apps\web\e2e\responsive.spec.ts:124:3 › responsividade por elemento (13 larguras × 2 temas) › cabeçalho e ajuda: controles inteiros e sem sobreposição em todas as larguras (3.9s)
+  x   57 [desktop-chromium] › apps\web\e2e\verify.spec.ts:41:3 › links › URL oficial fictícia → Reconhecido, com versão, validade e orientação (5.8s)
+  ok  58 [desktop-chromium] › apps\web\e2e\verify.spec.ts:56:3 › links › endereço parecido → Não reconhecido, sem requisição ao endereço informado (956ms)
+  ok  59 [desktop-chromium] › apps\web\e2e\verify.spec.ts:65:3 › links › subdomínio e parâmetro alterados → Não reconhecido (1.2s)
+  ok  60 [desktop-chromium] › apps\web\e2e\verify.spec.ts:74:3 › links › campanha revogada → Cancelado pela empresa, com motivo (831ms)
+  ok  61 [desktop-chromium] › apps\web\e2e\verify.spec.ts:80:3 › links › URL com usuário embutido → Inconclusivo, com explicação (796ms)
+  ok  62 [desktop-chromium] › apps\web\e2e\verify.spec.ts:91:3 › carteira › carteira oficial na rede correta → Reconhecido; outra rede → Não reconhecido (957ms)
+  ok  63 [desktop-chromium] › apps\web\e2e\verify.spec.ts:111:3 › código e mensagem › código sozinho → Reconhecido, mostra o texto oficial e avisa para comparar (714ms)
+  ok  64 [desktop-chromium] › apps\web\e2e\verify.spec.ts:123:3 › código e mensagem › mensagem adulterada com código verdadeiro → Não reconhecido com diferença destacada (1.1s)
+  ok  65 [desktop-chromium] › apps\web\e2e\verify.spec.ts:139:3 › código e mensagem › link contido na mensagem pode ser verificado separadamente (1.0s)
+  ok  66 [desktop-chromium] › apps\web\e2e\verify.spec.ts:146:3 › código e mensagem › comunicado cancelado → Cancelado pela empresa (1.1s)
+  ok  67 [desktop-chromium] › apps\web\e2e\verify.spec.ts:153:3 › documento PDF (local) › PDF oficial → Reconhecido; PDF com um valor alterado → Não reconhecido; nada é enviado (1.2s)
+  ok  68 [desktop-chromium] › apps\web\e2e\verify.spec.ts:180:3 › integridade do registro e acessibilidade › registro adulterado em trânsito → Registro inválido (978ms)
+  ok  69 [desktop-chromium] › apps\web\e2e\verify.spec.ts:191:3 › integridade do registro e acessibilidade › registro indisponível → Não foi possível conferir (796ms)
+  ok  70 [desktop-chromium] › apps\web\e2e\verify.spec.ts:198:3 › integridade do registro e acessibilidade › teclado: Enter verifica e consultas repetidas continuam reconhecidas (1.3s)
+  ok  71 [desktop-chromium] › apps\web\e2e\verify.spec.ts:208:3 › integridade do registro e acessibilidade › seleção manual de tipo prevalece sobre a detecção (760ms)
+  ok  72 [desktop-chromium] › apps\web\e2e\verify.spec.ts:215:3 › integridade do registro e acessibilidade › sem rolagem horizontal na largura da tela (554ms)
+  ok  73 [mobile-chromium] › apps\web\e2e\fixes.spec.ts:4:1 › M-01: a Ajuda fecha ao trocar de rota, com Esc e ao clicar fora (1.4s)
+  ok  74 [mobile-chromium] › apps\web\e2e\fixes.spec.ts:24:1 › M-02: texto da dimensão de atualidade não nega a âncora publicada (921ms)
+  ok  75 [mobile-chromium] › apps\web\e2e\fixes.spec.ts:34:1 › L-01: o caso do bônus roda quando o endereço muda na mesma página (787ms)
+  ok  76 [mobile-chromium] › apps\web\e2e\fixes.spec.ts:46:1 › matriz D01–D14 da demo sincronizada com a matriz documentada (D02 concluído) (731ms)
+  ok  77 [mobile-chromium] › apps\web\e2e\fixes.spec.ts:54:1 › Trust Explorer, Limitações: rodada qualitativa com cinco pessoas, com link para o relatório (855ms)
+  ok  78 [mobile-chromium] › apps\web\e2e\fixes.spec.ts:62:1 › M-02 (complemento): a nota de cenário do núcleo aparece corrigida na Procedência e na investigação (1.2s)
+  -   79 [mobile-chromium] › apps\web\e2e\freshness.spec.ts:22:1 › sem rede: falha explícita, verificação local preservada, nenhuma consulta antes do clique
+  -   80 [mobile-chromium] › apps\web\e2e\freshness.spec.ts:47:1 › ao vivo (AEGIS_LIVE_RPC=1): versão corrente observada no contrato, só leituras públicas enviadas
+  -   81 [mobile-chromium] › apps\web\e2e\freshness.spec.ts:75:1 › resposta tardia da rede depois de a entrada mudar é descartada (nada sobe ao cabeçalho nem ao novo resultado)
+  ok  82 [mobile-chromium] › apps\web\e2e\guided.spec.ts:17:1 › primeiro acesso: recepção discreta, sem bloquear o verificador; dispensa lembrada; reabertura pela Ajuda (2.8s)
+  ok  83 [mobile-chromium] › apps\web\e2e\guided.spec.ts:46:1 › caminho 1 (mensagem ou link) e 'ir direto' levam ao campo do verificador; caminho 2 abre o modo transação (1.2s)
+  ok  84 [mobile-chromium] › apps\web\e2e\guided.spec.ts:61:1 › caminho 3: experiência guiada em 3 etapas sobre o resultado REAL do caso do bônus; recomendação continua em primeiro (6.5s)
+  ok  85 [mobile-chromium] › apps\web\e2e\guided.spec.ts:95:1 › glossário: termos abrem por teclado e toque, fecham com Esc; revogação de registro ≠ revogação de permissão (553ms)
+  ok  86 [mobile-chromium] › apps\web\e2e\guided.spec.ts:111:1 › links diretos e caso do bônus preservados; nenhuma requisição externa (934ms)
+  ok  87 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:56:3 › Investor Shield › página inicial: aviso de cenário fictício, CSP declarada, nenhuma requisição externa (1.4s)
+  ok  88 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:70:3 › Investor Shield › caso do bônus: PERIGO, cinco camadas, modelo rotulado e evidência EVM registrada (não ao vivo) (3.6s)
+  ok  89 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:92:3 › Investor Shield › link direto #/?caso=bonus abre o caso (629ms)
+  -   90 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:97:3 › Investor Shield › todos os exemplos fictícios do verificador produzem resultado
+  -   91 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:117:3 › Investor Shield › modo transação: os cinco exemplos têm o risco esperado
+  ok  92 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:132:3 › Investor Shield › código sem texto: 'Código encontrado no registro', sem tranquilização indevida (1.9s)
+  ok  93 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:140:3 › Investor Shield › comparação de mensagens: texto adulterado com código verdadeiro (1.9s)
+  -   94 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:150:3 › Investor Shield › PDF: original confere e versão alterada é detectada (hash local)
+  ok  95 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:167:3 › Investor Shield › resultado obsoleto: editar a entrada invalida o resultado (856ms)
+  -   96 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:175:3 › Investor Shield › respostas fora de ordem: só o resultado da última verificação aparece
+  ok  97 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:201:3 › Quiet Intelligence: três níveis e seletor das quatro dimensões › nível 1 primeiro; seletor navegável por teclado com foco preservado; nível 3 recolhido (4.5s)
+  -   98 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:242:3 › Anatomia de uma fraude › as 11 etapas executadas no sandbox, com A/B/C, comunicado autêntico perigoso e rollback
+  ok  99 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:270:3 › Anatomia de uma fraude › percurso reduzido (etapas 1 e 4) funciona no dispositivo atual (5.2s)
+  ok 100 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:287:3 › Trust Explorer › todas as abas renderizam (EVM, Sepolia, evidências, metodologia, limitações e matriz) (1.4s)
+  -  101 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:322:3 › responsividade, temas, acessibilidade, CSP e XSS › larguras 320–1920: sem rolagem horizontal; capturas claro e escuro
+  ok 102 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:352:3 › responsividade, temas, acessibilidade, CSP e XSS › teclado: pular para o conteúdo, foco visível, verificar com Enter e foco no resultado (667ms)
+  ok 103 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:369:3 › responsividade, temas, acessibilidade, CSP e XSS › contraste do texto principal ≥ 4,5:1 nos dois temas (926ms)
+  ok 104 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:407:3 › responsividade, temas, acessibilidade, CSP e XSS › movimento reduzido respeitado e significado não depende só de cor (escala de cinza) (4.5s)
+  ok 105 [mobile-chromium] › apps\web\e2e\homolog.spec.ts:424:3 › responsividade, temas, acessibilidade, CSP e XSS › XSS: cargas na entrada não executam e a CSP bloqueia script em linha (1.4s)
+  ok 106 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › inicio (dark) (2.2s)
+  ok 107 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › caso-bonus (dark) (4.1s)
+  ok 108 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › link-reconhecido (dark) (2.8s)
+  ok 109 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › codigo-sem-texto (dark) (2.9s)
+  ok 110 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › comunicado-adulterado (dark) (3.0s)
+  ok 111 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › autorizacao-ilimitada (dark) (4.2s)
+  ok 112 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › inicio (light) (2.1s)
+  ok 113 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › caso-bonus (light) (4.1s)
+  ok 114 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › link-reconhecido (light) (2.8s)
+  ok 115 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › codigo-sem-texto (light) (2.9s)
+  ok 116 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › comunicado-adulterado (light) (3.1s)
+  ok 117 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:71:7 › percursos principais: primeiro viewport e página inteira, dois temas › autorizacao-ilimitada (light) (4.2s)
+  -  118 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:98:3 › percursos principais: primeiro viewport e página inteira, dois temas › PDF original e alterado (desktop, dois temas)
+  ok 119 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:111:3 › percursos principais: primeiro viewport e página inteira, dois temas › Anatomia e Trust Explorer (dois temas) (14.5s)
+  ok 120 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:132:3 › cabeçalho fixo e contraste secundário › cabeçalho fixo permanece no topo durante a rolagem (o meio da captura de página inteira é artefato) (1.1s)
 contraste secundário dark: .meta=6.45 .dim-sev=10.34 .face-name=6.91 .todo-title=6.59 .impact-sub=9.86 .auth-facts dt=6.91 .kind-pill=8.08 .lib-title .meta=6.59 .proc-status=9.71 .btn-ghost=13.44 .nav a=16.47 .limit-chips li=9.08 .risk-pill=7.61 .dim-hint=6.86 .foot=6.96
 contraste secundário light: .meta=5.7 .dim-sev=8.21 .face-name=5.18 .todo-title=5.61 .impact-sub=8.89 .auth-facts dt=5.18 .kind-pill=5.98 .lib-title .meta=5.61 .proc-status=8.68 .btn-ghost=17.66 .nav a=16.8 .limit-chips li=6.22 .risk-pill=5.25 .dim-hint=5.26 .foot=5.26
-  ok 109 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:145:3 › cabeçalho fixo e contraste secundário › contraste ≥ 4,5:1 em textos secundários, rótulos e controles, nos dois temas (1.0s)
-  -  110 [mobile-chromium] › apps\web\e2e\perf.spec.ts:62:3 › desempenho › máquina local sem restrição e perfil modesto emulado
-  -  111 [mobile-chromium] › apps\web\e2e\responsive.spec.ts:53:5 › responsividade por elemento (13 larguras × 2 temas) › Trust Explorer: todas as abas visíveis e acessíveis por teclado (dark)
-  -  112 [mobile-chromium] › apps\web\e2e\responsive.spec.ts:73:5 › responsividade por elemento (13 larguras × 2 temas) › Investor Shield, resultado, Anatomia: nada cortado nem fora da viewport (dark)
-  -  113 [mobile-chromium] › apps\web\e2e\responsive.spec.ts:53:5 › responsividade por elemento (13 larguras × 2 temas) › Trust Explorer: todas as abas visíveis e acessíveis por teclado (light)
-  -  114 [mobile-chromium] › apps\web\e2e\responsive.spec.ts:73:5 › responsividade por elemento (13 larguras × 2 temas) › Investor Shield, resultado, Anatomia: nada cortado nem fora da viewport (light)
-  -  115 [mobile-chromium] › apps\web\e2e\responsive.spec.ts:105:3 › responsividade por elemento (13 larguras × 2 temas) › desktop largo usa a largura disponível (BUG-UI-002) sem linhas de texto excessivas
-  -  116 [mobile-chromium] › apps\web\e2e\responsive.spec.ts:124:3 › responsividade por elemento (13 larguras × 2 temas) › cabeçalho e ajuda: controles inteiros e sem sobreposição em todas as larguras
-  ok 117 [mobile-chromium] › apps\web\e2e\verify.spec.ts:41:3 › links › URL oficial fictícia → Reconhecido, com versão, validade e orientação (663ms)
-  ok 118 [mobile-chromium] › apps\web\e2e\verify.spec.ts:56:3 › links › endereço parecido → Não reconhecido, sem requisição ao endereço informado (635ms)
-  ok 119 [mobile-chromium] › apps\web\e2e\verify.spec.ts:65:3 › links › subdomínio e parâmetro alterados → Não reconhecido (831ms)
-  ok 120 [mobile-chromium] › apps\web\e2e\verify.spec.ts:74:3 › links › campanha revogada → Cancelado pela empresa, com motivo (652ms)
-  ok 121 [mobile-chromium] › apps\web\e2e\verify.spec.ts:80:3 › links › URL com usuário embutido → Inconclusivo, com explicação (637ms)
-  ok 122 [mobile-chromium] › apps\web\e2e\verify.spec.ts:91:3 › carteira › carteira oficial na rede correta → Reconhecido; outra rede → Não reconhecido (919ms)
-  ok 123 [mobile-chromium] › apps\web\e2e\verify.spec.ts:111:3 › código e mensagem › código sozinho → Reconhecido, mostra o texto oficial e avisa para comparar (657ms)
-  ok 124 [mobile-chromium] › apps\web\e2e\verify.spec.ts:123:3 › código e mensagem › mensagem adulterada com código verdadeiro → Não reconhecido com diferença destacada (675ms)
-  ok 125 [mobile-chromium] › apps\web\e2e\verify.spec.ts:139:3 › código e mensagem › link contido na mensagem pode ser verificado separadamente (677ms)
-  ok 126 [mobile-chromium] › apps\web\e2e\verify.spec.ts:146:3 › código e mensagem › comunicado cancelado → Cancelado pela empresa (649ms)
-  ok 127 [mobile-chromium] › apps\web\e2e\verify.spec.ts:153:3 › documento PDF (local) › PDF oficial → Reconhecido; PDF com um valor alterado → Não reconhecido; nada é enviado (835ms)
-  ok 128 [mobile-chromium] › apps\web\e2e\verify.spec.ts:180:3 › integridade do registro e acessibilidade › registro adulterado em trânsito → Registro inválido (701ms)
-  ok 129 [mobile-chromium] › apps\web\e2e\verify.spec.ts:191:3 › integridade do registro e acessibilidade › registro indisponível → Não foi possível conferir (584ms)
-  ok 130 [mobile-chromium] › apps\web\e2e\verify.spec.ts:198:3 › integridade do registro e acessibilidade › teclado: Enter verifica e consultas repetidas continuam reconhecidas (921ms)
-  ok 131 [mobile-chromium] › apps\web\e2e\verify.spec.ts:208:3 › integridade do registro e acessibilidade › seleção manual de tipo prevalece sobre a detecção (669ms)
-  ok 132 [mobile-chromium] › apps\web\e2e\verify.spec.ts:215:3 › integridade do registro e acessibilidade › sem rolagem horizontal na largura da tela (554ms)
+  ok 121 [mobile-chromium] › apps\web\e2e\journeys.spec.ts:145:3 › cabeçalho fixo e contraste secundário › contraste ≥ 4,5:1 em textos secundários, rótulos e controles, nos dois temas (978ms)
+  -  122 [mobile-chromium] › apps\web\e2e\perf.spec.ts:62:3 › desempenho › máquina local sem restrição e perfil modesto emulado
+  -  123 [mobile-chromium] › apps\web\e2e\responsive.spec.ts:53:5 › responsividade por elemento (13 larguras × 2 temas) › Trust Explorer: todas as abas visíveis e acessíveis por teclado (dark)
+  -  124 [mobile-chromium] › apps\web\e2e\responsive.spec.ts:73:5 › responsividade por elemento (13 larguras × 2 temas) › Investor Shield, resultado, Anatomia: nada cortado nem fora da viewport (dark)
+  -  125 [mobile-chromium] › apps\web\e2e\responsive.spec.ts:53:5 › responsividade por elemento (13 larguras × 2 temas) › Trust Explorer: todas as abas visíveis e acessíveis por teclado (light)
+  -  126 [mobile-chromium] › apps\web\e2e\responsive.spec.ts:73:5 › responsividade por elemento (13 larguras × 2 temas) › Investor Shield, resultado, Anatomia: nada cortado nem fora da viewport (light)
+  -  127 [mobile-chromium] › apps\web\e2e\responsive.spec.ts:105:3 › responsividade por elemento (13 larguras × 2 temas) › desktop largo usa a largura disponível (BUG-UI-002) sem linhas de texto excessivas
+  -  128 [mobile-chromium] › apps\web\e2e\responsive.spec.ts:124:3 › responsividade por elemento (13 larguras × 2 temas) › cabeçalho e ajuda: controles inteiros e sem sobreposição em todas as larguras
+  x  129 [mobile-chromium] › apps\web\e2e\verify.spec.ts:41:3 › links › URL oficial fictícia → Reconhecido, com versão, validade e orientação (5.7s)
+  ok 130 [mobile-chromium] › apps\web\e2e\verify.spec.ts:56:3 › links › endereço parecido → Não reconhecido, sem requisição ao endereço informado (791ms)
+  ok 131 [mobile-chromium] › apps\web\e2e\verify.spec.ts:65:3 › links › subdomínio e parâmetro alterados → Não reconhecido (886ms)
+  ok 132 [mobile-chromium] › apps\web\e2e\verify.spec.ts:74:3 › links › campanha revogada → Cancelado pela empresa, com motivo (683ms)
+  ok 133 [mobile-chromium] › apps\web\e2e\verify.spec.ts:80:3 › links › URL com usuário embutido → Inconclusivo, com explicação (714ms)
+  ok 134 [mobile-chromium] › apps\web\e2e\verify.spec.ts:91:3 › carteira › carteira oficial na rede correta → Reconhecido; outra rede → Não reconhecido (912ms)
+  ok 135 [mobile-chromium] › apps\web\e2e\verify.spec.ts:111:3 › código e mensagem › código sozinho → Reconhecido, mostra o texto oficial e avisa para comparar (720ms)
+  ok 136 [mobile-chromium] › apps\web\e2e\verify.spec.ts:123:3 › código e mensagem › mensagem adulterada com código verdadeiro → Não reconhecido com diferença destacada (724ms)
+  ok 137 [mobile-chromium] › apps\web\e2e\verify.spec.ts:139:3 › código e mensagem › link contido na mensagem pode ser verificado separadamente (668ms)
+  ok 138 [mobile-chromium] › apps\web\e2e\verify.spec.ts:146:3 › código e mensagem › comunicado cancelado → Cancelado pela empresa (707ms)
+  ok 139 [mobile-chromium] › apps\web\e2e\verify.spec.ts:153:3 › documento PDF (local) › PDF oficial → Reconhecido; PDF com um valor alterado → Não reconhecido; nada é enviado (897ms)
+  ok 140 [mobile-chromium] › apps\web\e2e\verify.spec.ts:180:3 › integridade do registro e acessibilidade › registro adulterado em trânsito → Registro inválido (676ms)
+  ok 141 [mobile-chromium] › apps\web\e2e\verify.spec.ts:191:3 › integridade do registro e acessibilidade › registro indisponível → Não foi possível conferir (613ms)
+  ok 142 [mobile-chromium] › apps\web\e2e\verify.spec.ts:198:3 › integridade do registro e acessibilidade › teclado: Enter verifica e consultas repetidas continuam reconhecidas (952ms)
+  ok 143 [mobile-chromium] › apps\web\e2e\verify.spec.ts:208:3 › integridade do registro e acessibilidade › seleção manual de tipo prevalece sobre a detecção (681ms)
+  ok 144 [mobile-chromium] › apps\web\e2e\verify.spec.ts:215:3 › integridade do registro e acessibilidade › sem rolagem horizontal na largura da tela (539ms)
 
+
+  1) [desktop-chromium] › apps\web\e2e\verify.spec.ts:41:3 › links › URL oficial fictícia → Reconhecido, com versão, validade e orientação 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('section.result')
+    Expected substring: "Cenário fictício e local"
+    Received string:    " ReconhecidoConfere com o registro oficialPor quêRegistrado como \"Portal do investidor\" por Aurora Investimentos (empresa fictícia).Assinatura e integridade do registro válidas; registro dentro da validade declarada.Atualidade não confirmada nesta verificação local: a âncora do registro na Sepolia só é consultada sob demanda.Cenário fictício: registro de demonstração; a âncora do registro na Sepolia só é consultada sob demanda.O que fazer agoraConfirma a origem registrada deste endereço exato, não que o investimento seja seguro. Mensagens recebidas por este canal não ficam automaticamente autenticadas: confira valores e pedidos, e nunca informe senha ou frase de recuperação.VerificaçõesAssinatura e integridadeválidas (autoridade fixada neste verificador)Validade declaradadentro do prazoAtualidadenão confirmada (cenário local, sem fonte externa)Retrocesso de versãonenhum detectado neste navegador (proteção parcial)Item conferidohttps://portal.aurora-invest.example/investidorEmissorAurora Investimentos (empresa fictícia)Versão do registro5Registro válido de03/12/2026, 08:33 até 17/01/2027, 08:33Entrada no registroPortal do investidor (válida até 03/12/2027, 08:33)Conferido em04/12/2026, 19:05"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" locator('section.result') with timeout 5000ms
+      - waiting for locator('section.result')
+        13 × locator resolved to <section data-subject="url" class="result tone-ok" data-state="RECOGNIZED" aria-label="Verificação no registro: Reconhecido">…</section>
+           - unexpected value " ReconhecidoConfere com o registro oficialPor quêRegistrado como "Portal do investidor" por Aurora Investimentos (empresa fictícia).Assinatura e integridade do registro válidas; registro dentro da validade declarada.Atualidade não confirmada nesta verificação local: a âncora do registro na Sepolia só é consultada sob demanda.Cenário fictício: registro de demonstração; a âncora do registro na Sepolia só é consultada sob demanda.O que fazer agoraConfirma a origem registrada deste endereço exato, não que o investimento seja seguro. Mensagens recebidas por este canal não ficam automaticamente autenticadas: confira valores e pedidos, e nunca informe senha ou frase de recuperação.VerificaçõesAssinatura e integridadeválidas (autoridade fixada neste verificador)Validade declaradadentro do prazoAtualidadenão confirmada (cenário local, sem fonte externa)Retrocesso de versãonenhum detectado neste navegador (proteção parcial)Item conferidohttps://portal.aurora-invest.example/investidorEmissorAurora Investimentos (empresa fictícia)Versão do registro5Registro válido de03/12/2026, 08:33 até 17/01/2027, 08:33Entrada no registroPortal do investidor (válida até 03/12/2027, 08:33)Conferido em04/12/2026, 19:05"
+
+
+      48 |     await expect(r).toContainText("Versão do registro");
+      49 |     await expect(r).toContainText("não que o investimento seja seguro");
+    > 50 |     await expect(r).toContainText("Cenário fictício e local");
+         |                     ^
+      51 |     await expect(page.locator("#result-title")).toBeFocused();
+      52 |     expect(requests.every((u) => u.startsWith("http://127.0.0.1:4321/"))).toBe(true);
+      53 |     expect(requests.some((u) => u.includes("aurora-invest.example"))).toBe(false);
+        at .\apps\web\e2e\verify.spec.ts:50:21
+
+    Error Context: apps\web\test-results\verify-links-URL-oficial-f-b8799-ersão-validade-e-orientação-desktop-chromium\error-context.md
+
+  2) [mobile-chromium] › apps\web\e2e\verify.spec.ts:41:3 › links › URL oficial fictícia → Reconhecido, com versão, validade e orientação 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('section.result')
+    Expected substring: "Cenário fictício e local"
+    Received string:    " ReconhecidoConfere com o registro oficialPor quêRegistrado como \"Portal do investidor\" por Aurora Investimentos (empresa fictícia).Assinatura e integridade do registro válidas; registro dentro da validade declarada.Atualidade não confirmada nesta verificação local: a âncora do registro na Sepolia só é consultada sob demanda.Cenário fictício: registro de demonstração; a âncora do registro na Sepolia só é consultada sob demanda.O que fazer agoraConfirma a origem registrada deste endereço exato, não que o investimento seja seguro. Mensagens recebidas por este canal não ficam automaticamente autenticadas: confira valores e pedidos, e nunca informe senha ou frase de recuperação.VerificaçõesAssinatura e integridadeválidas (autoridade fixada neste verificador)Validade declaradadentro do prazoAtualidadenão confirmada (cenário local, sem fonte externa)Retrocesso de versãonenhum detectado neste navegador (proteção parcial)Item conferidohttps://portal.aurora-invest.example/investidorEmissorAurora Investimentos (empresa fictícia)Versão do registro5Registro válido de03/12/2026, 08:33 até 17/01/2027, 08:33Entrada no registroPortal do investidor (válida até 03/12/2027, 08:33)Conferido em04/12/2026, 19:07"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" locator('section.result') with timeout 5000ms
+      - waiting for locator('section.result')
+        14 × locator resolved to <section data-subject="url" class="result tone-ok" data-state="RECOGNIZED" aria-label="Verificação no registro: Reconhecido">…</section>
+           - unexpected value " ReconhecidoConfere com o registro oficialPor quêRegistrado como "Portal do investidor" por Aurora Investimentos (empresa fictícia).Assinatura e integridade do registro válidas; registro dentro da validade declarada.Atualidade não confirmada nesta verificação local: a âncora do registro na Sepolia só é consultada sob demanda.Cenário fictício: registro de demonstração; a âncora do registro na Sepolia só é consultada sob demanda.O que fazer agoraConfirma a origem registrada deste endereço exato, não que o investimento seja seguro. Mensagens recebidas por este canal não ficam automaticamente autenticadas: confira valores e pedidos, e nunca informe senha ou frase de recuperação.VerificaçõesAssinatura e integridadeválidas (autoridade fixada neste verificador)Validade declaradadentro do prazoAtualidadenão confirmada (cenário local, sem fonte externa)Retrocesso de versãonenhum detectado neste navegador (proteção parcial)Item conferidohttps://portal.aurora-invest.example/investidorEmissorAurora Investimentos (empresa fictícia)Versão do registro5Registro válido de03/12/2026, 08:33 até 17/01/2027, 08:33Entrada no registroPortal do investidor (válida até 03/12/2027, 08:33)Conferido em04/12/2026, 19:07"
+
+
+      48 |     await expect(r).toContainText("Versão do registro");
+      49 |     await expect(r).toContainText("não que o investimento seja seguro");
+    > 50 |     await expect(r).toContainText("Cenário fictício e local");
+         |                     ^
+      51 |     await expect(page.locator("#result-title")).toBeFocused();
+      52 |     expect(requests.every((u) => u.startsWith("http://127.0.0.1:4321/"))).toBe(true);
+      53 |     expect(requests.some((u) => u.includes("aurora-invest.example"))).toBe(false);
+        at .\apps\web\e2e\verify.spec.ts:50:21
+
+    Error Context: apps\web\test-results\verify-links-URL-oficial-f-b8799-ersão-validade-e-orientação-mobile-chromium\error-context.md
+
+  2 failed
+    [desktop-chromium] › apps\web\e2e\verify.spec.ts:41:3 › links › URL oficial fictícia → Reconhecido, com versão, validade e orientação 
+    [mobile-chromium] › apps\web\e2e\verify.spec.ts:41:3 › links › URL oficial fictícia → Reconhecido, com versão, validade e orientação 
   18 skipped
-  114 passed (5.4m)
+  124 passed (6.4m)

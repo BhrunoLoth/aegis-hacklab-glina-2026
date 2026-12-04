@@ -3,8 +3,8 @@
   "id": "rc-mutation",
   "stage": "RELEASE-READINESS",
   "scenario": "Mutação de controles: verificador, WriteAuthorization, Transaction Guard, Human Shield e síntese (execução com rules-v1.3)",
-  "commit": "48fd0e6366c6be7a90109f4e3ad982cb338eabc8",
-  "timestamp": "2026-12-04T16:49:50.579Z",
+  "commit": "63f7fec7a87cb670e1e066faa40bd716ae827c9d",
+  "timestamp": "2026-12-04T22:01:39.818Z",
   "tools": {
     "node": "24.16.0",
     "runner": "node:test"

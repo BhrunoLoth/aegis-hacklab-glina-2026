@@ -47,7 +47,9 @@ test.describe("links", () => {
     await expect(r).toContainText("Confere com o registro oficial");
     await expect(r).toContainText("Versão do registro");
     await expect(r).toContainText("não que o investimento seja seguro");
-    await expect(r).toContainText("Cenário fictício e local");
+    // M-02: a nota de cenário continua visível, sem negar a âncora publicada na Sepolia.
+    await expect(r).toContainText("Cenário fictício: registro de demonstração");
+    await expect(r).not.toContainText("sem âncora em blockchain");
     await expect(page.locator("#result-title")).toBeFocused();
     expect(requests.every((u) => u.startsWith("http://127.0.0.1:4321/"))).toBe(true);
     expect(requests.some((u) => u.includes("aurora-invest.example"))).toBe(false);

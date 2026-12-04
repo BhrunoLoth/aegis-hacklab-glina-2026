@@ -69,12 +69,18 @@ node tools/e2e/run.ts test   # testes de navegador (Chromium local do Playwright
 | Declaração de IA | `docs/AI_DISCLOSURE.md` |
 | Licenças | `LICENSE.md`, `docs/licencas-categorias.md`, `docs/sbom/` |
 
+## Validação com pessoas (qualitativa, inicial)
+
+> **Validação com pessoas (qualitativa, inicial).** Seis pessoas externas ao desenvolvimento participaram. Cinco, uma com familiaridade com investimentos, usaram a versão pública do Verificador em celulares e computadores. Segundo o relato colhido pelo participante, todas acharam a interface fluida e clara, preencheram os campos sem dificuldade, entenderam os resultados e disseram que teriam interesse em usar a ferramenta. Cinco gravações de tela mostram oito verificações concluídas, todas com o resultado esperado, entre elas a autorização ilimitada para endereço não registrado com a recomendação "Não assine esta solicitação". Uma sexta pessoa foi gravada em computador: medida quadro a quadro, a verificação levou de 1,4 a 3,6 segundos do conteúdo colado ao veredito, abaixo da meta de 10 segundos; o processamento do AEGIS ficou em cerca de 0,2 segundo. É uma amostra pequena e de conveniência, sem questionário padronizado, e o tempo de decisão da pessoa não foi medido. Não substitui a avaliação científica das regras.
+>
+> Relatório: `docs/AEGIS_HUMAN_VALIDATION_REPORT.md`. As gravações não são publicadas (contêm dados pessoais); o manifesto SHA-256 está em `evidence/human-validation/MANIFEST.sha256`.
+
 ## Limitações declaradas
 
 - As rules-v1.1 a v1.3 não têm avaliação independente; as métricas publicadas são da rules-v1.0.
 - Sinais heurísticos não são prova de fraude.
 - A EVM registrada vale só para o token de referência.
 - A consulta à Sepolia usa um único provedor.
-- Não houve teste com usuários.
+- Houve só uma rodada qualitativa com cinco pessoas; compreensão e tempo de decisão não foram medidos formalmente.
 
 Testes de segurança são feitos apenas no laboratório local próprio. Nenhuma chave real, frase de recuperação ou ativo real é usado.

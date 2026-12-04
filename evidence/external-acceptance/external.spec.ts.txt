@@ -1,0 +1,198 @@
+// Aceite externo na demo PÚBLICA, só por navegação normal e exemplos fictícios. Nada ofensivo.
+import { mkdirSync } from "node:fs";
+import { join } from "node:path";
+import { expect, type Page, test } from "@playwright/test";
+
+const OUT = join(import.meta.dirname, "..", "..", "evidence", "external-acceptance", "screenshots");
+mkdirSync(OUT, { recursive: true });
+const EX = join(import.meta.dirname, "..", "..", "apps", "web", "public", "examples");
+const PROVIDER = "ethereum-sepolia-rpc.publicnode.com";
+const SELF = "aegis-hacklab-glina-2026.pages.dev";
+
+function watch(page: Page) {
+  const hosts = new Set<string>();
+  const errors: string[] = [];
+  page.on("request", (r) => hosts.add(new URL(r.url()).host));
+  page.on("pageerror", (e) => errors.push(String(e)));
+  page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
+  return { hosts, errors };
+}
+const shot = (page: Page, name: string, full = false) => page.screenshot({ path: join(OUT, `${name}.png`), fullPage: full });
+const verify = async (page: Page, v: string) => {
+  if (await page.getByRole("button", { name: "Editar" }).isVisible()) await page.getByRole("button", { name: "Editar" }).click();
+  await page.locator("#value").fill(v);
+  await page.getByRole("button", { name: "Verificar", exact: true }).click();
+  await expect(page.locator("#result-title")).toBeVisible();
+  return (await page.locator("#result-title").innerText()).trim();
+};
+
+for (const theme of ["dark", "light"] as const) {
+  test(`verificador em todos os formatos, bônus, dimensões e obsolescência (${theme})`, async ({ page }, info) => {
+    const w = watch(page);
+    await page.addInitScript((t) => window.localStorage.setItem("aegis-theme", t), theme);
+    await page.goto("/");
+    await expect(page.locator("section.welcome")).toBeVisible();
+    await shot(page, `${info.project.name}-${theme}-inicio`);
+    const r: Record<string, string> = {};
+    r.link = await verify(page, "https://portal.aurora-invest.example/investidor");
+    await expect(page.locator(".result-slot")).toContainText("Reconhecido");
+    r.parecido = await verify(page, "https://portal.aurora-lnvest.example/investidor");
+    r.codigo = await verify(page, "AUR-7K2M-Q9PX");
+    await expect(page.locator(".result-slot")).toContainText("Código encontrado no registro");
+    r.adulterada = await verify(page, "Aurora Investimentos informa: a assembleia de cotistas do fundo Aurora Renda (fictício) será realizada em 15/12/2026, às 10h, pelo link https://aurora-assembleia.example/votar.\nNão solicitamos senhas, códigos ou transferências por e-mail.\nCódigo: AUR-7K2M-Q9PX");
+    await expect(page.locator(".result-slot")).toContainText("Divergência");
+    r.pressao = await verify(page, "AURORA: seu acesso será BLOQUEADO em 2 horas. Confirme sua senha em https://aurora-seguranca.example/confirmar para evitar o bloqueio.");
+    await expect(page.locator(".critical")).toBeVisible();
+    // Obsolescência: editar a entrada invalida o resultado.
+    await page.getByRole("button", { name: "Editar" }).click();
+    await page.locator("#value").fill("https://portal.aurora-invest.example/x");
+    await expect(page.locator("#result-title")).toHaveCount(0);
+    // Carteira (rede e finalidade).
+    await page.locator("#value").fill("0x8bdC9984149A40e4F387ABec7f49b9F5101dfAF0");
+    await page.locator("#chain").selectOption("11155111");
+    await page.locator("#use").selectOption("deposit");
+    await page.getByRole("button", { name: "Verificar", exact: true }).click();
+    r.carteira = (await page.locator("#result-title").innerText()).trim();
+    // Transações: cinco exemplos.
+    await page.getByRole("button", { name: "Editar" }).click();
+    await page.locator("label.mode", { hasText: "Transação" }).click();
+    const risks: string[] = [];
+    for (let i = 0; i < 5; i++) {
+      if (await page.getByRole("button", { name: "Editar" }).isVisible()) await page.getByRole("button", { name: "Editar" }).click();
+      await page.locator(".chips button").nth(i).click();
+      await page.getByRole("button", { name: "Verificar", exact: true }).click();
+      risks.push((await page.locator("section.tx-panel").getAttribute("data-risk")) ?? "?");
+    }
+    expect(risks).toEqual(["BAIXO", "PERIGO", "BAIXO", "BAIXO", "INDETERMINADO"]);
+    // Caso do bônus e dimensões por teclado.
+    // Link direto aberto como nova página (é assim que ele é usado: colado ou clicado de outra rota).
+    await page.goto("/#/?caso=bonus");
+    await page.reload();
+    await expect(page.locator("#result-title")).toContainText("Não assine esta solicitação");
+    const tabs = page.locator('[role="tablist"][aria-label="Dimensões da análise"] [role="tab"]');
+    await tabs.first().focus();
+    await page.keyboard.press("End");
+    await expect(tabs.nth(3)).toBeFocused();
+    await shot(page, `${info.project.name}-${theme}-bonus`);
+    console.log(`[${info.project.name}/${theme}] títulos: ${JSON.stringify(r)} riscos tx: ${risks.join(",")}`);
+    expect([...w.hosts].filter((h) => h !== SELF)).toEqual([]);
+    expect(w.errors).toEqual([]);
+  });
+}
+
+test("PDF oficial e adulterado (bytes servidos = bytes do repositório)", async ({ page }, info) => {
+  test.skip(info.project.name !== "desktop", "upload no desktop");
+  await page.goto("/");
+  await page.locator("label.mode", { hasText: "PDF" }).click();
+  await page.locator("#file").setInputFiles(join(EX, "informe-2026-oficial-ficticio.pdf"));
+  await page.getByRole("button", { name: "Verificar", exact: true }).click();
+  await expect(page.locator("section.assessment")).toHaveAttribute("data-state", "RECOGNIZED");
+  await page.getByRole("button", { name: "Editar" }).click();
+  await page.locator("#file").setInputFiles(join(EX, "informe-2026-alterado-ficticio.pdf"));
+  await page.getByRole("button", { name: "Verificar", exact: true }).click();
+  await expect(page.locator("section.assessment")).not.toHaveAttribute("data-state", "RECOGNIZED");
+  console.log(`[pdf] alterado: ${await page.locator("section.assessment").getAttribute("data-state")}`);
+});
+
+test("experiência guiada, glossário e Anatomia (11 etapas)", async ({ page }, info) => {
+  test.setTimeout(420_000);
+  await page.goto("/");
+  await page.getByRole("button", { name: "Quero aprender a me proteger" }).click();
+  const g = page.locator("section.guide");
+  await expect(g).toHaveAttribute("data-guide-step", "1");
+  for (let i = 0; i < 3; i++) await g.getByRole("button", { name: /Próxima|Concluir/ }).click();
+  await expect(g).toHaveAttribute("data-guide-step", "fim");
+  await page.locator("details.help > summary").click();
+  await page.locator("details.help-glossary > summary").click();
+  await expect(page.locator(".glossary-list")).toContainText("Revogação de permissão");
+  // Achado M-01: a Ajuda continua aberta ao trocar de rota; no celular ela cobre a página. Fecha-se pelo próprio botão.
+  await page.locator("details.help > summary").click();
+  await page.goto("/#/anatomia");
+  const steps = page.locator('nav[aria-label="Etapas da jornada"] button.step-btn');
+  await expect(steps).toHaveCount(11);
+  for (let i = 0; i < 11; i++) {
+    await steps.nth(i).click();
+    const panel = page.locator("section.step-panel");
+    for (let k = 0; k < 6; k++) {
+      const btn = panel.locator("button.act-btn:not(.is-done):not([disabled])").first();
+      if ((await btn.count()) === 0) break;
+      await btn.click();
+      await expect(panel.locator("button.act-btn", { hasText: "Executando…" })).toHaveCount(0, { timeout: 30_000 });
+    }
+  }
+  await expect(page.locator("section.scenario-matrix")).toBeVisible();
+  await shot(page, `${info.project.name}-anatomia-final`);
+});
+
+test("Trust Explorer: 9 abas, Matriz visível, teclado", async ({ page }, info) => {
+  await page.goto("/#/evidencias");
+  const tabs = page.getByRole("tab");
+  await expect(tabs).toHaveCount(9);
+  for (let i = 0; i < 9; i++) {
+    await tabs.nth(i).click();
+    await expect(tabs.nth(i)).toHaveAttribute("aria-selected", "true");
+    const inside = await tabs.nth(i).evaluate((el) => { const r = el.getBoundingClientRect(); const l = el.closest('[role="tablist"]')!.getBoundingClientRect(); return r.left >= l.left - 1 && r.right <= l.right + 1 && r.right <= document.documentElement.clientWidth + 1; });
+    expect(inside, `aba ${i + 1} inteira`).toBe(true);
+  }
+  await tabs.first().focus();
+  await page.keyboard.press("End");
+  await expect(page.getByRole("tab", { name: /Matriz/ })).toBeFocused();
+  await expect(page.locator("main")).toContainText("D13");
+  await shot(page, `${info.project.name}-trust-explorer-matriz`);
+});
+
+test("Sepolia ao vivo sincronizada e falha de rede explícita", async ({ page }, info) => {
+  test.skip(info.project.name !== "desktop", "uma vez");
+  const bodies: string[] = [];
+  page.on("request", (r) => { if (new URL(r.url()).host === PROVIDER) bodies.push(r.postData() ?? ""); });
+  await page.goto("/");
+  await verify(page, "https://portal.aurora-invest.example/investidor");
+  expect(bodies.length, "nenhuma consulta antes do clique").toBe(0);
+  await page.getByRole("button", { name: "Consultar atualidade na rede (opcional)" }).click();
+  await expect(page.locator("[data-freshness]")).toHaveAttribute("data-freshness", "VERSAO_CORRENTE_OBSERVADA", { timeout: 60_000 });
+  await expect(page.locator(".verdict .limit-chips")).toContainText("Versão corrente observada na Sepolia");
+  await expect(page.locator(".proc-status")).toHaveAttribute("data-net", "VERSAO_CORRENTE_OBSERVADA");
+  expect(bodies.some((b) => b.includes("aurora") || b.includes("investidor")), "entrada não enviada").toBe(false);
+  console.log(`[sepolia] ${await page.locator("[data-freshness]").innerText()}`);
+  await shot(page, "desktop-sepolia-ao-vivo");
+  // Falha: o provedor é bloqueado só nesta aba (não toca a infraestrutura).
+  await page.route(`https://${PROVIDER}/**`, (r) => r.abort());
+  await page.getByRole("button", { name: "Editar" }).click();
+  await verify(page, "https://portal.aurora-invest.example/investidor");
+  await page.getByRole("button", { name: "Consultar atualidade na rede (opcional)" }).click();
+  await expect(page.locator("[data-freshness]")).toHaveAttribute("data-freshness", "NAO_CONFIRMADA", { timeout: 60_000 });
+  await expect(page.locator("section.result").first()).toHaveAttribute("data-state", "RECOGNIZED");
+});
+
+test("zoom 100/125/150/200% (emulação de DPR e viewport CSS, como o zoom do navegador)", async ({ browser }, info) => {
+  test.skip(info.project.name !== "desktop", "matriz de zoom no desktop");
+  for (const z of [1, 1.25, 1.5, 2]) {
+    const ctx = await browser.newContext({ viewport: { width: Math.round(1920 / z), height: Math.round(1080 / z) }, deviceScaleFactor: z });
+    const p = await ctx.newPage();
+    for (const route of ["/", "/#/evidencias", "/#/anatomia"]) {
+      await p.goto(route);
+      await p.locator("main").waitFor();
+      await p.waitForTimeout(400);
+      const o = await p.evaluate(() => ({ dpr: window.devicePixelRatio, w: innerWidth, over: document.documentElement.scrollWidth - innerWidth }));
+      expect(o.over, `${route} zoom ${z * 100}%`).toBeLessThanOrEqual(1);
+      if (route === "/#/evidencias") {
+        const last = await p.getByRole("tab", { name: /Matriz/ }).evaluate((el) => el.getBoundingClientRect().right <= innerWidth + 1);
+        expect(last, `Matriz visível em ${z * 100}%`).toBe(true);
+      }
+    }
+    await p.goto("/#/evidencias");
+    await p.screenshot({ path: join(OUT, `zoom-${z * 100}-trust-explorer.png`) });
+    await ctx.close();
+  }
+});
+
+test("teclado: pular para o conteúdo, Enter verifica, foco no resultado", async ({ page }) => {
+  await page.goto("/");
+  await page.keyboard.press("Tab");
+  await expect(page.locator("a.skip")).toBeFocused();
+  await page.keyboard.press("Enter");
+  await expect(page.locator("#main")).toBeFocused();
+  await page.locator("#value").fill("https://portal.aurora-invest.example/investidor");
+  await page.keyboard.press("Enter");
+  await expect(page.locator("#result-title")).toBeFocused();
+});

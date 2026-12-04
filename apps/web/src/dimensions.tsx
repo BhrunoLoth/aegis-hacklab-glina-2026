@@ -10,7 +10,7 @@ import { type KeyboardEvent, type ReactNode, useRef, useState } from "react";
 import { type Face, hadText } from "./assessment-view.tsx";
 import { Icon, type IconName } from "./icons.tsx";
 import { Term } from "./glossary.tsx";
-import { STATE_UI } from "./result-view.tsx";
+import { presentReason, STATE_UI } from "./result-view.tsx";
 
 const TONE_ICON: Record<Face["tone"], IconName> = { ok: "check", clear: "shield", warn: "alert", time: "stale", bad: "revoked", neutral: "inconclusive", none: "none" };
 /** Severidade em TEXTO (o significado nunca depende só da cor). */
@@ -120,7 +120,7 @@ function ProvenanceInspector({ s }: { s: Synthesis }) {
       {v && v.reasons.length > 0 && (
         <ul className="inspector-list plain">
           {v.reasons.slice(0, 3).map((r) => (
-            <li key={r}>{r}</li>
+            <li key={r}>{presentReason(r)}</li>
           ))}
         </ul>
       )}

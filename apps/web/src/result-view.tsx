@@ -126,7 +126,7 @@ export function Result({ r }: { r: VerificationResult }) {
       <h4>Por quê</h4>
       <ul>
         {r.reasons.map((x) => (
-          <li key={x}>{x}</li>
+          <li key={x}>{presentReason(x)}</li>
         ))}
       </ul>
       <h4>O que fazer agora</h4>
@@ -184,3 +184,14 @@ export function Result({ r }: { r: VerificationResult }) {
     </section>
   );
 }
+
+/**
+ * M-02 (complemento, achado confirmado na validação humana): o núcleo acrescenta uma nota fixa de cenário
+ * dizendo "sem âncora em blockchain". O registro da demo ESTÁ ancorado na Sepolia; o que não acontece é a
+ * consulta à âncora na verificação local. Só a apresentação é corrigida; o núcleo não é alterado.
+ */
+const CORE_SCENARIO_NOTE = "Cenário fictício e local: registro de demonstração, sem âncora em blockchain.";
+export const SCENARIO_NOTE_UI = "Cenário fictício: registro de demonstração; a âncora do registro na Sepolia só é consultada sob demanda.";
+const CORE_FRESHNESS_NOTE = "Atualidade não confirmada por fonte externa (cenário local, sem âncora em blockchain).";
+const FRESHNESS_NOTE_UI = "Atualidade não confirmada nesta verificação local: a âncora do registro na Sepolia só é consultada sob demanda.";
+export const presentReason = (r: string): string => (r === CORE_SCENARIO_NOTE ? SCENARIO_NOTE_UI : r === CORE_FRESHNESS_NOTE ? FRESHNESS_NOTE_UI : r);

@@ -34,7 +34,7 @@ export interface EvidenceSummary {
   };
   lab: { scenario: string; commit: string; checks: number; pass: number; timestamp: string; rows: EvidenceRow[] };
   incident: { scenario: string; commit: string; timestamp: string; steps: EvidenceRow[]; limitations: string[] };
-  rulesV11: { tests: string[]; mutants: string; commit: string };
+  rulesV11: { tests: string[]; mutants: string; commit: string; testsCommit: string; testsRun: string; testsPassed: string; testsTimestamp: string; historicalTests: string };
   matrix: Array<{ id: string; title: string; priority: string; status: string }>;
   /** Execução EVM LOCAL registrada (EP-04): não é execução ao vivo. */
   evm?: {
@@ -59,7 +59,7 @@ export interface EvidenceSummary {
     attestation: { timestamp: string; rows: EvidenceRow[]; limitations: string[] };
   };
   /** Homologação em navegador real (Playwright/Chromium local). */
-  browser?: { scenario: string; commit: string; timestamp: string; total: number; pass: number; skipped: number };
+  browser?: { scenario: string; commit: string; timestamp: string; total: number; pass: number; failed: number; skipped: number };
 }
 
 export const pct = (x: number) => `${(x * 100).toFixed(1).replace(".", ",")}%`;

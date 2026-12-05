@@ -220,7 +220,7 @@ function Science({ data }: { data: EvidenceSummary }) {
         <dd>{showProp(e.seRecall)}</dd>
       </dl>
       <p className="callout tone-warn">
-        <Icon name="alert" size={18} /> As rules-v1.1 a v1.3 (commit {data.rulesV11.commit}) corrigiram classes de falha depois desta avaliação e <strong>não foram avaliadas</strong> em conjunto independente. Testes da versão atual: {data.rulesV11.tests.join(" · ")}.
+        <Icon name="alert" size={18} /> As rules-v1.1 a v1.3 (commit {data.rulesV11.commit}) corrigiram classes de falha depois desta avaliação e <strong>não foram avaliadas</strong> em conjunto independente. Suíte automatizada da versão publicada (commit {data.rulesV11.testsCommit}, {fmtDate(data.rulesV11.testsTimestamp)}): {data.rulesV11.tests.join(" · ")}. A contagem de {data.rulesV11.historicalTests} testes é da suíte anterior da EP-04 (commit {data.rulesV11.commit}), mantida como evidência histórica.
       </p>
       <ul className="limits">
         {e.limitations.map((l) => (
@@ -514,6 +514,10 @@ function Evidences({ data }: { data: EvidenceSummary }) {
         <dd>
           {data.lab.pass}/{data.lab.checks} verificações · commit {data.lab.commit}
         </dd>
+        <dt>Suíte automatizada (node:test)</dt>
+        <dd>
+          {data.rulesV11.testsPassed}/{data.rulesV11.testsRun} aprovados · commit {data.rulesV11.testsCommit} · {fmtDate(data.rulesV11.testsTimestamp)}. Suíte anterior da EP-04 ({data.rulesV11.historicalTests} testes, commit {data.rulesV11.commit}): evidência histórica.
+        </dd>
         <dt>Testes de mutação (controles)</dt>
         <dd>{data.rulesV11.mutants} mutantes detectados</dd>
         {data.evm && (
@@ -534,9 +538,9 @@ function Evidences({ data }: { data: EvidenceSummary }) {
         )}
         {b && (
           <>
-            <dt>Navegador real</dt>
+            <dt>Testes de navegador (Playwright)</dt>
             <dd>
-              {b.pass}/{b.total} aprovados, {b.skipped} pulados por condição declarada · commit {b.commit} · {fmtDate(b.timestamp)}
+              {b.pass} aprovados, {b.failed} reprovados, {b.skipped} pulados por condição declarada (de {b.total} testes) · commit {b.commit} · {fmtDate(b.timestamp)}. As {b.failed} reprovações registradas eram texto antigo da nota de cenário nos testes, ajustados depois no commit ab2c7b0; a reexecução não consta deste arquivo de evidência.
             </dd>
           </>
         )}

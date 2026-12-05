@@ -3,8 +3,8 @@
   "id": "release-candidate",
   "stage": "RELEASE-READINESS",
   "scenario": "Versão candidata local: repositório público novo (sem push) e site estático com cabeçalhos e compressão (sem hospedagem efetiva)",
-  "commit": "9916f5ed166d7efa29f64d0adaef79849a15d5a8",
-  "timestamp": "2026-12-04T22:10:22.987Z",
+  "commit": "269456498bc733041acb880f1ceac5945d0c48d1",
+  "timestamp": "2026-12-04T22:16:18.807Z",
   "tools": {
     "node": "24.16.0"
   },
@@ -12,7 +12,7 @@
     {
       "check": "repositório público novo, sem histórico privado",
       "status": "PASS",
-      "detail": "1 commit local (614cc6c), gerado do privado 9916f5e"
+      "detail": "1 commit local (2e71249), gerado do privado 2694564"
     },
     {
       "check": "sem remoto e sem push",

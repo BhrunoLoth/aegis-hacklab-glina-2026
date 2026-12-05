@@ -63,6 +63,14 @@ export async function bundleWeb(entry: string, outfile: string): Promise<string[
   return inputs;
 }
 
+/** Totais de TESTES do Playwright (não linhas do arquivo de evidência, que somam também as linhas-resumo). */
+function browserTotals(rows: Array<{ check: string; detail?: string }>): { pass: number; failed: number; skipped: number; total: number } {
+  const m = /(\d+) aprovados, (\d+) reprovados, (\d+) pulados/.exec(rows.find((r) => r.check === "totais do Playwright")?.detail ?? "");
+  if (!m) throw new Error("evidence/browser/homolog.json sem a linha 'totais do Playwright' no formato esperado");
+  const [pass, failed, skipped] = [Number(m[1]), Number(m[2]), Number(m[3])];
+  return { pass, failed, skipped, total: pass + failed + skipped };
+}
+
 /**
  * Página "Para a banca": resumo gerado no BUILD a partir das evidências versionadas reais
  * (nada digitado à mão na interface). Sem textos de casos reservados: só métricas e contagens.
@@ -71,8 +79,10 @@ export async function bancaSummary(): Promise<unknown> {
   const json = async (p: string) => JSON.parse(await readFile(join(repoRoot, p), "utf8"));
   const evalRun = await json("evidence/ep03/eval-run.json");
   const beforeAfter = await json("evidence/ep02/before-after.json");
-  const unit = await json("evidence/ep04/unit-tests.json");
-  const mutation = await json("evidence/ep04/mutation.json");
+  // Versão publicada: suíte e mutação da candidata final. A suíte EP-04 (366 testes, commit 32d4e9d) é histórica e só dá o commit das rules-v1.3.
+  const unit = await json("evidence/release-candidate/unit-tests.json");
+  const mutation = await json("evidence/release-candidate/mutation.json");
+  const unitEp04 = await json("evidence/ep04/unit-tests.json");
   const incident = await json("evidence/ep03/incident-exercise.json");
   const matrixMd = await readFile(join(repoRoot, "docs", "matriz-requisitos.md"), "utf8");
   const evm = await json("evidence/ep04-evm/observations.json");
@@ -122,7 +132,12 @@ export async function bancaSummary(): Promise<unknown> {
     rulesV11: {
       tests: unit.results.map((r: { check: string; detail: string }) => `${r.check}: ${r.detail}`),
       mutants: `${(mutation.results as Res[]).filter((r) => r.status === "PASS").length}/${mutation.results.length}`,
-      commit: String(unit.commit).slice(0, 7),
+      commit: String(unitEp04.commit).slice(0, 7),
+      testsCommit: String(unit.commit).slice(0, 7),
+      testsRun: (unit.results as Array<{ check: string; detail: string }>).find((r) => r.check === "testes executados")?.detail ?? "",
+      testsPassed: (unit.results as Array<{ check: string; detail: string }>).find((r) => r.check === "testes aprovados")?.detail ?? "",
+      testsTimestamp: unit.timestamp,
+      historicalTests: (unitEp04.results as Array<{ check: string; detail: string }>).find((r) => r.check === "testes executados")?.detail ?? "",
     },
     matrix,
     evm: {
@@ -149,9 +164,7 @@ export async function bancaSummary(): Promise<unknown> {
       scenario: browser.scenario,
       commit: String(browser.commit).slice(0, 7),
       timestamp: browser.timestamp,
-      total: browser.results.length,
-      pass: (browser.results as Res[]).filter((r) => r.status === "PASS").length,
-      skipped: (browser.results as Res[]).filter((r) => r.status === "SKIP" || r.status === "SKIPPED").length,
+      ...browserTotals(browser.results as Array<{ check: string; detail?: string }>),
     },
   };
 }

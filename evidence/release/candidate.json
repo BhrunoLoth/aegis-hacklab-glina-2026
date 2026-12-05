@@ -3,8 +3,8 @@
   "id": "release-candidate",
   "stage": "RELEASE-READINESS",
   "scenario": "Versão candidata local: repositório público novo (sem push) e site estático com cabeçalhos e compressão (sem hospedagem efetiva)",
-  "commit": "6fb65b08a5c5235d17d220718029e0b93b4c9adf",
-  "timestamp": "2026-12-05T01:44:22.276Z",
+  "commit": "5ec02df7c2c77485691b8047a64cafdc1931fa2e",
+  "timestamp": "2026-12-05T03:02:32.817Z",
   "tools": {
     "node": "24.16.0"
   },
@@ -12,7 +12,7 @@
     {
       "check": "repositório público novo, sem histórico privado",
       "status": "PASS",
-      "detail": "1 commit local (b1496f1), gerado do privado 6fb65b0"
+      "detail": "1 commit local (7b09236), gerado do privado 5ec02df"
     },
     {
       "check": "sem remoto e sem push",
@@ -62,7 +62,7 @@
     {
       "check": "compressão pré-gerada",
       "status": "PASS",
-      "detail": "texto 1108.1 KiB → brotli 282.9 KiB, gzip 328.7 KiB"
+      "detail": "texto 1109.0 KiB → brotli 283.1 KiB, gzip 328.9 KiB"
     }
   ],
   "limitations": [

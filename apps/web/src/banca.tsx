@@ -24,7 +24,7 @@ const LIMITS = [
   "Execução EVM registrada vale para o token de referência próprio, em rede simulada local; não comprova o comportamento de contratos arbitrários.",
   "Sepolia é rede de teste pública: ativos e contas fictícios. A consulta de atualidade usa um único provedor apto; um segundo provedor independente está pendente.",
   "Rodada qualitativa com seis pessoas; compreensão e tempo de decisão não medidos formalmente.",
-  "Demo publicada, vídeo e pitch (D14): pendentes de execução e autorização de publicação.",
+  "Entrega (D14): demo pública publicada e homologada, repositório público disponível e vídeo de demonstração produzido; publicação final do pitch e submissão oficial pendentes de confirmação.",
 ];
 
 const REPRO: Array<[string, string]> = [

@@ -64,7 +64,7 @@ Cuidado ao apresentar: os cinco princípios são valores da marca, não as dimen
 
 ## 4. Limitações que devem ser declaradas (no vídeo ou na página)
 
-1. As rules-v1.1 a v1.3 não têm avaliação independente. As métricas publicadas são da rules-v1.0. A campanha v13 aguarda o registro de referência.
+1. As rules-v1.1 a v1.3 não têm avaliação independente. As métricas publicadas são da rules-v1.0. O requisito D11 do desafio está atendido com ressalva (taxa de falsos positivos só na v1.0); a campanha v13 é validação científica adicional voluntária, pendente.
 2. Os sinais de engenharia social são indícios, não prova de fraude. A ausência de sinais não prova segurança.
 3. A EVM registrada vale para o token de referência próprio, em rede simulada local. Não vale para contratos arbitrários.
 4. A Sepolia é rede de teste, com ativos fictícios. A consulta de atualidade usa um único provedor (PublicNode).

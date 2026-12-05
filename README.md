@@ -77,6 +77,7 @@ node tools/e2e/run.ts test   # testes de navegador (Chromium local do Playwright
 
 ## Limitações declaradas
 
+- **D11 (heurísticas antiphishing):** requisito do desafio atendido, com ressalva. Há 68 testes específicos das heurísticas, controles negativos, regressão DEV e mutação (57/57) na rules-v1.3. A taxa de falsos positivos foi medida **exclusivamente na rules-v1.0**; a rules-v1.3 não tem taxa de falsos positivos cientificamente medida. A campanha independente v13 (120 casos, dois revisores humanos, adjudicação) é validação científica adicional e voluntária, definida pelo projeto, e continua pendente.
 - As rules-v1.1 a v1.3 não têm avaliação independente; as métricas publicadas são da rules-v1.0.
 - Sinais heurísticos não são prova de fraude.
 - A EVM registrada vale só para o token de referência.

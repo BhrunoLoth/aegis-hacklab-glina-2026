@@ -78,7 +78,8 @@ Todos veem o mesmo resultado. Os detalhes técnicos continuam disponíveis sob d
 > Relatório: `docs/AEGIS_HUMAN_VALIDATION_REPORT.md`. As gravações não são publicadas (contêm dados pessoais); o manifesto SHA-256 está em `evidence/human-validation/MANIFEST.sha256`.
 
 **Limitações:**
-- As rules-v1.1 a v1.3 não têm avaliação independente. A campanha v13 tem ambiente de referência aceito tecnicamente e execução oficial bloqueada até haver revisão humana independente.
+- **Heurísticas antiphishing (requisito do desafio): atendido, com ressalva.** 68 testes específicos das heurísticas, controles negativos, regressão DEV e mutação 57/57 na rules-v1.3. A taxa de falsos positivos foi medida **exclusivamente na rules-v1.0** (3/14 alertas inadequados em legítimos; 0/18 maliciosos classificados como OK); a rules-v1.3 não tem taxa de falsos positivos cientificamente medida.
+- As rules-v1.1 a v1.3 não têm avaliação independente. A campanha independente v13 é validação científica adicional e voluntária do projeto (não exigida pela organização): tem ambiente de referência aceito tecnicamente e execução oficial bloqueada até haver revisão humana independente.
 - Sinais heurísticos não são prova de fraude.
 - A EVM registrada vale só para o token de referência.
 - A Sepolia é rede de teste, com um único provedor RPC.

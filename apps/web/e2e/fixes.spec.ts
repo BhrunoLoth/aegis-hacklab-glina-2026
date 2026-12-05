@@ -47,7 +47,7 @@ test("matriz D01–D14 da demo sincronizada com a matriz documentada (D02 conclu
   await page.goto("/#/evidencias/matriz");
   const row = page.locator("tr", { has: page.locator("th", { hasText: "D02" }) });
   await expect(row).toContainText("CONCLUÍDO");
-  await expect(page.locator("tr", { has: page.locator("th", { hasText: "D11" }) })).toContainText("PARCIAL");
+  await expect(page.locator("tr", { has: page.locator("th", { hasText: "D11" }) })).toContainText("CONCLUÍDO");
   await expect(page.locator("tr", { has: page.locator("th", { hasText: "D14" }) })).toContainText("PARCIAL");
 });
 

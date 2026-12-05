@@ -19,7 +19,7 @@ const SCENARIOS: Array<[string, string, string]> = [
 
 /** Limitações declaradas (estado atual; ver docs/RISK_REGISTER.md). */
 const LIMITS = [
-  "rules-v1.1 a v1.3 sem avaliação independente: as métricas publicadas são da rules-v1.0. A campanha v13 aguarda o registro de referência produzido fora da equipe.",
+  "rules-v1.1 a v1.3 sem avaliação independente: as métricas publicadas são da rules-v1.0. A taxa de falsos positivos medida é só da v1.0; a v1.3 tem testes funcionais, regressão e mutação. A campanha independente v13 é validação científica adicional voluntária e segue pendente.",
   "Revocação de sinais de urgência e autoridade ainda baixa na avaliação da v1.0; sinais heurísticos não são prova de fraude.",
   "Execução EVM registrada vale para o token de referência próprio, em rede simulada local; não comprova o comportamento de contratos arbitrários.",
   "Sepolia é rede de teste pública: ativos e contas fictícios. A consulta de atualidade usa um único provedor apto; um segundo provedor independente está pendente.",
@@ -221,6 +221,9 @@ function Science({ data }: { data: EvidenceSummary }) {
       </dl>
       <p className="callout tone-warn">
         <Icon name="alert" size={18} /> As rules-v1.1 a v1.3 (commit {data.rulesV11.commit}) corrigiram classes de falha depois desta avaliação e <strong>não foram avaliadas</strong> em conjunto independente. Suíte automatizada da versão publicada (commit {data.rulesV11.testsCommit}, {fmtDate(data.rulesV11.testsTimestamp)}): {data.rulesV11.tests.join(" · ")}. A contagem de {data.rulesV11.historicalTests} testes é da suíte anterior da EP-04 (commit {data.rulesV11.commit}), mantida como evidência histórica.
+      </p>
+      <p className="callout">
+        <Icon name="evidence" size={18} /> <strong>Requisito do desafio (D11) atendido, com ressalva metodológica:</strong> heurísticas antiphishing implementadas e testadas (testes unitários das heurísticas, controles negativos, regressão e mutação na rules-v1.3). A taxa de falsos positivos foi medida <strong>exclusivamente na rules-v1.0</strong>; a rules-v1.3 não tem taxa de falsos positivos cientificamente medida. A campanha independente v13 é validação científica adicional voluntária, ainda pendente.
       </p>
       <ul className="limits">
         {e.limitations.map((l) => (
